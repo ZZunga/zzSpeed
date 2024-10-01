@@ -1,0 +1,5 @@
+<fonts>
+	<font id="zzIcon" filename="zzIcon-speed-48.fnt" antialias="true"/>
+	<font id="mainFont" filename="TitilliumWeb-Bold-84.fnt" antialias="true"/>
+	<font id="subFont" filename="TitilliumWeb-semi-bold-48.fnt" antialias="true"/>
+</fonts>

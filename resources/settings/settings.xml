@@ -1,0 +1,14 @@
+<settings>
+    <setting propertyKey="@Properties.appVersion" title="@Strings.appVersion_title">
+        <settingConfig type="alphaNumeric" readonly="true" />
+    </setting>
+
+    <setting propertyKey="@Properties.mDataMode" title="@Strings.mDataMode_title">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.mSpeedMov_title</listEntry>
+            <listEntry value="1">@Strings.mSpeedAbs_title</listEntry>
+            <listEntry value="2">@Strings.mSpeedMax_title</listEntry>
+            <listEntry value="3">@Strings.mNone_title</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

@@ -1,0 +1,11 @@
+<strings>
+    <string id="AppName">zzSpeed</string>
+    <string id="appVersion_title">Version info.</string>
+
+    <string id="mDataMode_title">Select sub display item</string>
+    <string id="mSpeed_title">Speed</string>
+    <string id="mSpeedMov_title">Mov. Average</string>
+    <string id="mSpeedAbs_title">Abs. Average</string>
+    <string id="mSpeedMax_title">Max. Speed</string>
+    <string id="mNone_title">None</string>
+</strings>

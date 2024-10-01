@@ -1,0 +1,68 @@
+{
+  "settings" : [ {
+    "key" : "appVersion",
+    "valueType" : "string",
+    "defaultValue" : "1.0.0",
+    "configTitle" : "appVersion_title",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : true,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "mDataMode",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "mDataMode_title",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "mSpeedMov_title",
+      "value" : 0
+    }, {
+      "display" : "mSpeedAbs_title",
+      "value" : 1
+    }, {
+      "display" : "mSpeedMax_title",
+      "value" : 2
+    }, {
+      "display" : "mNone_title",
+      "value" : 3
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "mSpeed_title" : "Speed",
+      "mDataMode_title" : "Select sub display item",
+      "mSpeedMov_title" : "Mov. Average",
+      "mSpeedAbs_title" : "Abs. Average",
+      "appVersion_title" : "Version info.",
+      "mNone_title" : "None",
+      "AppName" : "zzSpeed",
+      "mSpeedMax_title" : "Max. Speed"
+    },
+    "kor" : {
+      "mSpeed_title" : "속도",
+      "mDataMode_title" : "추가 표시 항목 선택",
+      "mSpeedMov_title" : "이동평균",
+      "mSpeedAbs_title" : "절대평균",
+      "appVersion_title" : "버전 정보",
+      "mNone_title" : "없음",
+      "AppName" : "zz속도",
+      "mSpeedMax_title" : "최대속도"
+    }
+  }
+}

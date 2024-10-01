@@ -1,0 +1,1111 @@
+[ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 1; ]
+import Toybox.Lang;
+[ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 2; ]
+using Toybox.WatchUi;
+[ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 3; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 4; ]
+using Toybox.Graphics;
+[ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 5; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 7; ]
+module Rez {
+    [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 8; ]
+    module Drawables {
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 12; ]
+    module Fonts {
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 12; ]
+        <init> {
+        }
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; ]
+        var zzIcon as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; ]
+        var mainFont as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 15; @position = 27; initialized = true; ]
+        var subFont as ResourceId;
+    }
+    [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 18; ]
+    module Layouts {
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 18; ]
+        <init> {
+        }
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 19; ]
+        function HalfLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start:
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 20 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %local_Rez_Fonts_zzIcon.1 = local;
+            %tmp.1 = getm $.Toybox.WatchUi;
+            %tmp.2 = getv function %tmp.1 :loadResource;
+            %tmp.3 = getm $;
+            %tmp.4 = getv %tmp.3 :Rez;
+            %tmp.5 = getv %tmp.4 :Fonts;
+            %tmp.6 = getv %tmp.5 :zzIcon;
+            %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
+            %tmp.8 = as %tmp.7 WatchUi.FontResource;
+            lputv %local_Rez_Fonts_zzIcon.1 %tmp.8;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 21 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %local_Rez_Fonts_subFont.2 = local;
+            %tmp.9 = getm $.Toybox.WatchUi;
+            %tmp.10 = getv function %tmp.9 :loadResource;
+            %tmp.11 = getm $;
+            %tmp.12 = getv %tmp.11 :Rez;
+            %tmp.13 = getv %tmp.12 :Fonts;
+            %tmp.14 = getv %tmp.13 :subFont;
+            %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
+            %tmp.16 = as %tmp.15 WatchUi.FontResource;
+            lputv %local_Rez_Fonts_subFont.2 %tmp.16;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 22 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %local_Rez_Fonts_mainFont.3 = local;
+            %tmp.17 = getm $.Toybox.WatchUi;
+            %tmp.18 = getv function %tmp.17 :loadResource;
+            %tmp.19 = getm $;
+            %tmp.20 = getv %tmp.19 :Rez;
+            %tmp.21 = getv %tmp.20 :Fonts;
+            %tmp.22 = getv %tmp.21 :mainFont;
+            %tmp.23 = invoke %tmp.17 %tmp.18(%tmp.22);
+            %tmp.24 = as %tmp.23 WatchUi.FontResource;
+            lputv %local_Rez_Fonts_mainFont.3 %tmp.24;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 23 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_var_dc_getHeight.4 = local;
+            %tmp.25 = lgetv %dc;
+            %tmp.26 = getv function %tmp.25 :getHeight;
+            %tmp.27 = invoke %tmp.25 %tmp.26();
+            lputv %rez_cmp_local_var_dc_getHeight.4 %tmp.27;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 25 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_var_dc_getWidth.5 = local;
+            %tmp.28 = lgetv %dc;
+            %tmp.29 = getv function %tmp.28 :getWidth;
+            %tmp.30 = invoke %tmp.28 %tmp.29();
+            lputv %rez_cmp_local_var_dc_getWidth.5 %tmp.30;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 27 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_custom_drawable_65454409083565374125.6 = local;
+            %tmp.34 = getv ? :Background;
+            %tmp.31 = newc %tmp.34 ();
+            lputv %rez_cmp_local_custom_drawable_65454409083565374125.6 %tmp.31;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 29 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_text_zzIcon.7 = local;
+            %tmp.37 = getm $.Toybox.WatchUi;
+            %tmp.38 = getv function ? %tmp.37 :Text;
+            %tmp.39 = newd 6;
+            %tmp.41 = const :identifier;
+            %tmp.42 = "zzIcon";
+            %tmp.43 = dup %tmp.39;
+            %tmp.44 = aputv %tmp.43 %tmp.41 %tmp.42;
+            %tmp.46 = const :color;
+            %tmp.47 = getm $.Toybox.Graphics;
+            %tmp.48 = getv %tmp.47 :COLOR_DK_BLUE;
+            %tmp.49 = dup %tmp.44;
+            %tmp.50 = aputv %tmp.49 %tmp.46 %tmp.48;
+            %tmp.52 = const :locX;
+            %tmp.54 = lgetv %rez_cmp_local_var_dc_getWidth.5;
+            %tmp.55 = 8;
+            %tmp.56 = 100.0;
+            %tmp.57 = div %tmp.55 %tmp.56;
+            %tmp.58 = mul %tmp.54 %tmp.57;
+            %tmp.59 = dup %tmp.50;
+            %tmp.60 = aputv %tmp.59 %tmp.52 %tmp.58;
+            %tmp.62 = const :locY;
+            %tmp.64 = lgetv %rez_cmp_local_var_dc_getHeight.4;
+            %tmp.65 = 25;
+            %tmp.66 = 100.0;
+            %tmp.67 = div %tmp.65 %tmp.66;
+            %tmp.68 = mul %tmp.64 %tmp.67;
+            %tmp.69 = dup %tmp.60;
+            %tmp.70 = aputv %tmp.69 %tmp.62 %tmp.68;
+            %tmp.72 = const :justification;
+            %tmp.73 = getm $.Toybox.Graphics;
+            %tmp.74 = getv %tmp.73 :TEXT_JUSTIFY_LEFT;
+            %tmp.75 = getm $.Toybox.Graphics;
+            %tmp.76 = getv %tmp.75 :TEXT_JUSTIFY_VCENTER;
+            %tmp.77 = bitor %tmp.74 %tmp.76;
+            %tmp.78 = dup %tmp.70;
+            %tmp.79 = aputv %tmp.78 %tmp.72 %tmp.77;
+            %tmp.81 = const :font;
+            %tmp.83 = lgetv %local_Rez_Fonts_zzIcon.1;
+            %tmp.84 = dup %tmp.79;
+            %tmp.85 = aputv %tmp.84 %tmp.81 %tmp.83;
+            %tmp.35 = newc %tmp.38 (%tmp.85);
+            lputv %rez_cmp_local_text_zzIcon.7 %tmp.35;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 31 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_text_title.8 = local;
+            %tmp.88 = getm $.Toybox.WatchUi;
+            %tmp.89 = getv function ? %tmp.88 :Text;
+            %tmp.90 = newd 6;
+            %tmp.92 = const :identifier;
+            %tmp.93 = "title";
+            %tmp.94 = dup %tmp.90;
+            %tmp.95 = aputv %tmp.94 %tmp.92 %tmp.93;
+            %tmp.97 = const :color;
+            %tmp.98 = getm $.Toybox.Graphics;
+            %tmp.99 = getv %tmp.98 :COLOR_BLACK;
+            %tmp.100 = dup %tmp.95;
+            %tmp.101 = aputv %tmp.100 %tmp.97 %tmp.99;
+            %tmp.103 = const :locX;
+            %tmp.105 = lgetv %rez_cmp_local_var_dc_getWidth.5;
+            %tmp.106 = 63;
+            %tmp.107 = 100.0;
+            %tmp.108 = div %tmp.106 %tmp.107;
+            %tmp.109 = mul %tmp.105 %tmp.108;
+            %tmp.110 = dup %tmp.101;
+            %tmp.111 = aputv %tmp.110 %tmp.103 %tmp.109;
+            %tmp.113 = const :locY;
+            %tmp.115 = lgetv %rez_cmp_local_var_dc_getHeight.4;
+            %tmp.116 = 25;
+            %tmp.117 = 100.0;
+            %tmp.118 = div %tmp.116 %tmp.117;
+            %tmp.119 = mul %tmp.115 %tmp.118;
+            %tmp.120 = dup %tmp.111;
+            %tmp.121 = aputv %tmp.120 %tmp.113 %tmp.119;
+            %tmp.123 = const :justification;
+            %tmp.124 = getm $.Toybox.Graphics;
+            %tmp.125 = getv %tmp.124 :TEXT_JUSTIFY_CENTER;
+            %tmp.126 = getm $.Toybox.Graphics;
+            %tmp.127 = getv %tmp.126 :TEXT_JUSTIFY_VCENTER;
+            %tmp.128 = bitor %tmp.125 %tmp.127;
+            %tmp.129 = dup %tmp.121;
+            %tmp.130 = aputv %tmp.129 %tmp.123 %tmp.128;
+            %tmp.132 = const :font;
+            %tmp.133 = getm $.Toybox.Graphics;
+            %tmp.134 = getv %tmp.133 :FONT_SMALL;
+            %tmp.135 = dup %tmp.130;
+            %tmp.136 = aputv %tmp.135 %tmp.132 %tmp.134;
+            %tmp.86 = newc %tmp.89 (%tmp.136);
+            lputv %rez_cmp_local_text_title.8 %tmp.86;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 33 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_text_subData.9 = local;
+            %tmp.139 = getm $.Toybox.WatchUi;
+            %tmp.140 = getv function ? %tmp.139 :Text;
+            %tmp.141 = newd 6;
+            %tmp.143 = const :identifier;
+            %tmp.144 = "subData";
+            %tmp.145 = dup %tmp.141;
+            %tmp.146 = aputv %tmp.145 %tmp.143 %tmp.144;
+            %tmp.148 = const :color;
+            %tmp.149 = getm $.Toybox.Graphics;
+            %tmp.150 = getv %tmp.149 :COLOR_BLACK;
+            %tmp.151 = dup %tmp.146;
+            %tmp.152 = aputv %tmp.151 %tmp.148 %tmp.150;
+            %tmp.154 = const :locX;
+            %tmp.156 = lgetv %rez_cmp_local_var_dc_getWidth.5;
+            %tmp.157 = 78;
+            %tmp.158 = 100.0;
+            %tmp.159 = div %tmp.157 %tmp.158;
+            %tmp.160 = mul %tmp.156 %tmp.159;
+            %tmp.161 = dup %tmp.152;
+            %tmp.162 = aputv %tmp.161 %tmp.154 %tmp.160;
+            %tmp.164 = const :locY;
+            %tmp.166 = lgetv %rez_cmp_local_var_dc_getHeight.4;
+            %tmp.167 = 23;
+            %tmp.168 = 100.0;
+            %tmp.169 = div %tmp.167 %tmp.168;
+            %tmp.170 = mul %tmp.166 %tmp.169;
+            %tmp.171 = dup %tmp.162;
+            %tmp.172 = aputv %tmp.171 %tmp.164 %tmp.170;
+            %tmp.174 = const :justification;
+            %tmp.175 = getm $.Toybox.Graphics;
+            %tmp.176 = getv %tmp.175 :TEXT_JUSTIFY_RIGHT;
+            %tmp.177 = getm $.Toybox.Graphics;
+            %tmp.178 = getv %tmp.177 :TEXT_JUSTIFY_VCENTER;
+            %tmp.179 = bitor %tmp.176 %tmp.178;
+            %tmp.180 = dup %tmp.172;
+            %tmp.181 = aputv %tmp.180 %tmp.174 %tmp.179;
+            %tmp.183 = const :font;
+            %tmp.185 = lgetv %local_Rez_Fonts_subFont.2;
+            %tmp.186 = dup %tmp.181;
+            %tmp.187 = aputv %tmp.186 %tmp.183 %tmp.185;
+            %tmp.137 = newc %tmp.140 (%tmp.187);
+            lputv %rez_cmp_local_text_subData.9 %tmp.137;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 35 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_text_subUnit.10 = local;
+            %tmp.190 = getm $.Toybox.WatchUi;
+            %tmp.191 = getv function ? %tmp.190 :Text;
+            %tmp.192 = newd 6;
+            %tmp.194 = const :identifier;
+            %tmp.195 = "subUnit";
+            %tmp.196 = dup %tmp.192;
+            %tmp.197 = aputv %tmp.196 %tmp.194 %tmp.195;
+            %tmp.199 = const :color;
+            %tmp.200 = getm $.Toybox.Graphics;
+            %tmp.201 = getv %tmp.200 :COLOR_BLACK;
+            %tmp.202 = dup %tmp.197;
+            %tmp.203 = aputv %tmp.202 %tmp.199 %tmp.201;
+            %tmp.205 = const :locX;
+            %tmp.207 = lgetv %rez_cmp_local_var_dc_getWidth.5;
+            %tmp.208 = 80;
+            %tmp.209 = 100.0;
+            %tmp.210 = div %tmp.208 %tmp.209;
+            %tmp.211 = mul %tmp.207 %tmp.210;
+            %tmp.212 = dup %tmp.203;
+            %tmp.213 = aputv %tmp.212 %tmp.205 %tmp.211;
+            %tmp.215 = const :locY;
+            %tmp.217 = lgetv %rez_cmp_local_var_dc_getHeight.4;
+            %tmp.218 = 42;
+            %tmp.219 = 100.0;
+            %tmp.220 = div %tmp.218 %tmp.219;
+            %tmp.221 = mul %tmp.217 %tmp.220;
+            %tmp.222 = dup %tmp.213;
+            %tmp.223 = aputv %tmp.222 %tmp.215 %tmp.221;
+            %tmp.225 = const :justification;
+            %tmp.226 = getm $.Toybox.Graphics;
+            %tmp.227 = getv %tmp.226 :TEXT_JUSTIFY_LEFT;
+            %tmp.228 = getm $.Toybox.Graphics;
+            %tmp.229 = getv %tmp.228 :TEXT_JUSTIFY_VCENTER;
+            %tmp.230 = bitor %tmp.227 %tmp.229;
+            %tmp.231 = dup %tmp.223;
+            %tmp.232 = aputv %tmp.231 %tmp.225 %tmp.230;
+            %tmp.234 = const :font;
+            %tmp.236 = lgetv %local_Rez_Fonts_subFont.2;
+            %tmp.237 = dup %tmp.232;
+            %tmp.238 = aputv %tmp.237 %tmp.234 %tmp.236;
+            %tmp.188 = newc %tmp.191 (%tmp.238);
+            lputv %rez_cmp_local_text_subUnit.10 %tmp.188;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 37 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_text_mainData.11 = local;
+            %tmp.241 = getm $.Toybox.WatchUi;
+            %tmp.242 = getv function ? %tmp.241 :Text;
+            %tmp.243 = newd 6;
+            %tmp.245 = const :identifier;
+            %tmp.246 = "mainData";
+            %tmp.247 = dup %tmp.243;
+            %tmp.248 = aputv %tmp.247 %tmp.245 %tmp.246;
+            %tmp.250 = const :color;
+            %tmp.251 = getm $.Toybox.Graphics;
+            %tmp.252 = getv %tmp.251 :COLOR_BLACK;
+            %tmp.253 = dup %tmp.248;
+            %tmp.254 = aputv %tmp.253 %tmp.250 %tmp.252;
+            %tmp.256 = const :locX;
+            %tmp.258 = lgetv %rez_cmp_local_var_dc_getWidth.5;
+            %tmp.259 = 75;
+            %tmp.260 = 100.0;
+            %tmp.261 = div %tmp.259 %tmp.260;
+            %tmp.262 = mul %tmp.258 %tmp.261;
+            %tmp.263 = dup %tmp.254;
+            %tmp.264 = aputv %tmp.263 %tmp.256 %tmp.262;
+            %tmp.266 = const :locY;
+            %tmp.268 = lgetv %rez_cmp_local_var_dc_getHeight.4;
+            %tmp.269 = 65;
+            %tmp.270 = 100.0;
+            %tmp.271 = div %tmp.269 %tmp.270;
+            %tmp.272 = mul %tmp.268 %tmp.271;
+            %tmp.273 = dup %tmp.264;
+            %tmp.274 = aputv %tmp.273 %tmp.266 %tmp.272;
+            %tmp.276 = const :justification;
+            %tmp.277 = getm $.Toybox.Graphics;
+            %tmp.278 = getv %tmp.277 :TEXT_JUSTIFY_RIGHT;
+            %tmp.279 = getm $.Toybox.Graphics;
+            %tmp.280 = getv %tmp.279 :TEXT_JUSTIFY_VCENTER;
+            %tmp.281 = bitor %tmp.278 %tmp.280;
+            %tmp.282 = dup %tmp.274;
+            %tmp.283 = aputv %tmp.282 %tmp.276 %tmp.281;
+            %tmp.285 = const :font;
+            %tmp.287 = lgetv %local_Rez_Fonts_mainFont.3;
+            %tmp.288 = dup %tmp.283;
+            %tmp.289 = aputv %tmp.288 %tmp.285 %tmp.287;
+            %tmp.239 = newc %tmp.242 (%tmp.289);
+            lputv %rez_cmp_local_text_mainData.11 %tmp.239;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 39 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop" ]
+            %rez_cmp_local_text_mainUnit.12 = local;
+            %tmp.292 = getm $.Toybox.WatchUi;
+            %tmp.293 = getv function ? %tmp.292 :Text;
+            %tmp.294 = newd 6;
+            %tmp.296 = const :identifier;
+            %tmp.297 = "mainUnit";
+            %tmp.298 = dup %tmp.294;
+            %tmp.299 = aputv %tmp.298 %tmp.296 %tmp.297;
+            %tmp.301 = const :color;
+            %tmp.302 = getm $.Toybox.Graphics;
+            %tmp.303 = getv %tmp.302 :COLOR_BLACK;
+            %tmp.304 = dup %tmp.299;
+            %tmp.305 = aputv %tmp.304 %tmp.301 %tmp.303;
+            %tmp.307 = const :locX;
+            %tmp.309 = lgetv %rez_cmp_local_var_dc_getWidth.5;
+            %tmp.310 = 78;
+            %tmp.311 = 100.0;
+            %tmp.312 = div %tmp.310 %tmp.311;
+            %tmp.313 = mul %tmp.309 %tmp.312;
+            %tmp.314 = dup %tmp.305;
+            %tmp.315 = aputv %tmp.314 %tmp.307 %tmp.313;
+            %tmp.317 = const :locY;
+            %tmp.319 = lgetv %rez_cmp_local_var_dc_getHeight.4;
+            %tmp.320 = 94;
+            %tmp.321 = 100.0;
+            %tmp.322 = div %tmp.320 %tmp.321;
+            %tmp.323 = mul %tmp.319 %tmp.322;
+            %tmp.324 = dup %tmp.315;
+            %tmp.325 = aputv %tmp.324 %tmp.317 %tmp.323;
+            %tmp.327 = const :justification;
+            %tmp.328 = getm $.Toybox.Graphics;
+            %tmp.329 = getv %tmp.328 :TEXT_JUSTIFY_LEFT;
+            %tmp.330 = getm $.Toybox.Graphics;
+            %tmp.331 = getv %tmp.330 :TEXT_JUSTIFY_VCENTER;
+            %tmp.332 = bitor %tmp.329 %tmp.331;
+            %tmp.333 = dup %tmp.325;
+            %tmp.334 = aputv %tmp.333 %tmp.327 %tmp.332;
+            %tmp.336 = const :font;
+            %tmp.338 = lgetv %local_Rez_Fonts_mainFont.3;
+            %tmp.339 = dup %tmp.334;
+            %tmp.340 = aputv %tmp.339 %tmp.336 %tmp.338;
+            %tmp.290 = newc %tmp.293 (%tmp.340);
+            lputv %rez_cmp_local_text_mainUnit.12 %tmp.290;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 41 12 ]
+            %tmp.341 = newa 7 Array<WatchUi.Drawable>;
+            %tmp.343 = lgetv %rez_cmp_local_custom_drawable_65454409083565374125.6;
+            %tmp.344 = dup %tmp.341;
+            %tmp.345 = aputv %tmp.344 0 %tmp.343;
+            %tmp.347 = lgetv %rez_cmp_local_text_zzIcon.7;
+            %tmp.348 = dup %tmp.345;
+            %tmp.349 = aputv %tmp.348 1 %tmp.347;
+            %tmp.351 = lgetv %rez_cmp_local_text_title.8;
+            %tmp.352 = dup %tmp.349;
+            %tmp.353 = aputv %tmp.352 2 %tmp.351;
+            %tmp.355 = lgetv %rez_cmp_local_text_subData.9;
+            %tmp.356 = dup %tmp.353;
+            %tmp.357 = aputv %tmp.356 3 %tmp.355;
+            %tmp.359 = lgetv %rez_cmp_local_text_subUnit.10;
+            %tmp.360 = dup %tmp.357;
+            %tmp.361 = aputv %tmp.360 4 %tmp.359;
+            %tmp.363 = lgetv %rez_cmp_local_text_mainData.11;
+            %tmp.364 = dup %tmp.361;
+            %tmp.365 = aputv %tmp.364 5 %tmp.363;
+            %tmp.367 = lgetv %rez_cmp_local_text_mainUnit.12;
+            %tmp.368 = dup %tmp.365;
+            %tmp.369 = aputv %tmp.368 6 %tmp.367;
+            ret %tmp.369;
+c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_19_74_42_8_stop:
+        }
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 44; ]
+        function FullLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start:
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 45 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %local_Rez_Fonts_zzIcon.1 = local;
+            %tmp.1 = getm $.Toybox.WatchUi;
+            %tmp.2 = getv function %tmp.1 :loadResource;
+            %tmp.3 = getm $;
+            %tmp.4 = getv %tmp.3 :Rez;
+            %tmp.5 = getv %tmp.4 :Fonts;
+            %tmp.6 = getv %tmp.5 :zzIcon;
+            %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
+            %tmp.8 = as %tmp.7 WatchUi.FontResource;
+            lputv %local_Rez_Fonts_zzIcon.1 %tmp.8;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 46 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %local_Rez_Fonts_mainFont.2 = local;
+            %tmp.9 = getm $.Toybox.WatchUi;
+            %tmp.10 = getv function %tmp.9 :loadResource;
+            %tmp.11 = getm $;
+            %tmp.12 = getv %tmp.11 :Rez;
+            %tmp.13 = getv %tmp.12 :Fonts;
+            %tmp.14 = getv %tmp.13 :mainFont;
+            %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
+            %tmp.16 = as %tmp.15 WatchUi.FontResource;
+            lputv %local_Rez_Fonts_mainFont.2 %tmp.16;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 47 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_var_dc_getHeight.3 = local;
+            %tmp.17 = lgetv %dc;
+            %tmp.18 = getv function %tmp.17 :getHeight;
+            %tmp.19 = invoke %tmp.17 %tmp.18();
+            lputv %rez_cmp_local_var_dc_getHeight.3 %tmp.19;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 49 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_var_dc_getWidth.4 = local;
+            %tmp.20 = lgetv %dc;
+            %tmp.21 = getv function %tmp.20 :getWidth;
+            %tmp.22 = invoke %tmp.20 %tmp.21();
+            lputv %rez_cmp_local_var_dc_getWidth.4 %tmp.22;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 51 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_custom_drawable_15173543944668268141.5 = local;
+            %tmp.26 = getv ? :Background;
+            %tmp.23 = newc %tmp.26 ();
+            lputv %rez_cmp_local_custom_drawable_15173543944668268141.5 %tmp.23;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 53 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_text_zzIcon.6 = local;
+            %tmp.29 = getm $.Toybox.WatchUi;
+            %tmp.30 = getv function ? %tmp.29 :Text;
+            %tmp.31 = newd 6;
+            %tmp.33 = const :identifier;
+            %tmp.34 = "zzIcon";
+            %tmp.35 = dup %tmp.31;
+            %tmp.36 = aputv %tmp.35 %tmp.33 %tmp.34;
+            %tmp.38 = const :color;
+            %tmp.39 = getm $.Toybox.Graphics;
+            %tmp.40 = getv %tmp.39 :COLOR_DK_BLUE;
+            %tmp.41 = dup %tmp.36;
+            %tmp.42 = aputv %tmp.41 %tmp.38 %tmp.40;
+            %tmp.44 = const :locX;
+            %tmp.46 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.47 = 4;
+            %tmp.48 = 100.0;
+            %tmp.49 = div %tmp.47 %tmp.48;
+            %tmp.50 = mul %tmp.46 %tmp.49;
+            %tmp.51 = dup %tmp.42;
+            %tmp.52 = aputv %tmp.51 %tmp.44 %tmp.50;
+            %tmp.54 = const :locY;
+            %tmp.56 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.57 = 23;
+            %tmp.58 = 100.0;
+            %tmp.59 = div %tmp.57 %tmp.58;
+            %tmp.60 = mul %tmp.56 %tmp.59;
+            %tmp.61 = dup %tmp.52;
+            %tmp.62 = aputv %tmp.61 %tmp.54 %tmp.60;
+            %tmp.64 = const :justification;
+            %tmp.65 = getm $.Toybox.Graphics;
+            %tmp.66 = getv %tmp.65 :TEXT_JUSTIFY_LEFT;
+            %tmp.67 = getm $.Toybox.Graphics;
+            %tmp.68 = getv %tmp.67 :TEXT_JUSTIFY_VCENTER;
+            %tmp.69 = bitor %tmp.66 %tmp.68;
+            %tmp.70 = dup %tmp.62;
+            %tmp.71 = aputv %tmp.70 %tmp.64 %tmp.69;
+            %tmp.73 = const :font;
+            %tmp.75 = lgetv %local_Rez_Fonts_zzIcon.1;
+            %tmp.76 = dup %tmp.71;
+            %tmp.77 = aputv %tmp.76 %tmp.73 %tmp.75;
+            %tmp.27 = newc %tmp.30 (%tmp.77);
+            lputv %rez_cmp_local_text_zzIcon.6 %tmp.27;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 55 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_text_title.7 = local;
+            %tmp.80 = getm $.Toybox.WatchUi;
+            %tmp.81 = getv function ? %tmp.80 :Text;
+            %tmp.82 = newd 6;
+            %tmp.84 = const :identifier;
+            %tmp.85 = "title";
+            %tmp.86 = dup %tmp.82;
+            %tmp.87 = aputv %tmp.86 %tmp.84 %tmp.85;
+            %tmp.89 = const :color;
+            %tmp.90 = getm $.Toybox.Graphics;
+            %tmp.91 = getv %tmp.90 :COLOR_BLACK;
+            %tmp.92 = dup %tmp.87;
+            %tmp.93 = aputv %tmp.92 %tmp.89 %tmp.91;
+            %tmp.95 = const :locX;
+            %tmp.97 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.98 = 55;
+            %tmp.99 = 100.0;
+            %tmp.100 = div %tmp.98 %tmp.99;
+            %tmp.101 = mul %tmp.97 %tmp.100;
+            %tmp.102 = dup %tmp.93;
+            %tmp.103 = aputv %tmp.102 %tmp.95 %tmp.101;
+            %tmp.105 = const :locY;
+            %tmp.107 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.108 = 25;
+            %tmp.109 = 100.0;
+            %tmp.110 = div %tmp.108 %tmp.109;
+            %tmp.111 = mul %tmp.107 %tmp.110;
+            %tmp.112 = dup %tmp.103;
+            %tmp.113 = aputv %tmp.112 %tmp.105 %tmp.111;
+            %tmp.115 = const :justification;
+            %tmp.116 = getm $.Toybox.Graphics;
+            %tmp.117 = getv %tmp.116 :TEXT_JUSTIFY_CENTER;
+            %tmp.118 = getm $.Toybox.Graphics;
+            %tmp.119 = getv %tmp.118 :TEXT_JUSTIFY_VCENTER;
+            %tmp.120 = bitor %tmp.117 %tmp.119;
+            %tmp.121 = dup %tmp.113;
+            %tmp.122 = aputv %tmp.121 %tmp.115 %tmp.120;
+            %tmp.124 = const :font;
+            %tmp.125 = getm $.Toybox.Graphics;
+            %tmp.126 = getv %tmp.125 :FONT_SMALL;
+            %tmp.127 = dup %tmp.122;
+            %tmp.128 = aputv %tmp.127 %tmp.124 %tmp.126;
+            %tmp.78 = newc %tmp.81 (%tmp.128);
+            lputv %rez_cmp_local_text_title.7 %tmp.78;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 57 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_text_subData.8 = local;
+            %tmp.131 = getm $.Toybox.WatchUi;
+            %tmp.132 = getv function ? %tmp.131 :Text;
+            %tmp.133 = newd 6;
+            %tmp.135 = const :identifier;
+            %tmp.136 = "subData";
+            %tmp.137 = dup %tmp.133;
+            %tmp.138 = aputv %tmp.137 %tmp.135 %tmp.136;
+            %tmp.140 = const :color;
+            %tmp.141 = getm $.Toybox.Graphics;
+            %tmp.142 = getv %tmp.141 :COLOR_BLACK;
+            %tmp.143 = dup %tmp.138;
+            %tmp.144 = aputv %tmp.143 %tmp.140 %tmp.142;
+            %tmp.146 = const :locX;
+            %tmp.148 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.149 = 87;
+            %tmp.150 = 100.0;
+            %tmp.151 = div %tmp.149 %tmp.150;
+            %tmp.152 = mul %tmp.148 %tmp.151;
+            %tmp.153 = dup %tmp.144;
+            %tmp.154 = aputv %tmp.153 %tmp.146 %tmp.152;
+            %tmp.156 = const :locY;
+            %tmp.158 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.159 = 65;
+            %tmp.160 = 100.0;
+            %tmp.161 = div %tmp.159 %tmp.160;
+            %tmp.162 = mul %tmp.158 %tmp.161;
+            %tmp.163 = dup %tmp.154;
+            %tmp.164 = aputv %tmp.163 %tmp.156 %tmp.162;
+            %tmp.166 = const :justification;
+            %tmp.167 = getm $.Toybox.Graphics;
+            %tmp.168 = getv %tmp.167 :TEXT_JUSTIFY_RIGHT;
+            %tmp.169 = getm $.Toybox.Graphics;
+            %tmp.170 = getv %tmp.169 :TEXT_JUSTIFY_VCENTER;
+            %tmp.171 = bitor %tmp.168 %tmp.170;
+            %tmp.172 = dup %tmp.164;
+            %tmp.173 = aputv %tmp.172 %tmp.166 %tmp.171;
+            %tmp.175 = const :font;
+            %tmp.177 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.178 = dup %tmp.173;
+            %tmp.179 = aputv %tmp.178 %tmp.175 %tmp.177;
+            %tmp.129 = newc %tmp.132 (%tmp.179);
+            lputv %rez_cmp_local_text_subData.8 %tmp.129;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 59 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_text_subUnit.9 = local;
+            %tmp.182 = getm $.Toybox.WatchUi;
+            %tmp.183 = getv function ? %tmp.182 :Text;
+            %tmp.184 = newd 6;
+            %tmp.186 = const :identifier;
+            %tmp.187 = "subUnit";
+            %tmp.188 = dup %tmp.184;
+            %tmp.189 = aputv %tmp.188 %tmp.186 %tmp.187;
+            %tmp.191 = const :color;
+            %tmp.192 = getm $.Toybox.Graphics;
+            %tmp.193 = getv %tmp.192 :COLOR_BLACK;
+            %tmp.194 = dup %tmp.189;
+            %tmp.195 = aputv %tmp.194 %tmp.191 %tmp.193;
+            %tmp.197 = const :locX;
+            %tmp.199 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.200 = 88;
+            %tmp.201 = 100.0;
+            %tmp.202 = div %tmp.200 %tmp.201;
+            %tmp.203 = mul %tmp.199 %tmp.202;
+            %tmp.204 = dup %tmp.195;
+            %tmp.205 = aputv %tmp.204 %tmp.197 %tmp.203;
+            %tmp.207 = const :locY;
+            %tmp.209 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.210 = 94;
+            %tmp.211 = 100.0;
+            %tmp.212 = div %tmp.210 %tmp.211;
+            %tmp.213 = mul %tmp.209 %tmp.212;
+            %tmp.214 = dup %tmp.205;
+            %tmp.215 = aputv %tmp.214 %tmp.207 %tmp.213;
+            %tmp.217 = const :justification;
+            %tmp.218 = getm $.Toybox.Graphics;
+            %tmp.219 = getv %tmp.218 :TEXT_JUSTIFY_LEFT;
+            %tmp.220 = getm $.Toybox.Graphics;
+            %tmp.221 = getv %tmp.220 :TEXT_JUSTIFY_VCENTER;
+            %tmp.222 = bitor %tmp.219 %tmp.221;
+            %tmp.223 = dup %tmp.215;
+            %tmp.224 = aputv %tmp.223 %tmp.217 %tmp.222;
+            %tmp.226 = const :font;
+            %tmp.228 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.229 = dup %tmp.224;
+            %tmp.230 = aputv %tmp.229 %tmp.226 %tmp.228;
+            %tmp.180 = newc %tmp.183 (%tmp.230);
+            lputv %rez_cmp_local_text_subUnit.9 %tmp.180;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 61 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_text_mainData.10 = local;
+            %tmp.233 = getm $.Toybox.WatchUi;
+            %tmp.234 = getv function ? %tmp.233 :Text;
+            %tmp.235 = newd 6;
+            %tmp.237 = const :identifier;
+            %tmp.238 = "mainData";
+            %tmp.239 = dup %tmp.235;
+            %tmp.240 = aputv %tmp.239 %tmp.237 %tmp.238;
+            %tmp.242 = const :color;
+            %tmp.243 = getm $.Toybox.Graphics;
+            %tmp.244 = getv %tmp.243 :COLOR_BLACK;
+            %tmp.245 = dup %tmp.240;
+            %tmp.246 = aputv %tmp.245 %tmp.242 %tmp.244;
+            %tmp.248 = const :locX;
+            %tmp.250 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.251 = 38;
+            %tmp.252 = 100.0;
+            %tmp.253 = div %tmp.251 %tmp.252;
+            %tmp.254 = mul %tmp.250 %tmp.253;
+            %tmp.255 = dup %tmp.246;
+            %tmp.256 = aputv %tmp.255 %tmp.248 %tmp.254;
+            %tmp.258 = const :locY;
+            %tmp.260 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.261 = 65;
+            %tmp.262 = 100.0;
+            %tmp.263 = div %tmp.261 %tmp.262;
+            %tmp.264 = mul %tmp.260 %tmp.263;
+            %tmp.265 = dup %tmp.256;
+            %tmp.266 = aputv %tmp.265 %tmp.258 %tmp.264;
+            %tmp.268 = const :justification;
+            %tmp.269 = getm $.Toybox.Graphics;
+            %tmp.270 = getv %tmp.269 :TEXT_JUSTIFY_RIGHT;
+            %tmp.271 = getm $.Toybox.Graphics;
+            %tmp.272 = getv %tmp.271 :TEXT_JUSTIFY_VCENTER;
+            %tmp.273 = bitor %tmp.270 %tmp.272;
+            %tmp.274 = dup %tmp.266;
+            %tmp.275 = aputv %tmp.274 %tmp.268 %tmp.273;
+            %tmp.277 = const :font;
+            %tmp.279 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.280 = dup %tmp.275;
+            %tmp.281 = aputv %tmp.280 %tmp.277 %tmp.279;
+            %tmp.231 = newc %tmp.234 (%tmp.281);
+            lputv %rez_cmp_local_text_mainData.10 %tmp.231;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 63 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop" ]
+            %rez_cmp_local_text_mainUnit.11 = local;
+            %tmp.284 = getm $.Toybox.WatchUi;
+            %tmp.285 = getv function ? %tmp.284 :Text;
+            %tmp.286 = newd 6;
+            %tmp.288 = const :identifier;
+            %tmp.289 = "mainUnit";
+            %tmp.290 = dup %tmp.286;
+            %tmp.291 = aputv %tmp.290 %tmp.288 %tmp.289;
+            %tmp.293 = const :color;
+            %tmp.294 = getm $.Toybox.Graphics;
+            %tmp.295 = getv %tmp.294 :COLOR_BLACK;
+            %tmp.296 = dup %tmp.291;
+            %tmp.297 = aputv %tmp.296 %tmp.293 %tmp.295;
+            %tmp.299 = const :locX;
+            %tmp.301 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.302 = 39;
+            %tmp.303 = 100.0;
+            %tmp.304 = div %tmp.302 %tmp.303;
+            %tmp.305 = mul %tmp.301 %tmp.304;
+            %tmp.306 = dup %tmp.297;
+            %tmp.307 = aputv %tmp.306 %tmp.299 %tmp.305;
+            %tmp.309 = const :locY;
+            %tmp.311 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.312 = 94;
+            %tmp.313 = 100.0;
+            %tmp.314 = div %tmp.312 %tmp.313;
+            %tmp.315 = mul %tmp.311 %tmp.314;
+            %tmp.316 = dup %tmp.307;
+            %tmp.317 = aputv %tmp.316 %tmp.309 %tmp.315;
+            %tmp.319 = const :justification;
+            %tmp.320 = getm $.Toybox.Graphics;
+            %tmp.321 = getv %tmp.320 :TEXT_JUSTIFY_LEFT;
+            %tmp.322 = getm $.Toybox.Graphics;
+            %tmp.323 = getv %tmp.322 :TEXT_JUSTIFY_VCENTER;
+            %tmp.324 = bitor %tmp.321 %tmp.323;
+            %tmp.325 = dup %tmp.317;
+            %tmp.326 = aputv %tmp.325 %tmp.319 %tmp.324;
+            %tmp.328 = const :font;
+            %tmp.330 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.331 = dup %tmp.326;
+            %tmp.332 = aputv %tmp.331 %tmp.328 %tmp.330;
+            %tmp.282 = newc %tmp.285 (%tmp.332);
+            lputv %rez_cmp_local_text_mainUnit.11 %tmp.282;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 65 12 ]
+            %tmp.333 = newa 7 Array<WatchUi.Drawable>;
+            %tmp.335 = lgetv %rez_cmp_local_custom_drawable_15173543944668268141.5;
+            %tmp.336 = dup %tmp.333;
+            %tmp.337 = aputv %tmp.336 0 %tmp.335;
+            %tmp.339 = lgetv %rez_cmp_local_text_zzIcon.6;
+            %tmp.340 = dup %tmp.337;
+            %tmp.341 = aputv %tmp.340 1 %tmp.339;
+            %tmp.343 = lgetv %rez_cmp_local_text_title.7;
+            %tmp.344 = dup %tmp.341;
+            %tmp.345 = aputv %tmp.344 2 %tmp.343;
+            %tmp.347 = lgetv %rez_cmp_local_text_subData.8;
+            %tmp.348 = dup %tmp.345;
+            %tmp.349 = aputv %tmp.348 3 %tmp.347;
+            %tmp.351 = lgetv %rez_cmp_local_text_subUnit.9;
+            %tmp.352 = dup %tmp.349;
+            %tmp.353 = aputv %tmp.352 4 %tmp.351;
+            %tmp.355 = lgetv %rez_cmp_local_text_mainData.10;
+            %tmp.356 = dup %tmp.353;
+            %tmp.357 = aputv %tmp.356 5 %tmp.355;
+            %tmp.359 = lgetv %rez_cmp_local_text_mainUnit.11;
+            %tmp.360 = dup %tmp.357;
+            %tmp.361 = aputv %tmp.360 6 %tmp.359;
+            ret %tmp.361;
+c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_44_74_66_8_stop:
+        }
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 68; ]
+        function DoubleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start:
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 69 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %local_Rez_Fonts_zzIcon.1 = local;
+            %tmp.1 = getm $.Toybox.WatchUi;
+            %tmp.2 = getv function %tmp.1 :loadResource;
+            %tmp.3 = getm $;
+            %tmp.4 = getv %tmp.3 :Rez;
+            %tmp.5 = getv %tmp.4 :Fonts;
+            %tmp.6 = getv %tmp.5 :zzIcon;
+            %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
+            %tmp.8 = as %tmp.7 WatchUi.FontResource;
+            lputv %local_Rez_Fonts_zzIcon.1 %tmp.8;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 70 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %local_Rez_Fonts_mainFont.2 = local;
+            %tmp.9 = getm $.Toybox.WatchUi;
+            %tmp.10 = getv function %tmp.9 :loadResource;
+            %tmp.11 = getm $;
+            %tmp.12 = getv %tmp.11 :Rez;
+            %tmp.13 = getv %tmp.12 :Fonts;
+            %tmp.14 = getv %tmp.13 :mainFont;
+            %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
+            %tmp.16 = as %tmp.15 WatchUi.FontResource;
+            lputv %local_Rez_Fonts_mainFont.2 %tmp.16;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 71 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_var_dc_getHeight.3 = local;
+            %tmp.17 = lgetv %dc;
+            %tmp.18 = getv function %tmp.17 :getHeight;
+            %tmp.19 = invoke %tmp.17 %tmp.18();
+            lputv %rez_cmp_local_var_dc_getHeight.3 %tmp.19;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 73 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_var_dc_getWidth.4 = local;
+            %tmp.20 = lgetv %dc;
+            %tmp.21 = getv function %tmp.20 :getWidth;
+            %tmp.22 = invoke %tmp.20 %tmp.21();
+            lputv %rez_cmp_local_var_dc_getWidth.4 %tmp.22;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 75 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_custom_drawable_20822488241935168173.5 = local;
+            %tmp.26 = getv ? :Background;
+            %tmp.23 = newc %tmp.26 ();
+            lputv %rez_cmp_local_custom_drawable_20822488241935168173.5 %tmp.23;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 77 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_text_zzIcon.6 = local;
+            %tmp.29 = getm $.Toybox.WatchUi;
+            %tmp.30 = getv function ? %tmp.29 :Text;
+            %tmp.31 = newd 6;
+            %tmp.33 = const :identifier;
+            %tmp.34 = "zzIcon";
+            %tmp.35 = dup %tmp.31;
+            %tmp.36 = aputv %tmp.35 %tmp.33 %tmp.34;
+            %tmp.38 = const :color;
+            %tmp.39 = getm $.Toybox.Graphics;
+            %tmp.40 = getv %tmp.39 :COLOR_DK_BLUE;
+            %tmp.41 = dup %tmp.36;
+            %tmp.42 = aputv %tmp.41 %tmp.38 %tmp.40;
+            %tmp.44 = const :locX;
+            %tmp.46 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.47 = 4;
+            %tmp.48 = 100.0;
+            %tmp.49 = div %tmp.47 %tmp.48;
+            %tmp.50 = mul %tmp.46 %tmp.49;
+            %tmp.51 = dup %tmp.42;
+            %tmp.52 = aputv %tmp.51 %tmp.44 %tmp.50;
+            %tmp.54 = const :locY;
+            %tmp.56 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.57 = 15;
+            %tmp.58 = 100.0;
+            %tmp.59 = div %tmp.57 %tmp.58;
+            %tmp.60 = mul %tmp.56 %tmp.59;
+            %tmp.61 = dup %tmp.52;
+            %tmp.62 = aputv %tmp.61 %tmp.54 %tmp.60;
+            %tmp.64 = const :justification;
+            %tmp.65 = getm $.Toybox.Graphics;
+            %tmp.66 = getv %tmp.65 :TEXT_JUSTIFY_LEFT;
+            %tmp.67 = getm $.Toybox.Graphics;
+            %tmp.68 = getv %tmp.67 :TEXT_JUSTIFY_VCENTER;
+            %tmp.69 = bitor %tmp.66 %tmp.68;
+            %tmp.70 = dup %tmp.62;
+            %tmp.71 = aputv %tmp.70 %tmp.64 %tmp.69;
+            %tmp.73 = const :font;
+            %tmp.75 = lgetv %local_Rez_Fonts_zzIcon.1;
+            %tmp.76 = dup %tmp.71;
+            %tmp.77 = aputv %tmp.76 %tmp.73 %tmp.75;
+            %tmp.27 = newc %tmp.30 (%tmp.77);
+            lputv %rez_cmp_local_text_zzIcon.6 %tmp.27;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 79 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_text_title.7 = local;
+            %tmp.80 = getm $.Toybox.WatchUi;
+            %tmp.81 = getv function ? %tmp.80 :Text;
+            %tmp.82 = newd 6;
+            %tmp.84 = const :identifier;
+            %tmp.85 = "title";
+            %tmp.86 = dup %tmp.82;
+            %tmp.87 = aputv %tmp.86 %tmp.84 %tmp.85;
+            %tmp.89 = const :color;
+            %tmp.90 = getm $.Toybox.Graphics;
+            %tmp.91 = getv %tmp.90 :COLOR_BLACK;
+            %tmp.92 = dup %tmp.87;
+            %tmp.93 = aputv %tmp.92 %tmp.89 %tmp.91;
+            %tmp.95 = const :locX;
+            %tmp.97 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.98 = 55;
+            %tmp.99 = 100.0;
+            %tmp.100 = div %tmp.98 %tmp.99;
+            %tmp.101 = mul %tmp.97 %tmp.100;
+            %tmp.102 = dup %tmp.93;
+            %tmp.103 = aputv %tmp.102 %tmp.95 %tmp.101;
+            %tmp.105 = const :locY;
+            %tmp.107 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.108 = 15;
+            %tmp.109 = 100.0;
+            %tmp.110 = div %tmp.108 %tmp.109;
+            %tmp.111 = mul %tmp.107 %tmp.110;
+            %tmp.112 = dup %tmp.103;
+            %tmp.113 = aputv %tmp.112 %tmp.105 %tmp.111;
+            %tmp.115 = const :justification;
+            %tmp.116 = getm $.Toybox.Graphics;
+            %tmp.117 = getv %tmp.116 :TEXT_JUSTIFY_CENTER;
+            %tmp.118 = getm $.Toybox.Graphics;
+            %tmp.119 = getv %tmp.118 :TEXT_JUSTIFY_VCENTER;
+            %tmp.120 = bitor %tmp.117 %tmp.119;
+            %tmp.121 = dup %tmp.113;
+            %tmp.122 = aputv %tmp.121 %tmp.115 %tmp.120;
+            %tmp.124 = const :font;
+            %tmp.125 = getm $.Toybox.Graphics;
+            %tmp.126 = getv %tmp.125 :FONT_SMALL;
+            %tmp.127 = dup %tmp.122;
+            %tmp.128 = aputv %tmp.127 %tmp.124 %tmp.126;
+            %tmp.78 = newc %tmp.81 (%tmp.128);
+            lputv %rez_cmp_local_text_title.7 %tmp.78;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 81 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_text_subData.8 = local;
+            %tmp.131 = getm $.Toybox.WatchUi;
+            %tmp.132 = getv function ? %tmp.131 :Text;
+            %tmp.133 = newd 6;
+            %tmp.135 = const :identifier;
+            %tmp.136 = "subData";
+            %tmp.137 = dup %tmp.133;
+            %tmp.138 = aputv %tmp.137 %tmp.135 %tmp.136;
+            %tmp.140 = const :color;
+            %tmp.141 = getm $.Toybox.Graphics;
+            %tmp.142 = getv %tmp.141 :COLOR_BLACK;
+            %tmp.143 = dup %tmp.138;
+            %tmp.144 = aputv %tmp.143 %tmp.140 %tmp.142;
+            %tmp.146 = const :locX;
+            %tmp.148 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.149 = 87;
+            %tmp.150 = 100.0;
+            %tmp.151 = div %tmp.149 %tmp.150;
+            %tmp.152 = mul %tmp.148 %tmp.151;
+            %tmp.153 = dup %tmp.144;
+            %tmp.154 = aputv %tmp.153 %tmp.146 %tmp.152;
+            %tmp.156 = const :locY;
+            %tmp.158 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.159 = 55;
+            %tmp.160 = 100.0;
+            %tmp.161 = div %tmp.159 %tmp.160;
+            %tmp.162 = mul %tmp.158 %tmp.161;
+            %tmp.163 = dup %tmp.154;
+            %tmp.164 = aputv %tmp.163 %tmp.156 %tmp.162;
+            %tmp.166 = const :justification;
+            %tmp.167 = getm $.Toybox.Graphics;
+            %tmp.168 = getv %tmp.167 :TEXT_JUSTIFY_RIGHT;
+            %tmp.169 = getm $.Toybox.Graphics;
+            %tmp.170 = getv %tmp.169 :TEXT_JUSTIFY_VCENTER;
+            %tmp.171 = bitor %tmp.168 %tmp.170;
+            %tmp.172 = dup %tmp.164;
+            %tmp.173 = aputv %tmp.172 %tmp.166 %tmp.171;
+            %tmp.175 = const :font;
+            %tmp.177 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.178 = dup %tmp.173;
+            %tmp.179 = aputv %tmp.178 %tmp.175 %tmp.177;
+            %tmp.129 = newc %tmp.132 (%tmp.179);
+            lputv %rez_cmp_local_text_subData.8 %tmp.129;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 83 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_text_subUnit.9 = local;
+            %tmp.182 = getm $.Toybox.WatchUi;
+            %tmp.183 = getv function ? %tmp.182 :Text;
+            %tmp.184 = newd 6;
+            %tmp.186 = const :identifier;
+            %tmp.187 = "subUnit";
+            %tmp.188 = dup %tmp.184;
+            %tmp.189 = aputv %tmp.188 %tmp.186 %tmp.187;
+            %tmp.191 = const :color;
+            %tmp.192 = getm $.Toybox.Graphics;
+            %tmp.193 = getv %tmp.192 :COLOR_BLACK;
+            %tmp.194 = dup %tmp.189;
+            %tmp.195 = aputv %tmp.194 %tmp.191 %tmp.193;
+            %tmp.197 = const :locX;
+            %tmp.199 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.200 = 88;
+            %tmp.201 = 100.0;
+            %tmp.202 = div %tmp.200 %tmp.201;
+            %tmp.203 = mul %tmp.199 %tmp.202;
+            %tmp.204 = dup %tmp.195;
+            %tmp.205 = aputv %tmp.204 %tmp.197 %tmp.203;
+            %tmp.207 = const :locY;
+            %tmp.209 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.210 = 70;
+            %tmp.211 = 100.0;
+            %tmp.212 = div %tmp.210 %tmp.211;
+            %tmp.213 = mul %tmp.209 %tmp.212;
+            %tmp.214 = dup %tmp.205;
+            %tmp.215 = aputv %tmp.214 %tmp.207 %tmp.213;
+            %tmp.217 = const :justification;
+            %tmp.218 = getm $.Toybox.Graphics;
+            %tmp.219 = getv %tmp.218 :TEXT_JUSTIFY_LEFT;
+            %tmp.220 = getm $.Toybox.Graphics;
+            %tmp.221 = getv %tmp.220 :TEXT_JUSTIFY_VCENTER;
+            %tmp.222 = bitor %tmp.219 %tmp.221;
+            %tmp.223 = dup %tmp.215;
+            %tmp.224 = aputv %tmp.223 %tmp.217 %tmp.222;
+            %tmp.226 = const :font;
+            %tmp.228 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.229 = dup %tmp.224;
+            %tmp.230 = aputv %tmp.229 %tmp.226 %tmp.228;
+            %tmp.180 = newc %tmp.183 (%tmp.230);
+            lputv %rez_cmp_local_text_subUnit.9 %tmp.180;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 85 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_text_mainData.10 = local;
+            %tmp.233 = getm $.Toybox.WatchUi;
+            %tmp.234 = getv function ? %tmp.233 :Text;
+            %tmp.235 = newd 6;
+            %tmp.237 = const :identifier;
+            %tmp.238 = "mainData";
+            %tmp.239 = dup %tmp.235;
+            %tmp.240 = aputv %tmp.239 %tmp.237 %tmp.238;
+            %tmp.242 = const :color;
+            %tmp.243 = getm $.Toybox.Graphics;
+            %tmp.244 = getv %tmp.243 :COLOR_BLACK;
+            %tmp.245 = dup %tmp.240;
+            %tmp.246 = aputv %tmp.245 %tmp.242 %tmp.244;
+            %tmp.248 = const :locX;
+            %tmp.250 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.251 = 38;
+            %tmp.252 = 100.0;
+            %tmp.253 = div %tmp.251 %tmp.252;
+            %tmp.254 = mul %tmp.250 %tmp.253;
+            %tmp.255 = dup %tmp.246;
+            %tmp.256 = aputv %tmp.255 %tmp.248 %tmp.254;
+            %tmp.258 = const :locY;
+            %tmp.260 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.261 = 55;
+            %tmp.262 = 100.0;
+            %tmp.263 = div %tmp.261 %tmp.262;
+            %tmp.264 = mul %tmp.260 %tmp.263;
+            %tmp.265 = dup %tmp.256;
+            %tmp.266 = aputv %tmp.265 %tmp.258 %tmp.264;
+            %tmp.268 = const :justification;
+            %tmp.269 = getm $.Toybox.Graphics;
+            %tmp.270 = getv %tmp.269 :TEXT_JUSTIFY_RIGHT;
+            %tmp.271 = getm $.Toybox.Graphics;
+            %tmp.272 = getv %tmp.271 :TEXT_JUSTIFY_VCENTER;
+            %tmp.273 = bitor %tmp.270 %tmp.272;
+            %tmp.274 = dup %tmp.266;
+            %tmp.275 = aputv %tmp.274 %tmp.268 %tmp.273;
+            %tmp.277 = const :font;
+            %tmp.279 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.280 = dup %tmp.275;
+            %tmp.281 = aputv %tmp.280 %tmp.277 %tmp.279;
+            %tmp.231 = newc %tmp.234 (%tmp.281);
+            lputv %rez_cmp_local_text_mainData.10 %tmp.231;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 87 12 ]
+            [ "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_start" "c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop" ]
+            %rez_cmp_local_text_mainUnit.11 = local;
+            %tmp.284 = getm $.Toybox.WatchUi;
+            %tmp.285 = getv function ? %tmp.284 :Text;
+            %tmp.286 = newd 6;
+            %tmp.288 = const :identifier;
+            %tmp.289 = "mainUnit";
+            %tmp.290 = dup %tmp.286;
+            %tmp.291 = aputv %tmp.290 %tmp.288 %tmp.289;
+            %tmp.293 = const :color;
+            %tmp.294 = getm $.Toybox.Graphics;
+            %tmp.295 = getv %tmp.294 :COLOR_BLACK;
+            %tmp.296 = dup %tmp.291;
+            %tmp.297 = aputv %tmp.296 %tmp.293 %tmp.295;
+            %tmp.299 = const :locX;
+            %tmp.301 = lgetv %rez_cmp_local_var_dc_getWidth.4;
+            %tmp.302 = 39;
+            %tmp.303 = 100.0;
+            %tmp.304 = div %tmp.302 %tmp.303;
+            %tmp.305 = mul %tmp.301 %tmp.304;
+            %tmp.306 = dup %tmp.297;
+            %tmp.307 = aputv %tmp.306 %tmp.299 %tmp.305;
+            %tmp.309 = const :locY;
+            %tmp.311 = lgetv %rez_cmp_local_var_dc_getHeight.3;
+            %tmp.312 = 70;
+            %tmp.313 = 100.0;
+            %tmp.314 = div %tmp.312 %tmp.313;
+            %tmp.315 = mul %tmp.311 %tmp.314;
+            %tmp.316 = dup %tmp.307;
+            %tmp.317 = aputv %tmp.316 %tmp.309 %tmp.315;
+            %tmp.319 = const :justification;
+            %tmp.320 = getm $.Toybox.Graphics;
+            %tmp.321 = getv %tmp.320 :TEXT_JUSTIFY_LEFT;
+            %tmp.322 = getm $.Toybox.Graphics;
+            %tmp.323 = getv %tmp.322 :TEXT_JUSTIFY_VCENTER;
+            %tmp.324 = bitor %tmp.321 %tmp.323;
+            %tmp.325 = dup %tmp.317;
+            %tmp.326 = aputv %tmp.325 %tmp.319 %tmp.324;
+            %tmp.328 = const :font;
+            %tmp.330 = lgetv %local_Rez_Fonts_mainFont.2;
+            %tmp.331 = dup %tmp.326;
+            %tmp.332 = aputv %tmp.331 %tmp.328 %tmp.330;
+            %tmp.282 = newc %tmp.285 (%tmp.332);
+            lputv %rez_cmp_local_text_mainUnit.11 %tmp.282;
+[ "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen" 89 12 ]
+            %tmp.333 = newa 7 Array<WatchUi.Drawable>;
+            %tmp.335 = lgetv %rez_cmp_local_custom_drawable_20822488241935168173.5;
+            %tmp.336 = dup %tmp.333;
+            %tmp.337 = aputv %tmp.336 0 %tmp.335;
+            %tmp.339 = lgetv %rez_cmp_local_text_zzIcon.6;
+            %tmp.340 = dup %tmp.337;
+            %tmp.341 = aputv %tmp.340 1 %tmp.339;
+            %tmp.343 = lgetv %rez_cmp_local_text_title.7;
+            %tmp.344 = dup %tmp.341;
+            %tmp.345 = aputv %tmp.344 2 %tmp.343;
+            %tmp.347 = lgetv %rez_cmp_local_text_subData.8;
+            %tmp.348 = dup %tmp.345;
+            %tmp.349 = aputv %tmp.348 3 %tmp.347;
+            %tmp.351 = lgetv %rez_cmp_local_text_subUnit.9;
+            %tmp.352 = dup %tmp.349;
+            %tmp.353 = aputv %tmp.352 4 %tmp.351;
+            %tmp.355 = lgetv %rez_cmp_local_text_mainData.10;
+            %tmp.356 = dup %tmp.353;
+            %tmp.357 = aputv %tmp.356 5 %tmp.355;
+            %tmp.359 = lgetv %rez_cmp_local_text_mainUnit.11;
+            %tmp.360 = dup %tmp.357;
+            %tmp.361 = aputv %tmp.360 6 %tmp.359;
+            ret %tmp.361;
+c_dev_zzSpeed_bin_gen_006_B3121_00_source_Rez_mcgen_68_76_90_8_stop:
+        }
+    }
+    [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 93; ]
+    module Strings {
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 93; ]
+        <init> {
+        }
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 94; @position = 27; initialized = true; ]
+        var mSpeed_title as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 95; @position = 27; initialized = true; ]
+        var mDataMode_title as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 96; @position = 27; initialized = true; ]
+        var mSpeedMov_title as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 97; @position = 27; initialized = true; ]
+        var mSpeedAbs_title as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 98; @position = 27; initialized = true; ]
+        var appVersion_title as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 99; @position = 27; initialized = true; ]
+        var mNone_title as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 100; @position = 27; initialized = true; ]
+        var AppName as ResourceId;
+        [ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 101; @position = 27; initialized = true; ]
+        var mSpeedMax_title as ResourceId;
+    }
+}
+[ @file = "c:\dev\zzSpeed\bin\gen\006-B3121-00\source\Rez.mcgen"; @line = 1; ]
+<init> {
+}
