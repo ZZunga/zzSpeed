@@ -1,73 +1,73 @@
-[ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 1; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 1; ]
 import Toybox.Application;
-[ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 2; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 2; ]
 import Toybox.Lang;
-[ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 3; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 3; ]
 import Toybox.WatchUi;
-[ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 5; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 5; ]
 class zzSpeedApp extends Application.AppBase{
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 5; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 5; ]
     <init> {
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 5; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 5; ]
     static
     <init> {
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 7; @position = 16; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 7; @position = 16; ]
     private
     var dataField;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 9; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 9; ]
     function initialize() as Void {
-C_dev_zzSpeed_source_zzSpeedApp_mc_9_26_11_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedApp.mc" 10 8 ]
+D_workspace_zzSpeed_source_zzSpeedApp_mc_9_26_11_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedApp.mc" 10 8 ]
         %tmp.2 = getv ? :AppBase;
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-C_dev_zzSpeed_source_zzSpeedApp_mc_9_26_11_4_stop:
+D_workspace_zzSpeed_source_zzSpeedApp_mc_9_26_11_4_stop:
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 14; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 14; ]
     function onStart(state as Dictionary or Null) {
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 18; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 18; ]
     function onStop(state as Dictionary or Null) {
     }
     //! Return the initial view of your application here
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 22; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 22; ]
     function getInitialView() {
-C_dev_zzSpeed_source_zzSpeedApp_mc_22_30_25_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedApp.mc" 23 8 ]
+D_workspace_zzSpeed_source_zzSpeedApp_mc_22_30_25_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedApp.mc" 23 8 ]
         %tmp.4 = getv ? :zzSpeedView;
         %tmp.1 = newc %tmp.4 ();
         putv self :dataField %tmp.1;
-[ "C:\dev\zzSpeed\source\zzSpeedApp.mc" 24 8 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedApp.mc" 24 8 ]
         %tmp.5 = newa 1;
         %tmp.7 = getv ? :dataField;
         %tmp.8 = dup %tmp.5;
         %tmp.9 = aputv %tmp.8 0 %tmp.7;
         ret %tmp.9;
-C_dev_zzSpeed_source_zzSpeedApp_mc_22_30_25_4_stop:
+D_workspace_zzSpeed_source_zzSpeedApp_mc_22_30_25_4_stop:
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 28; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 28; ]
     function onSettingsChanged() {
-C_dev_zzSpeed_source_zzSpeedApp_mc_28_30_30_1_start:
-[ "C:\dev\zzSpeed\source\zzSpeedApp.mc" 29 2 ]
+D_workspace_zzSpeed_source_zzSpeedApp_mc_28_30_30_1_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedApp.mc" 29 2 ]
         %tmp.2 = getv ? :dataField;
         %tmp.3 = getv function %tmp.2 :initVariables;
         invoke %tmp.2 %tmp.3();
-C_dev_zzSpeed_source_zzSpeedApp_mc_28_30_30_1_stop:
+D_workspace_zzSpeed_source_zzSpeedApp_mc_28_30_30_1_stop:
     }
 }
-[ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 33; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 33; ]
 function getApp() as zzSpeedApp {
-C_dev_zzSpeed_source_zzSpeedApp_mc_33_32_35_0_start:
-[ "C:\dev\zzSpeed\source\zzSpeedApp.mc" 34 4 ]
+D_workspace_zzSpeed_source_zzSpeedApp_mc_33_32_35_0_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedApp.mc" 34 4 ]
     %tmp.1 = getm $.Toybox.Application;
     %tmp.2 = getv function %tmp.1 :getApp;
     %tmp.3 = invoke %tmp.1 %tmp.2();
     %tmp.4 = as %tmp.3 zzSpeedApp;
     ret %tmp.4;
-C_dev_zzSpeed_source_zzSpeedApp_mc_33_32_35_0_stop:
+D_workspace_zzSpeed_source_zzSpeedApp_mc_33_32_35_0_stop:
 }
-[ @file = "C:\dev\zzSpeed\source\zzSpeedApp.mc"; @line = 1; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedApp.mc"; @line = 1; ]
 <init> {
 }

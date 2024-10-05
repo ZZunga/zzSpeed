@@ -27,11 +27,6 @@ class zzSpeedView extends WatchUi.DataField {
         mNone
     }
 
-    function initialize() {
-        DataField.initialize();
-        initVariables();
-    }
-
     private var mSpeedValue = 0.0f;
     private var mSpeedSubValue = 0.0f;
 
@@ -45,6 +40,11 @@ class zzSpeedView extends WatchUi.DataField {
 
     private var mainFont;
     private var subFont;
+
+    function initialize() {
+        DataField.initialize();
+        initVariables();
+    }
 
     function initVariables() {
         mainFont = WatchUi.loadResource(Rez.Fonts.mainFont);
@@ -149,7 +149,7 @@ class zzSpeedView extends WatchUi.DataField {
                 mFieldMode = HalfField;
                 break;
         }
-       //  System.println("Edge Model : " + mEdgeModel + ", Data Field : " + mFieldMode);        
+        // System.println("Edge Model : " + mEdgeModel + ", Data Field : " + mFieldMode);        
     }
 
     function compute(info as Activity.Info) as Void {
@@ -172,7 +172,7 @@ class zzSpeedView extends WatchUi.DataField {
             case mSpeedAbs :
                 var et; var ed;
                 if (info has :elapsedTime && info.elapsedTime != null) {
-                    et = info.elapsedTime;
+                    et = info.elapsedTime / 1000.0;
                 } else {
                     et = 0;
                 }
@@ -255,6 +255,8 @@ class zzSpeedView extends WatchUi.DataField {
 
         if (mFieldMode != HalfField) {
             themedItems[:title].setText(mTitleValue);
+        } else {
+            mSubUnit = metric ? "k" : "m";
         }
 
         themedItems[:subData].setText(mSubData);

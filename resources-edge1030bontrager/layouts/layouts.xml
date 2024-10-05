@@ -2,31 +2,31 @@
     <!-- A generic, HalfField layout. -->
     <layout id="HalfLayout">
         <drawable class="Background" />
-        <label id="zzIcon" x="8%" y="25%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
+        <label id="zzIcon" x="6%" y="44%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="title" x="63%" y="25%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_CENTER|Gfx.TEXT_JUSTIFY_VCENTER" font="Gfx.FONT_SMALL" />
-        <label id="subData" x="78%" y="23%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.subFont" />
-        <label id="subUnit" x="80%" y="40%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.subFont" />
+        <label id="subData" x="75%" y="23%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.subFont" />
+        <label id="subUnit" x="78%" y="40%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="mainData" x="75%" y="65%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
-        <label id="mainUnit" x="78%" y="85%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
+        <label id="mainUnit" x="78%" y="75%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
     </layout>
     <!-- FullField layout. -->
     <layout id="FullLayout">
         <drawable class="Background" />
-        <label id="zzIcon" x="4%" y="25%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
+        <label id="zzIcon" x="3%" y="42%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="title" x="55%" y="25%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_CENTER|Gfx.TEXT_JUSTIFY_VCENTER" font="Gfx.FONT_SMALL" />
         <label id="subData" x="87%" y="65%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
-        <label id="subUnit" x="88%" y="85%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
+        <label id="subUnit" x="88%" y="75%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="mainData" x="38%" y="65%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
-        <label id="mainUnit" x="39%" y="85%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
+        <label id="mainUnit" x="39%" y="75%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
     </layout>
     <!-- DoubleField layout. -->
     <layout id="DoubleLayout">
         <drawable class="Background" />
-        <label id="zzIcon" x="4%" y="16%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
+        <label id="zzIcon" x="3%" y="22%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="title" x="55%" y="15%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_CENTER|Gfx.TEXT_JUSTIFY_VCENTER" font="Gfx.FONT_SMALL" />
         <label id="subData" x="87%" y="55%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
-        <label id="subUnit" x="88%" y="66%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
+        <label id="subUnit" x="88%" y="61%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="mainData" x="38%" y="55%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
-        <label id="mainUnit" x="39%" y="66%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
+        <label id="mainUnit" x="39%" y="61%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
     </layout>        
 </layouts>

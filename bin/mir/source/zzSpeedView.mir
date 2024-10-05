@@ -1,107 +1,107 @@
-[ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 1; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 1; ]
 import Toybox.Activity;
-[ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 2; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 2; ]
 import Toybox.Graphics;
-[ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 3; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 3; ]
 import Toybox.Lang;
-[ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 4; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 4; ]
 import Toybox.WatchUi;
-[ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 8; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 8; ]
 class zzSpeedView extends WatchUi.DataField{
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 8; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 8; ]
     <init> {
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 40 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 35 16 ]
         %tmp.2 = getv ? :Edge1040;
         putv self :mEdgeModel %tmp.2;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 41 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 36 16 ]
         %tmp.4 = getv ? :HalfField;
         putv self :mFieldMode %tmp.4;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 43 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 38 16 ]
         %tmp.6 = getv ? :mSpeedMov;
         putv self :mDataMode %tmp.6;
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 8; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 8; ]
     static
     <init> {
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 10; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 10; ]
     static
     enum {
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 11; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 11; @position = 8; ]
         Edge1050,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 12; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 12; @position = 8; ]
         Edge1040,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 13; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 13; @position = 8; ]
         Edge840,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 14; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 14; @position = 8; ]
         EdgeExplore
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 17; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 17; ]
     static
     enum {
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 18; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 18; @position = 8; ]
         HalfField,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 19; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 19; @position = 8; ]
         FullField,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 20; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 20; @position = 8; ]
         DoubleField
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 23; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 23; ]
     static
     enum {
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 24; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 24; @position = 8; ]
         mSpeedMov,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 25; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 25; @position = 8; ]
         mSpeedAbs,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 26; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 26; @position = 8; ]
         mSpeedMax,
-        [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 27; @position = 8; ]
+        [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 27; @position = 8; ]
         mNone
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 30; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 30; @position = 16; ]
+    private
+    var mSpeedValue = 0.0f;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 31; @position = 16; ]
+    private
+    var mSpeedSubValue = 0.0f;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 33; @position = 16; ]
+    private
+    var metric = true;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 35; @position = 16; ]
+    private
+    var mEdgeModel;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 36; @position = 16; ]
+    private
+    var mFieldMode;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 38; @position = 16; ]
+    private
+    var mDataMode;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 39; @position = 16; ]
+    private
+    var mTitleValue = "";
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 41; @position = 16; ]
+    private
+    var mainFont;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 42; @position = 16; ]
+    private
+    var subFont;
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 44; ]
     function initialize() as Void {
-C_dev_zzSpeed_source_zzSpeedView_mc_30_26_33_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 31 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_44_26_47_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 45 8 ]
         %tmp.2 = getv ? :DataField;
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 32 8 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 46 8 ]
         %tmp.4 = self;
         %tmp.5 = getv function %tmp.4 :initVariables;
         invoke %tmp.4 %tmp.5();
-C_dev_zzSpeed_source_zzSpeedView_mc_30_26_33_4_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_44_26_47_4_stop:
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 35; @position = 16; ]
-    private
-    var mSpeedValue = 0.0f;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 36; @position = 16; ]
-    private
-    var mSpeedSubValue = 0.0f;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 38; @position = 16; ]
-    private
-    var metric = true;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 40; @position = 16; ]
-    private
-    var mEdgeModel;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 41; @position = 16; ]
-    private
-    var mFieldMode;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 43; @position = 16; ]
-    private
-    var mDataMode;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 44; @position = 16; ]
-    private
-    var mTitleValue = "";
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 46; @position = 16; ]
-    private
-    var mainFont;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 47; @position = 16; ]
-    private
-    var subFont;
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 49; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 49; ]
     function initVariables() {
-C_dev_zzSpeed_source_zzSpeedView_mc_49_29_75_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 50 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_49_29_75_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 50 8 ]
         %tmp.1 = getm $.Toybox.WatchUi;
         %tmp.2 = getv function %tmp.1 :loadResource;
         %tmp.4 = getv ? :Rez;
@@ -109,7 +109,7 @@ C_dev_zzSpeed_source_zzSpeedView_mc_49_29_75_4_start:
         %tmp.6 = getv %tmp.5 :mainFont;
         %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
         putv self :mainFont %tmp.7;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 51 8 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 51 8 ]
         %tmp.8 = getm $.Toybox.WatchUi;
         %tmp.9 = getv function %tmp.8 :loadResource;
         %tmp.11 = getv ? :Rez;
@@ -117,43 +117,43 @@ C_dev_zzSpeed_source_zzSpeedView_mc_49_29_75_4_start:
         %tmp.13 = getv %tmp.12 :subFont;
         %tmp.14 = invoke %tmp.8 %tmp.9(%tmp.13);
         putv self :subFont %tmp.14;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 53 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_49_29_75_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_49_29_75_4_stop" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 53 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_49_29_75_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_49_29_75_4_stop" ]
         %settings.1 = local;
         %tmp.16 = getv ? :System;
         %tmp.17 = getv function %tmp.16 :getDeviceSettings;
         %tmp.18 = invoke %tmp.16 %tmp.17();
         lputv %settings.1 %tmp.18;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 54 2 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 54 2 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_stmt:
         %tmp.19 = lgetv %settings.1;
         %tmp.20 = getv %tmp.19 :elevationUnits;
         %tmp.22 = getv ? :System;
         %tmp.23 = getv %tmp.22 :UNIT_METRIC;
         %tmp.24 = eq %tmp.20 %tmp.23;
-        bf %tmp.24 @C_dev_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_54_53_56_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 55 12 ]
+        bf %tmp.24 @D_workspace_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_54_53_56_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 55 12 ]
         %tmp.25 = true;
         putv self :metric %tmp.25;
-C_dev_zzSpeed_source_zzSpeedView_mc_54_53_56_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_56_15_58_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 57 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_54_53_56_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_56_15_58_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 57 12 ]
         %tmp.26 = false;
         putv self :metric %tmp.26;
-C_dev_zzSpeed_source_zzSpeedView_mc_56_15_58_8_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 60 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_56_15_58_8_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 60 8 ]
         %tmp.28 = getv ? :Application;
         %tmp.29 = getv %tmp.28 :Properties;
         %tmp.30 = getv function %tmp.29 :getValue;
         %tmp.31 = "mDataMode";
         %tmp.32 = invoke %tmp.29 %tmp.30(%tmp.31);
         putv self :mDataMode %tmp.32;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 61 8 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 61 8 ]
         %tmp.33 = self;
         %tmp.34 = getv function %tmp.33 :loadResource;
         %tmp.36 = getv ? :Rez;
@@ -161,34 +161,34 @@ C_dev_zzSpeed_source_zzSpeedView_mc_54_2_58_8_if_end:
         %tmp.38 = getv %tmp.37 :mSpeed_title;
         %tmp.39 = invoke %tmp.33 %tmp.34(%tmp.38);
         putv self :mTitleValue %tmp.39;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 62 8 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 62 8 ]
         %tmp.41 = getv ? :mDataMode;
         push %tmp.41;
-        switch %tmp.41 @C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtBegin:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 63 12 ]
+        switch %tmp.41 @D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtBegin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 63 12 ]
         %tmp.42 = dup %tmp.41;
         %tmp.44 = getv ? :mSpeedMov;
         %tmp.45 = getv function %tmp.42 :equals;
         %tmp.46 = invoke %tmp.42 %tmp.45 (%tmp.44);
-        bt %tmp.46 @C_dev_zzSpeed_source_zzSpeedView_mc_63_12_65_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 66 12 ]
+        bt %tmp.46 @D_workspace_zzSpeed_source_zzSpeedView_mc_63_12_65_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 66 12 ]
         %tmp.47 = dup %tmp.41;
         %tmp.49 = getv ? :mSpeedAbs;
         %tmp.50 = getv function %tmp.47 :equals;
         %tmp.51 = invoke %tmp.47 %tmp.50 (%tmp.49);
-        bt %tmp.51 @C_dev_zzSpeed_source_zzSpeedView_mc_66_12_68_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 69 12 ]
+        bt %tmp.51 @D_workspace_zzSpeed_source_zzSpeedView_mc_66_12_68_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 69 12 ]
         %tmp.52 = dup %tmp.41;
         %tmp.54 = getv ? :mSpeedMax;
         %tmp.55 = getv function %tmp.52 :equals;
         %tmp.56 = invoke %tmp.52 %tmp.55 (%tmp.54);
-        bt %tmp.56 @C_dev_zzSpeed_source_zzSpeedView_mc_69_12_71_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 72 12 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtDefault:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_defaultCodeBegin;
-C_dev_zzSpeed_source_zzSpeedView_mc_63_12_65_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 64 16 ]
+        bt %tmp.56 @D_workspace_zzSpeed_source_zzSpeedView_mc_69_12_71_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 72 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtDefault:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_defaultCodeBegin;
+D_workspace_zzSpeed_source_zzSpeedView_mc_63_12_65_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 64 16 ]
         %tmp.57 = getv self :mTitleValue;
         %tmp.58 = "/";
         %tmp.59 = self;
@@ -200,10 +200,10 @@ C_dev_zzSpeed_source_zzSpeedView_mc_63_12_65_21_switchCase:
         %tmp.66 = add %tmp.58 %tmp.65;
         %tmp.67 = add %tmp.57 %tmp.66;
         putv self :mTitleValue dup %tmp.67;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 65 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_66_12_68_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 67 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 65 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_66_12_68_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 67 16 ]
         %tmp.68 = getv self :mTitleValue;
         %tmp.69 = "/";
         %tmp.70 = self;
@@ -215,10 +215,10 @@ C_dev_zzSpeed_source_zzSpeedView_mc_66_12_68_21_switchCase:
         %tmp.77 = add %tmp.69 %tmp.76;
         %tmp.78 = add %tmp.68 %tmp.77;
         putv self :mTitleValue dup %tmp.78;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 68 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_69_12_71_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 70 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 68 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_69_12_71_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 70 16 ]
         %tmp.79 = getv self :mTitleValue;
         %tmp.80 = "/";
         %tmp.81 = self;
@@ -230,23 +230,23 @@ C_dev_zzSpeed_source_zzSpeedView_mc_69_12_71_21_switchCase:
         %tmp.88 = add %tmp.80 %tmp.87;
         %tmp.89 = add %tmp.79 %tmp.88;
         putv self :mTitleValue dup %tmp.89;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 71 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_72_12_73_33_switchCase:
-C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_defaultCodeBegin:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 73 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 71 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_72_12_73_33_switchCase:
+D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_defaultCodeBegin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 73 16 ]
         %tmp.90 = getv self :mTitleValue;
         %tmp.91 = "";
         %tmp.92 = add %tmp.90 %tmp.91;
         putv self :mTitleValue dup %tmp.92;
-C_dev_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd:
+D_workspace_zzSpeed_source_zzSpeedView_mc_62_8_74_8_switchStmtEnd:
         pop;
-C_dev_zzSpeed_source_zzSpeedView_mc_49_29_75_4_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_49_29_75_4_stop:
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 77; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 77; ]
     function onLayout(dc as Dc) as Void {
-C_dev_zzSpeed_source_zzSpeedView_mc_77_40_89_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 78 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_77_40_89_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 78 8 ]
         %tmp.1 = self;
         %tmp.2 = getv function %tmp.1 :getDeviceModels;
         %tmp.3 = lgetv %dc;
@@ -256,28 +256,28 @@ C_dev_zzSpeed_source_zzSpeedView_mc_77_40_89_4_start:
         %tmp.7 = getv function %tmp.6 :getHeight;
         %tmp.8 = invoke %tmp.6 %tmp.7();
         invoke %tmp.1 %tmp.2(%tmp.5, %tmp.8);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 79 8 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 79 8 ]
         %tmp.10 = getv ? :mFieldMode;
         push %tmp.10;
-        switch %tmp.10 @C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtBegin:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 80 12 ]
+        switch %tmp.10 @D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtBegin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 80 12 ]
         %tmp.11 = dup %tmp.10;
         %tmp.13 = getv ? :FullField;
         %tmp.14 = getv function %tmp.11 :equals;
         %tmp.15 = invoke %tmp.11 %tmp.14 (%tmp.13);
-        bt %tmp.15 @C_dev_zzSpeed_source_zzSpeedView_mc_80_12_82_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 83 12 ]
+        bt %tmp.15 @D_workspace_zzSpeed_source_zzSpeedView_mc_80_12_82_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 83 12 ]
         %tmp.16 = dup %tmp.10;
         %tmp.18 = getv ? :DoubleField;
         %tmp.19 = getv function %tmp.16 :equals;
         %tmp.20 = invoke %tmp.16 %tmp.19 (%tmp.18);
-        bt %tmp.20 @C_dev_zzSpeed_source_zzSpeedView_mc_83_12_85_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 86 12 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtDefault:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_defaultCodeBegin;
-C_dev_zzSpeed_source_zzSpeedView_mc_80_12_82_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 81 16 ]
+        bt %tmp.20 @D_workspace_zzSpeed_source_zzSpeedView_mc_83_12_85_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 86 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtDefault:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_defaultCodeBegin;
+D_workspace_zzSpeed_source_zzSpeedView_mc_80_12_82_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 81 16 ]
         %tmp.22 = getv ? :View;
         %tmp.23 = getv function %tmp.22 :setLayout;
         %tmp.25 = getv ? :Rez;
@@ -286,10 +286,10 @@ C_dev_zzSpeed_source_zzSpeedView_mc_80_12_82_21_switchCase:
         %tmp.29 = lgetv %dc;
         %tmp.30 = invoke %tmp.26 %tmp.27(%tmp.29);
         invoke %tmp.22 %tmp.23(%tmp.30);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 82 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_83_12_85_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 84 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 82 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_83_12_85_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 84 16 ]
         %tmp.32 = getv ? :View;
         %tmp.33 = getv function %tmp.32 :setLayout;
         %tmp.35 = getv ? :Rez;
@@ -298,11 +298,11 @@ C_dev_zzSpeed_source_zzSpeedView_mc_83_12_85_21_switchCase:
         %tmp.39 = lgetv %dc;
         %tmp.40 = invoke %tmp.36 %tmp.37(%tmp.39);
         invoke %tmp.32 %tmp.33(%tmp.40);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 85 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_86_12_87_58_switchCase:
-C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_defaultCodeBegin:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 87 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 85 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_86_12_87_58_switchCase:
+D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_defaultCodeBegin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 87 16 ]
         %tmp.42 = getv ? :View;
         %tmp.43 = getv function %tmp.42 :setLayout;
         %tmp.45 = getv ? :Rez;
@@ -311,570 +311,572 @@ C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_defaultCodeBegin:
         %tmp.49 = lgetv %dc;
         %tmp.50 = invoke %tmp.46 %tmp.47(%tmp.49);
         invoke %tmp.42 %tmp.43(%tmp.50);
-C_dev_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd:
+D_workspace_zzSpeed_source_zzSpeedView_mc_79_8_88_8_switchStmtEnd:
         pop;
-C_dev_zzSpeed_source_zzSpeedView_mc_77_40_89_4_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_77_40_89_4_stop:
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 92; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 92; ]
     function getDeviceModels(width, height) as Void {
-C_dev_zzSpeed_source_zzSpeedView_mc_92_52_153_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 93 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_92_52_153_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 93 8 ]
         %tmp.2 = lgetv %width;
         push %tmp.2;
-        switch %tmp.2 @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtBegin:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 95 12 ]
+        switch %tmp.2 @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtBegin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 95 12 ]
         %tmp.3 = dup %tmp.2;
         %tmp.4 = 239;
         %tmp.5 = getv function %tmp.3 :equals;
         %tmp.6 = invoke %tmp.3 %tmp.5 (%tmp.4);
-        bt %tmp.6 @C_dev_zzSpeed_source_zzSpeedView_mc_95_12_98_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 99 12 ]
+        bt %tmp.6 @D_workspace_zzSpeed_source_zzSpeedView_mc_95_12_98_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 99 12 ]
         %tmp.7 = dup %tmp.2;
         %tmp.8 = 480;
         %tmp.9 = getv function %tmp.7 :equals;
         %tmp.10 = invoke %tmp.7 %tmp.9 (%tmp.8);
-        bt %tmp.10 @C_dev_zzSpeed_source_zzSpeedView_mc_99_12_106_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 108 12 ]
+        bt %tmp.10 @D_workspace_zzSpeed_source_zzSpeedView_mc_99_12_106_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 108 12 ]
         %tmp.11 = dup %tmp.2;
         %tmp.12 = 140;
         %tmp.13 = getv function %tmp.11 :equals;
         %tmp.14 = invoke %tmp.11 %tmp.13 (%tmp.12);
-        bt %tmp.14 @C_dev_zzSpeed_source_zzSpeedView_mc_108_12_111_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 112 12 ]
+        bt %tmp.14 @D_workspace_zzSpeed_source_zzSpeedView_mc_108_12_111_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 112 12 ]
         %tmp.15 = dup %tmp.2;
         %tmp.16 = 282;
         %tmp.17 = getv function %tmp.15 :equals;
         %tmp.18 = invoke %tmp.15 %tmp.17 (%tmp.16);
-        bt %tmp.18 @C_dev_zzSpeed_source_zzSpeedView_mc_112_12_119_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 121 12 ]
+        bt %tmp.18 @D_workspace_zzSpeed_source_zzSpeedView_mc_112_12_119_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 121 12 ]
         %tmp.19 = dup %tmp.2;
         %tmp.20 = 122;
         %tmp.21 = getv function %tmp.19 :equals;
         %tmp.22 = invoke %tmp.19 %tmp.21 (%tmp.20);
-        bt %tmp.22 @C_dev_zzSpeed_source_zzSpeedView_mc_121_12_124_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 125 12 ]
+        bt %tmp.22 @D_workspace_zzSpeed_source_zzSpeedView_mc_121_12_124_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 125 12 ]
         %tmp.23 = dup %tmp.2;
         %tmp.24 = 246;
         %tmp.25 = getv function %tmp.23 :equals;
         %tmp.26 = invoke %tmp.23 %tmp.25 (%tmp.24);
-        bt %tmp.26 @C_dev_zzSpeed_source_zzSpeedView_mc_125_12_132_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 134 12 ]
+        bt %tmp.26 @D_workspace_zzSpeed_source_zzSpeedView_mc_125_12_132_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 134 12 ]
         %tmp.27 = dup %tmp.2;
         %tmp.28 = 119;
         %tmp.29 = getv function %tmp.27 :equals;
         %tmp.30 = invoke %tmp.27 %tmp.29 (%tmp.28);
-        bt %tmp.30 @C_dev_zzSpeed_source_zzSpeedView_mc_134_12_137_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 138 12 ]
+        bt %tmp.30 @D_workspace_zzSpeed_source_zzSpeedView_mc_134_12_137_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 138 12 ]
         %tmp.31 = dup %tmp.2;
         %tmp.32 = 240;
         %tmp.33 = getv function %tmp.31 :equals;
         %tmp.34 = invoke %tmp.31 %tmp.33 (%tmp.32);
-        bt %tmp.34 @C_dev_zzSpeed_source_zzSpeedView_mc_138_12_145_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 147 12 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtDefault:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_defaultCodeBegin;
-C_dev_zzSpeed_source_zzSpeedView_mc_95_12_98_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 96 16 ]
+        bt %tmp.34 @D_workspace_zzSpeed_source_zzSpeedView_mc_138_12_145_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 147 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtDefault:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_defaultCodeBegin;
+D_workspace_zzSpeed_source_zzSpeedView_mc_95_12_98_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 96 16 ]
         %tmp.36 = getv ? :Edge1050;
         putv self :mEdgeModel %tmp.36;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 97 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 97 16 ]
         %tmp.38 = getv ? :HalfField;
         putv self :mFieldMode %tmp.38;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 98 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_99_12_106_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 100 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 98 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_99_12_106_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 100 16 ]
         %tmp.40 = getv ? :Edge1050;
         putv self :mEdgeModel %tmp.40;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 101 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 101 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_stmt:
         %tmp.42 = lgetv %height;
         %tmp.43 = 315;
         %tmp.44 = gt %tmp.42 %tmp.43;
-        bf %tmp.44 @C_dev_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_101_34_103_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 102 20 ]
+        bf %tmp.44 @D_workspace_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_101_34_103_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 102 20 ]
         %tmp.46 = getv ? :DoubleField;
         putv self :mFieldMode %tmp.46;
-C_dev_zzSpeed_source_zzSpeedView_mc_101_34_103_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_103_23_105_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 104 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_101_34_103_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_103_23_105_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 104 20 ]
         %tmp.48 = getv ? :FullField;
         putv self :mFieldMode %tmp.48;
-C_dev_zzSpeed_source_zzSpeedView_mc_103_23_105_16_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 106 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_108_12_111_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 109 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_103_23_105_16_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_101_16_105_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 106 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_108_12_111_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 109 16 ]
         %tmp.50 = getv ? :Edge1040;
         putv self :mEdgeModel %tmp.50;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 110 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 110 16 ]
         %tmp.52 = getv ? :HalfField;
         putv self :mFieldMode %tmp.52;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 111 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_112_12_119_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 113 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 111 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_112_12_119_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 113 16 ]
         %tmp.54 = getv ? :Edge1040;
         putv self :mEdgeModel %tmp.54;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 114 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 114 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_stmt:
         %tmp.56 = lgetv %height;
         %tmp.57 = 185;
         %tmp.58 = gt %tmp.56 %tmp.57;
-        bf %tmp.58 @C_dev_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_114_34_116_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 115 20 ]
+        bf %tmp.58 @D_workspace_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_114_34_116_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 115 20 ]
         %tmp.60 = getv ? :DoubleField;
         putv self :mFieldMode %tmp.60;
-C_dev_zzSpeed_source_zzSpeedView_mc_114_34_116_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_116_23_118_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 117 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_114_34_116_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_116_23_118_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 117 20 ]
         %tmp.62 = getv ? :FullField;
         putv self :mFieldMode %tmp.62;
-C_dev_zzSpeed_source_zzSpeedView_mc_116_23_118_16_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 119 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_121_12_124_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 122 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_116_23_118_16_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_114_16_118_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 119 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_121_12_124_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 122 16 ]
         %tmp.64 = getv ? :Edge840;
         putv self :mEdgeModel %tmp.64;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 123 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 123 16 ]
         %tmp.66 = getv ? :HalfField;
         putv self :mFieldMode %tmp.66;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 124 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_125_12_132_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 126 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 124 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_125_12_132_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 126 16 ]
         %tmp.68 = getv ? :Edge840;
         putv self :mEdgeModel %tmp.68;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 127 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 127 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_stmt:
         %tmp.70 = lgetv %height;
         %tmp.71 = 125;
         %tmp.72 = gt %tmp.70 %tmp.71;
-        bf %tmp.72 @C_dev_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_127_34_129_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 128 20 ]
+        bf %tmp.72 @D_workspace_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_127_34_129_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 128 20 ]
         %tmp.74 = getv ? :DoubleField;
         putv self :mFieldMode %tmp.74;
-C_dev_zzSpeed_source_zzSpeedView_mc_127_34_129_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_129_23_131_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 130 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_127_34_129_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_129_23_131_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 130 20 ]
         %tmp.76 = getv ? :FullField;
         putv self :mFieldMode %tmp.76;
-C_dev_zzSpeed_source_zzSpeedView_mc_129_23_131_16_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 132 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_134_12_137_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 135 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_129_23_131_16_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_127_16_131_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 132 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_134_12_137_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 135 16 ]
         %tmp.78 = getv ? :EdgeExplore;
         putv self :mEdgeModel %tmp.78;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 136 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 136 16 ]
         %tmp.80 = getv ? :HalfField;
         putv self :mFieldMode %tmp.80;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 137 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_138_12_145_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 139 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 137 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_138_12_145_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 139 16 ]
         %tmp.82 = getv ? :EdgeExplore;
         putv self :mEdgeModel %tmp.82;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 140 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 140 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_stmt:
         %tmp.84 = lgetv %height;
         %tmp.85 = 155;
         %tmp.86 = gt %tmp.84 %tmp.85;
-        bf %tmp.86 @C_dev_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_140_34_142_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 141 20 ]
+        bf %tmp.86 @D_workspace_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_140_34_142_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 141 20 ]
         %tmp.88 = getv ? :DoubleField;
         putv self :mFieldMode %tmp.88;
-C_dev_zzSpeed_source_zzSpeedView_mc_140_34_142_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_142_23_144_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 143 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_140_34_142_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_142_23_144_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 143 20 ]
         %tmp.90 = getv ? :FullField;
         putv self :mFieldMode %tmp.90;
-C_dev_zzSpeed_source_zzSpeedView_mc_142_23_144_16_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 145 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_147_12_150_21_switchCase:
-C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_defaultCodeBegin:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 148 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_142_23_144_16_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_140_16_144_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 145 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_147_12_150_21_switchCase:
+D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_defaultCodeBegin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 148 16 ]
         %tmp.92 = getv ? :Edge1040;
         putv self :mEdgeModel %tmp.92;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 149 16 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 149 16 ]
         %tmp.94 = getv ? :HalfField;
         putv self :mFieldMode %tmp.94;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 150 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 150 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_93_8_151_8_switchStmtEnd:
         pop;
-C_dev_zzSpeed_source_zzSpeedView_mc_92_52_153_4_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_92_52_153_4_stop:
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 155; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 155; ]
     function compute(info as Activity.Info) as Void {
-C_dev_zzSpeed_source_zzSpeedView_mc_155_52_196_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 156 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_155_52_196_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_155_52_196_4_stop" ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_155_52_196_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 156 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_155_52_196_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_155_52_196_4_stop" ]
         %val.1 = local;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 157 5 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_stmt:
-C_dev_zzSpeed_source_zzSpeedView_mc_157_9_157_56_begin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 157 5 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_stmt:
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_9_157_56_begin:
         %tmp.2 = lgetv %info;
         %tmp.4 = const :currentSpeed;
         %tmp.5 = canhazplz %tmp.2 %tmp.4;
-        bf %tmp.5 @C_dev_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_157_35_157_56_true:
+        bf %tmp.5 @D_workspace_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_35_157_56_true:
         %tmp.6 = lgetv %info;
         %tmp.7 = as %tmp.6 { (interface { var currentSpeed; }) };
         %tmp.8 = getv %tmp.7 :currentSpeed;
         %tmp.9 = null;
         %tmp.10 = ne %tmp.8 %tmp.9;
         push %tmp.10;
-C_dev_zzSpeed_source_zzSpeedView_mc_157_35_157_56_end:
-        %tmp.11 = phi [%tmp.5 @C_dev_zzSpeed_source_zzSpeedView_mc_157_9_157_56_begin] [%tmp.10 @C_dev_zzSpeed_source_zzSpeedView_mc_157_35_157_56_true] [%tmp.11 @C_dev_zzSpeed_source_zzSpeedView_mc_157_35_157_56_end];
-        bf %tmp.11 @C_dev_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_157_62_160_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 158 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_35_157_56_end:
+        %tmp.11 = phi [%tmp.5 @D_workspace_zzSpeed_source_zzSpeedView_mc_157_9_157_56_begin] [%tmp.10 @D_workspace_zzSpeed_source_zzSpeedView_mc_157_35_157_56_true] [%tmp.11 @D_workspace_zzSpeed_source_zzSpeedView_mc_157_35_157_56_end];
+        bf %tmp.11 @D_workspace_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_62_160_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 158 12 ]
         %tmp.12 = lgetv %info;
         %tmp.13 = as %tmp.12 { (interface { var currentSpeed; }) };
         %tmp.14 = getv %tmp.13 :currentSpeed;
         lputv %val.1 %tmp.14;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 159 12 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_begin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 159 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_begin:
         %tmp.16 = getv ? :metric;
-        bf %tmp.16 @C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_true:
+        bf %tmp.16 @D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_true:
         %tmp.18 = lgetv %val.1;
         %tmp.19 = 3.6;
         %tmp.20 = mul %tmp.18 %tmp.19;
         push %tmp.20;
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_false:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_false:
         %tmp.22 = lgetv %val.1;
         %tmp.23 = 2.23694;
         %tmp.24 = mul %tmp.22 %tmp.23;
         push %tmp.24;
-C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_end:
-        %tmp.25 = phi [%tmp.16 @C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_begin] [%tmp.20 @C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_true] [%tmp.24 @C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_false] [%tmp.25 @C_dev_zzSpeed_source_zzSpeedView_mc_159_26_159_53_end];
+D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_end:
+        %tmp.25 = phi [%tmp.16 @D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_begin] [%tmp.20 @D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_true] [%tmp.24 @D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_false] [%tmp.25 @D_workspace_zzSpeed_source_zzSpeedView_mc_159_26_159_53_end];
         putv self :mSpeedValue %tmp.25;
-C_dev_zzSpeed_source_zzSpeedView_mc_157_62_160_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_160_15_163_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 161 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_62_160_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_160_15_163_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 161 12 ]
         %tmp.26 = 0.0f;
         putv self :mSpeedValue %tmp.26;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 162 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 162 12 ]
         ret ?;
-C_dev_zzSpeed_source_zzSpeedView_mc_160_15_163_8_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 165 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_160_15_163_8_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_157_5_163_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 165 8 ]
         %tmp.28 = getv ? :mDataMode;
         push %tmp.28;
-        switch %tmp.28 @C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtBegin:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 166 12 ]
+        switch %tmp.28 @D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtBegin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 166 12 ]
         %tmp.29 = dup %tmp.28;
         %tmp.31 = getv ? :mSpeedMov;
         %tmp.32 = getv function %tmp.29 :equals;
         %tmp.33 = invoke %tmp.29 %tmp.32 (%tmp.31);
-        bt %tmp.33 @C_dev_zzSpeed_source_zzSpeedView_mc_166_12_171_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 172 12 ]
+        bt %tmp.33 @D_workspace_zzSpeed_source_zzSpeedView_mc_166_12_171_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 172 12 ]
         %tmp.34 = dup %tmp.28;
         %tmp.36 = getv ? :mSpeedAbs;
         %tmp.37 = getv function %tmp.34 :equals;
         %tmp.38 = invoke %tmp.34 %tmp.37 (%tmp.36);
-        bt %tmp.38 @C_dev_zzSpeed_source_zzSpeedView_mc_172_12_187_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 188 12 ]
+        bt %tmp.38 @D_workspace_zzSpeed_source_zzSpeedView_mc_172_12_187_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 188 12 ]
         %tmp.39 = dup %tmp.28;
         %tmp.41 = getv ? :mSpeedMax;
         %tmp.42 = getv function %tmp.39 :equals;
         %tmp.43 = invoke %tmp.39 %tmp.42 (%tmp.41);
-        bt %tmp.43 @C_dev_zzSpeed_source_zzSpeedView_mc_188_12_193_21_switchCase;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 194 12 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtDefault:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_defaultCodeBegin;
-C_dev_zzSpeed_source_zzSpeedView_mc_166_12_171_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 167 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_stmt:
-C_dev_zzSpeed_source_zzSpeedView_mc_167_20_167_67_begin:
+        bt %tmp.43 @D_workspace_zzSpeed_source_zzSpeedView_mc_188_12_193_21_switchCase;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 194 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtDefault:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_defaultCodeBegin;
+D_workspace_zzSpeed_source_zzSpeedView_mc_166_12_171_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 167 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_stmt:
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_20_167_67_begin:
         %tmp.45 = lgetv %info;
         %tmp.47 = const :averageSpeed;
         %tmp.48 = canhazplz %tmp.45 %tmp.47;
-        bf %tmp.48 @C_dev_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_167_46_167_67_true:
+        bf %tmp.48 @D_workspace_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_46_167_67_true:
         %tmp.49 = lgetv %info;
         %tmp.50 = as %tmp.49 { (interface { var averageSpeed; }) };
         %tmp.51 = getv %tmp.50 :averageSpeed;
         %tmp.52 = null;
         %tmp.53 = ne %tmp.51 %tmp.52;
         push %tmp.53;
-C_dev_zzSpeed_source_zzSpeedView_mc_167_46_167_67_end:
-        %tmp.54 = phi [%tmp.48 @C_dev_zzSpeed_source_zzSpeedView_mc_167_20_167_67_begin] [%tmp.53 @C_dev_zzSpeed_source_zzSpeedView_mc_167_46_167_67_true] [%tmp.54 @C_dev_zzSpeed_source_zzSpeedView_mc_167_46_167_67_end];
-        bf %tmp.54 @C_dev_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_167_73_170_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 168 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_46_167_67_end:
+        %tmp.54 = phi [%tmp.48 @D_workspace_zzSpeed_source_zzSpeedView_mc_167_20_167_67_begin] [%tmp.53 @D_workspace_zzSpeed_source_zzSpeedView_mc_167_46_167_67_true] [%tmp.54 @D_workspace_zzSpeed_source_zzSpeedView_mc_167_46_167_67_end];
+        bf %tmp.54 @D_workspace_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_73_170_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 168 20 ]
         %tmp.55 = lgetv %info;
         %tmp.56 = as %tmp.55 { (interface { var averageSpeed; }) };
         %tmp.57 = getv %tmp.56 :averageSpeed;
         lputv %val.1 %tmp.57;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 169 20 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_begin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 169 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_begin:
         %tmp.59 = getv ? :metric;
-        bf %tmp.59 @C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_true:
+        bf %tmp.59 @D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_true:
         %tmp.61 = lgetv %val.1;
         %tmp.62 = 3.6;
         %tmp.63 = mul %tmp.61 %tmp.62;
         push %tmp.63;
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_false:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_false:
         %tmp.65 = lgetv %val.1;
         %tmp.66 = 2.23694;
         %tmp.67 = mul %tmp.65 %tmp.66;
         push %tmp.67;
-C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_end:
-        %tmp.68 = phi [%tmp.59 @C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_begin] [%tmp.63 @C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_true] [%tmp.67 @C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_false] [%tmp.68 @C_dev_zzSpeed_source_zzSpeedView_mc_169_37_169_64_end];
+D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_end:
+        %tmp.68 = phi [%tmp.59 @D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_begin] [%tmp.63 @D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_true] [%tmp.67 @D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_false] [%tmp.68 @D_workspace_zzSpeed_source_zzSpeedView_mc_169_37_169_64_end];
         putv self :mSpeedSubValue %tmp.68;
-C_dev_zzSpeed_source_zzSpeedView_mc_167_73_170_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 171 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_172_12_187_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 173 16 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtBegin" "C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd" ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_73_170_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_167_16_170_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 171 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_172_12_187_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 173 16 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtBegin" "D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd" ]
         %et.2 = local;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 173 24 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtBegin" "C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 173 24 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtBegin" "D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd" ]
         %ed.3 = local;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 174 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_stmt:
-C_dev_zzSpeed_source_zzSpeedView_mc_174_20_174_65_begin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 174 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_stmt:
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_20_174_65_begin:
         %tmp.70 = lgetv %info;
         %tmp.72 = const :elapsedTime;
         %tmp.73 = canhazplz %tmp.70 %tmp.72;
-        bf %tmp.73 @C_dev_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_174_45_174_65_true:
+        bf %tmp.73 @D_workspace_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_45_174_65_true:
         %tmp.74 = lgetv %info;
         %tmp.75 = as %tmp.74 { (interface { var elapsedTime; }) };
         %tmp.76 = getv %tmp.75 :elapsedTime;
         %tmp.77 = null;
         %tmp.78 = ne %tmp.76 %tmp.77;
         push %tmp.78;
-C_dev_zzSpeed_source_zzSpeedView_mc_174_45_174_65_end:
-        %tmp.79 = phi [%tmp.73 @C_dev_zzSpeed_source_zzSpeedView_mc_174_20_174_65_begin] [%tmp.78 @C_dev_zzSpeed_source_zzSpeedView_mc_174_45_174_65_true] [%tmp.79 @C_dev_zzSpeed_source_zzSpeedView_mc_174_45_174_65_end];
-        bf %tmp.79 @C_dev_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_174_71_176_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 175 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_45_174_65_end:
+        %tmp.79 = phi [%tmp.73 @D_workspace_zzSpeed_source_zzSpeedView_mc_174_20_174_65_begin] [%tmp.78 @D_workspace_zzSpeed_source_zzSpeedView_mc_174_45_174_65_true] [%tmp.79 @D_workspace_zzSpeed_source_zzSpeedView_mc_174_45_174_65_end];
+        bf %tmp.79 @D_workspace_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_71_176_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 175 20 ]
         %tmp.80 = lgetv %info;
         %tmp.81 = as %tmp.80 { (interface { var elapsedTime; }) };
         %tmp.82 = getv %tmp.81 :elapsedTime;
-        lputv %et.2 %tmp.82;
-C_dev_zzSpeed_source_zzSpeedView_mc_174_71_176_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_176_23_178_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 177 20 ]
-        %tmp.83 = 0;
-        lputv %et.2 %tmp.83;
-C_dev_zzSpeed_source_zzSpeedView_mc_176_23_178_16_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 179 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_stmt:
-C_dev_zzSpeed_source_zzSpeedView_mc_179_20_179_73_begin:
-        %tmp.85 = lgetv %info;
-        %tmp.87 = const :elapsedDistance;
-        %tmp.88 = canhazplz %tmp.85 %tmp.87;
-        bf %tmp.88 @C_dev_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_179_49_179_73_true:
-        %tmp.89 = lgetv %info;
-        %tmp.90 = as %tmp.89 { (interface { var elapsedDistance; }) };
-        %tmp.91 = getv %tmp.90 :elapsedDistance;
-        %tmp.92 = null;
-        %tmp.93 = ne %tmp.91 %tmp.92;
-        push %tmp.93;
-C_dev_zzSpeed_source_zzSpeedView_mc_179_49_179_73_end:
-        %tmp.94 = phi [%tmp.88 @C_dev_zzSpeed_source_zzSpeedView_mc_179_20_179_73_begin] [%tmp.93 @C_dev_zzSpeed_source_zzSpeedView_mc_179_49_179_73_true] [%tmp.94 @C_dev_zzSpeed_source_zzSpeedView_mc_179_49_179_73_end];
-        bf %tmp.94 @C_dev_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_179_79_181_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 180 20 ]
-        %tmp.95 = lgetv %info;
-        %tmp.96 = as %tmp.95 { (interface { var elapsedDistance; }) };
-        %tmp.97 = getv %tmp.96 :elapsedDistance;
-        lputv %ed.3 %tmp.97;
-C_dev_zzSpeed_source_zzSpeedView_mc_179_79_181_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_181_23_183_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 182 20 ]
-        %tmp.98 = 0;
-        lputv %ed.3 %tmp.98;
-C_dev_zzSpeed_source_zzSpeedView_mc_181_23_183_16_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 184 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_stmt:
-        %tmp.100 = lgetv %et.2;
-        %tmp.101 = 0;
-        %tmp.102 = gt %tmp.100 %tmp.101;
-        bf %tmp.102 @C_dev_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_184_28_186_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 185 20 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_begin:
-        %tmp.104 = getv ? :metric;
-        bf %tmp.104 @C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_true:
-        %tmp.106 = lgetv %ed.3;
-        %tmp.108 = lgetv %et.2;
-        %tmp.109 = div %tmp.106 %tmp.108;
-        %tmp.110 = 3.6;
-        %tmp.111 = mul %tmp.109 %tmp.110;
-        push %tmp.111;
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_false:
-        %tmp.113 = lgetv %ed.3;
-        %tmp.115 = lgetv %et.2;
-        %tmp.116 = div %tmp.113 %tmp.115;
-        %tmp.117 = 2.23694;
-        %tmp.118 = mul %tmp.116 %tmp.117;
-        push %tmp.118;
-C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_end:
-        %tmp.119 = phi [%tmp.104 @C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_begin] [%tmp.111 @C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_true] [%tmp.118 @C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_false] [%tmp.119 @C_dev_zzSpeed_source_zzSpeedView_mc_185_37_185_72_end];
-        putv self :mSpeedSubValue %tmp.119;
-C_dev_zzSpeed_source_zzSpeedView_mc_184_28_186_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 187 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_188_12_193_21_switchCase:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 189 16 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_stmt:
-C_dev_zzSpeed_source_zzSpeedView_mc_189_20_189_59_begin:
-        %tmp.121 = lgetv %info;
-        %tmp.123 = const :maxSpeed;
-        %tmp.124 = canhazplz %tmp.121 %tmp.123;
-        bf %tmp.124 @C_dev_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_189_42_189_59_true:
-        %tmp.125 = lgetv %info;
-        %tmp.126 = as %tmp.125 { (interface { var maxSpeed; }) };
-        %tmp.127 = getv %tmp.126 :maxSpeed;
-        %tmp.128 = null;
-        %tmp.129 = ne %tmp.127 %tmp.128;
-        push %tmp.129;
-C_dev_zzSpeed_source_zzSpeedView_mc_189_42_189_59_end:
-        %tmp.130 = phi [%tmp.124 @C_dev_zzSpeed_source_zzSpeedView_mc_189_20_189_59_begin] [%tmp.129 @C_dev_zzSpeed_source_zzSpeedView_mc_189_42_189_59_true] [%tmp.130 @C_dev_zzSpeed_source_zzSpeedView_mc_189_42_189_59_end];
-        bf %tmp.130 @C_dev_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_189_65_192_16_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 190 20 ]
-        %tmp.131 = lgetv %info;
-        %tmp.132 = as %tmp.131 { (interface { var maxSpeed; }) };
-        %tmp.133 = getv %tmp.132 :maxSpeed;
-        lputv %val.1 %tmp.133;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 191 20 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_begin:
-        %tmp.135 = getv ? :metric;
-        bf %tmp.135 @C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_true:
-        %tmp.137 = lgetv %val.1;
-        %tmp.138 = 3.6;
-        %tmp.139 = mul %tmp.137 %tmp.138;
-        push %tmp.139;
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_false:
-        %tmp.141 = lgetv %val.1;
-        %tmp.142 = 2.23694;
-        %tmp.143 = mul %tmp.141 %tmp.142;
-        push %tmp.143;
-C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_end:
-        %tmp.144 = phi [%tmp.135 @C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_begin] [%tmp.139 @C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_true] [%tmp.143 @C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_false] [%tmp.144 @C_dev_zzSpeed_source_zzSpeedView_mc_191_37_191_64_end];
-        putv self :mSpeedSubValue %tmp.144;
-C_dev_zzSpeed_source_zzSpeedView_mc_189_65_192_16_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 193 16 ]
-        goto break @C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
-C_dev_zzSpeed_source_zzSpeedView_mc_194_12_194_19_switchCase:
-C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_defaultCodeBegin:
-C_dev_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd:
+        %tmp.83 = 1000.0;
+        %tmp.84 = div %tmp.82 %tmp.83;
+        lputv %et.2 %tmp.84;
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_71_176_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_176_23_178_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 177 20 ]
+        %tmp.85 = 0;
+        lputv %et.2 %tmp.85;
+D_workspace_zzSpeed_source_zzSpeedView_mc_176_23_178_16_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_174_16_178_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 179 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_stmt:
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_20_179_73_begin:
+        %tmp.87 = lgetv %info;
+        %tmp.89 = const :elapsedDistance;
+        %tmp.90 = canhazplz %tmp.87 %tmp.89;
+        bf %tmp.90 @D_workspace_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_49_179_73_true:
+        %tmp.91 = lgetv %info;
+        %tmp.92 = as %tmp.91 { (interface { var elapsedDistance; }) };
+        %tmp.93 = getv %tmp.92 :elapsedDistance;
+        %tmp.94 = null;
+        %tmp.95 = ne %tmp.93 %tmp.94;
+        push %tmp.95;
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_49_179_73_end:
+        %tmp.96 = phi [%tmp.90 @D_workspace_zzSpeed_source_zzSpeedView_mc_179_20_179_73_begin] [%tmp.95 @D_workspace_zzSpeed_source_zzSpeedView_mc_179_49_179_73_true] [%tmp.96 @D_workspace_zzSpeed_source_zzSpeedView_mc_179_49_179_73_end];
+        bf %tmp.96 @D_workspace_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_79_181_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 180 20 ]
+        %tmp.97 = lgetv %info;
+        %tmp.98 = as %tmp.97 { (interface { var elapsedDistance; }) };
+        %tmp.99 = getv %tmp.98 :elapsedDistance;
+        lputv %ed.3 %tmp.99;
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_79_181_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_181_23_183_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 182 20 ]
+        %tmp.100 = 0;
+        lputv %ed.3 %tmp.100;
+D_workspace_zzSpeed_source_zzSpeedView_mc_181_23_183_16_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_179_16_183_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 184 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_stmt:
+        %tmp.102 = lgetv %et.2;
+        %tmp.103 = 0;
+        %tmp.104 = gt %tmp.102 %tmp.103;
+        bf %tmp.104 @D_workspace_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_184_28_186_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 185 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_begin:
+        %tmp.106 = getv ? :metric;
+        bf %tmp.106 @D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_true:
+        %tmp.108 = lgetv %ed.3;
+        %tmp.110 = lgetv %et.2;
+        %tmp.111 = div %tmp.108 %tmp.110;
+        %tmp.112 = 3.6;
+        %tmp.113 = mul %tmp.111 %tmp.112;
+        push %tmp.113;
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_false:
+        %tmp.115 = lgetv %ed.3;
+        %tmp.117 = lgetv %et.2;
+        %tmp.118 = div %tmp.115 %tmp.117;
+        %tmp.119 = 2.23694;
+        %tmp.120 = mul %tmp.118 %tmp.119;
+        push %tmp.120;
+D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_end:
+        %tmp.121 = phi [%tmp.106 @D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_begin] [%tmp.113 @D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_true] [%tmp.120 @D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_false] [%tmp.121 @D_workspace_zzSpeed_source_zzSpeedView_mc_185_37_185_72_end];
+        putv self :mSpeedSubValue %tmp.121;
+D_workspace_zzSpeed_source_zzSpeedView_mc_184_28_186_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_184_16_186_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 187 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_188_12_193_21_switchCase:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 189 16 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_stmt:
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_20_189_59_begin:
+        %tmp.123 = lgetv %info;
+        %tmp.125 = const :maxSpeed;
+        %tmp.126 = canhazplz %tmp.123 %tmp.125;
+        bf %tmp.126 @D_workspace_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_42_189_59_true:
+        %tmp.127 = lgetv %info;
+        %tmp.128 = as %tmp.127 { (interface { var maxSpeed; }) };
+        %tmp.129 = getv %tmp.128 :maxSpeed;
+        %tmp.130 = null;
+        %tmp.131 = ne %tmp.129 %tmp.130;
+        push %tmp.131;
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_42_189_59_end:
+        %tmp.132 = phi [%tmp.126 @D_workspace_zzSpeed_source_zzSpeedView_mc_189_20_189_59_begin] [%tmp.131 @D_workspace_zzSpeed_source_zzSpeedView_mc_189_42_189_59_true] [%tmp.132 @D_workspace_zzSpeed_source_zzSpeedView_mc_189_42_189_59_end];
+        bf %tmp.132 @D_workspace_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_65_192_16_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 190 20 ]
+        %tmp.133 = lgetv %info;
+        %tmp.134 = as %tmp.133 { (interface { var maxSpeed; }) };
+        %tmp.135 = getv %tmp.134 :maxSpeed;
+        lputv %val.1 %tmp.135;
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 191 20 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_begin:
+        %tmp.137 = getv ? :metric;
+        bf %tmp.137 @D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_true:
+        %tmp.139 = lgetv %val.1;
+        %tmp.140 = 3.6;
+        %tmp.141 = mul %tmp.139 %tmp.140;
+        push %tmp.141;
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_false:
+        %tmp.143 = lgetv %val.1;
+        %tmp.144 = 2.23694;
+        %tmp.145 = mul %tmp.143 %tmp.144;
+        push %tmp.145;
+D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_end:
+        %tmp.146 = phi [%tmp.137 @D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_begin] [%tmp.141 @D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_true] [%tmp.145 @D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_false] [%tmp.146 @D_workspace_zzSpeed_source_zzSpeedView_mc_191_37_191_64_end];
+        putv self :mSpeedSubValue %tmp.146;
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_65_192_16_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_189_16_192_16_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 193 16 ]
+        goto break @D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd;
+D_workspace_zzSpeed_source_zzSpeedView_mc_194_12_194_19_switchCase:
+D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_defaultCodeBegin:
+D_workspace_zzSpeed_source_zzSpeedView_mc_165_8_195_8_switchStmtEnd:
         pop;
-C_dev_zzSpeed_source_zzSpeedView_mc_155_52_196_4_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_155_52_196_4_stop:
     }
-    [ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 198; ]
+    [ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 198; ]
     function onUpdate(dc as Dc) as Void {
-C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 199 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 199 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %mBackgroundColor.1 = local;
         %tmp.1 = self;
         %tmp.2 = getv function %tmp.1 :getBackgroundColor;
         %tmp.3 = invoke %tmp.1 %tmp.2();
         lputv %mBackgroundColor.1 %tmp.3;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 200 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 200 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %mBgIsBlack.2 = local;
         %tmp.5 = lgetv %mBackgroundColor.1;
         %tmp.6 = getm $.Toybox.Graphics;
         %tmp.7 = getv %tmp.6 :COLOR_BLACK;
         %tmp.8 = eq %tmp.5 %tmp.7;
         lputv %mBgIsBlack.2 %tmp.8;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 201 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 201 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %mTextColor.3 = local;
         %tmp.9 = getm $.Toybox.Graphics;
         %tmp.10 = getv %tmp.9 :COLOR_WHITE;
         lputv %mTextColor.3 %tmp.10;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 202 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 202 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %mIconColor.4 = local;
         %tmp.11 = getm $.Toybox.Graphics;
         %tmp.12 = getv %tmp.11 :COLOR_BLUE;
         lputv %mIconColor.4 %tmp.12;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 203 8 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_stmt:
-C_dev_zzSpeed_source_zzSpeedView_mc_203_12_203_49_begin:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 203 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_stmt:
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_12_203_49_begin:
         %tmp.14 = lgetv %mBgIsBlack.2;
-        bf %tmp.14 @C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_203_26_203_49_true:
+        bf %tmp.14 @D_workspace_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_26_203_49_true:
         %tmp.16 = getv ? :mEdgeModel;
         %tmp.18 = getv ? :Edge1050;
         %tmp.19 = eq %tmp.16 %tmp.18;
         push %tmp.19;
-C_dev_zzSpeed_source_zzSpeedView_mc_203_26_203_49_end:
-        %tmp.20 = phi [%tmp.14 @C_dev_zzSpeed_source_zzSpeedView_mc_203_12_203_49_begin] [%tmp.19 @C_dev_zzSpeed_source_zzSpeedView_mc_203_26_203_49_true] [%tmp.20 @C_dev_zzSpeed_source_zzSpeedView_mc_203_26_203_49_end];
-        bf %tmp.20 @C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_203_52_205_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 204 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_26_203_49_end:
+        %tmp.20 = phi [%tmp.14 @D_workspace_zzSpeed_source_zzSpeedView_mc_203_12_203_49_begin] [%tmp.19 @D_workspace_zzSpeed_source_zzSpeedView_mc_203_26_203_49_true] [%tmp.20 @D_workspace_zzSpeed_source_zzSpeedView_mc_203_26_203_49_end];
+        bf %tmp.20 @D_workspace_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_52_205_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 204 12 ]
         %tmp.21 = 0x17181D;
         lputv %mBackgroundColor.1 %tmp.21;
-C_dev_zzSpeed_source_zzSpeedView_mc_203_52_205_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 207 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_52_205_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 207 8 ]
         %tmp.23 = getv ? :View;
         %tmp.24 = getv function %tmp.23 :findDrawableById;
         %tmp.25 = "Background";
@@ -883,8 +885,8 @@ C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end:
         %tmp.28 = getv function %tmp.27 :setColor;
         %tmp.30 = lgetv %mBackgroundColor.1;
         invoke %tmp.27 %tmp.28(%tmp.30);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 209 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 209 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %themedItems.5 = local;
         %tmp.31 = newd 6;
         %tmp.33 = const :zzIcon;
@@ -936,89 +938,89 @@ C_dev_zzSpeed_source_zzSpeedView_mc_203_8_205_8_if_end:
         %tmp.90 = dup %tmp.81;
         %tmp.91 = aputv %tmp.90 %tmp.83 %tmp.89;
         lputv %themedItems.5 %tmp.91;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 218 8 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 218 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_stmt:
         %tmp.93 = lgetv %mBgIsBlack.2;
-        bf %tmp.93 @C_dev_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_218_24_225_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 219 12 ]
+        bf %tmp.93 @D_workspace_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_218_24_225_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 219 12 ]
         %tmp.95 = lgetv %themedItems.5;
         %tmp.97 = const :zzIcon;
         %tmp.98 = agetv %tmp.95 %tmp.97;
         %tmp.99 = getv function %tmp.98 :setColor;
         %tmp.101 = lgetv %mIconColor.4;
         invoke %tmp.98 %tmp.99(%tmp.101);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 220 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 220 12 ]
         %tmp.103 = lgetv %themedItems.5;
         %tmp.105 = const :title;
         %tmp.106 = agetv %tmp.103 %tmp.105;
         %tmp.107 = getv function %tmp.106 :setColor;
         %tmp.109 = lgetv %mTextColor.3;
         invoke %tmp.106 %tmp.107(%tmp.109);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 221 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 221 12 ]
         %tmp.111 = lgetv %themedItems.5;
         %tmp.113 = const :mainData;
         %tmp.114 = agetv %tmp.111 %tmp.113;
         %tmp.115 = getv function %tmp.114 :setColor;
         %tmp.117 = lgetv %mTextColor.3;
         invoke %tmp.114 %tmp.115(%tmp.117);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 222 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 222 12 ]
         %tmp.119 = lgetv %themedItems.5;
         %tmp.121 = const :mainUnit;
         %tmp.122 = agetv %tmp.119 %tmp.121;
         %tmp.123 = getv function %tmp.122 :setColor;
         %tmp.125 = lgetv %mTextColor.3;
         invoke %tmp.122 %tmp.123(%tmp.125);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 223 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 223 12 ]
         %tmp.127 = lgetv %themedItems.5;
         %tmp.129 = const :subData;
         %tmp.130 = agetv %tmp.127 %tmp.129;
         %tmp.131 = getv function %tmp.130 :setColor;
         %tmp.133 = lgetv %mTextColor.3;
         invoke %tmp.130 %tmp.131(%tmp.133);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 224 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 224 12 ]
         %tmp.135 = lgetv %themedItems.5;
         %tmp.137 = const :subUnit;
         %tmp.138 = agetv %tmp.135 %tmp.137;
         %tmp.139 = getv function %tmp.138 :setColor;
         %tmp.141 = lgetv %mTextColor.3;
         invoke %tmp.138 %tmp.139(%tmp.141);
-C_dev_zzSpeed_source_zzSpeedView_mc_218_24_225_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 227 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_218_24_225_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_218_8_225_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 227 8 ]
         %tmp.143 = lgetv %themedItems.5;
         %tmp.145 = const :zzIcon;
         %tmp.146 = agetv %tmp.143 %tmp.145;
         %tmp.147 = getv function %tmp.146 :setText;
         %tmp.148 = "V";
         invoke %tmp.146 %tmp.147(%tmp.148);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 229 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 229 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %mSpeedUnit.6 = local;
-C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_begin:
+D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_begin:
         %tmp.150 = getv ? :metric;
-        bf %tmp.150 @C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_true:
+        bf %tmp.150 @D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_true:
         %tmp.151 = "K";
         push %tmp.151;
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_false:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_false:
         %tmp.152 = "M";
         push %tmp.152;
-C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_end:
-        %tmp.153 = phi [%tmp.150 @C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_begin] [%tmp.151 @C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_true] [%tmp.152 @C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_false] [%tmp.153 @C_dev_zzSpeed_source_zzSpeedView_mc_229_25_229_40_end];
+D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_end:
+        %tmp.153 = phi [%tmp.150 @D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_begin] [%tmp.151 @D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_true] [%tmp.152 @D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_false] [%tmp.153 @D_workspace_zzSpeed_source_zzSpeedView_mc_229_25_229_40_end];
         lputv %mSpeedUnit.6 %tmp.153;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 231 8 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 231 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_stmt:
         %tmp.155 = getv ? :mSpeedValue;
         %tmp.156 = 100;
         %tmp.157 = lt %tmp.155 %tmp.156;
-        bf %tmp.157 @C_dev_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_231_31_233_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 232 12 ]
+        bf %tmp.157 @D_workspace_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_231_31_233_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 232 12 ]
         %tmp.159 = lgetv %themedItems.5;
         %tmp.161 = const :mainData;
         %tmp.162 = agetv %tmp.159 %tmp.161;
@@ -1028,11 +1030,11 @@ C_dev_zzSpeed_source_zzSpeedView_mc_231_31_233_8_start:
         %tmp.167 = "%.1f";
         %tmp.168 = invoke %tmp.165 %tmp.166(%tmp.167);
         invoke %tmp.162 %tmp.163(%tmp.168);
-C_dev_zzSpeed_source_zzSpeedView_mc_231_31_233_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_233_15_235_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 234 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_231_31_233_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_233_15_235_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 234 12 ]
         %tmp.170 = lgetv %themedItems.5;
         %tmp.172 = const :mainData;
         %tmp.173 = agetv %tmp.170 %tmp.172;
@@ -1042,119 +1044,136 @@ C_dev_zzSpeed_source_zzSpeedView_mc_233_15_235_8_start:
         %tmp.178 = "%d";
         %tmp.179 = invoke %tmp.176 %tmp.177(%tmp.178);
         invoke %tmp.173 %tmp.174(%tmp.179);
-C_dev_zzSpeed_source_zzSpeedView_mc_233_15_235_8_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 237 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_233_15_235_8_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_231_8_235_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 237 8 ]
         %tmp.181 = lgetv %themedItems.5;
         %tmp.183 = const :mainUnit;
         %tmp.184 = agetv %tmp.181 %tmp.183;
         %tmp.185 = getv function %tmp.184 :setText;
         %tmp.187 = lgetv %mSpeedUnit.6;
         invoke %tmp.184 %tmp.185(%tmp.187);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 239 8 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 239 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_stmt:
         %tmp.189 = getv ? :mDataMode;
         %tmp.191 = getv ? :mNone;
         %tmp.192 = eq %tmp.189 %tmp.191;
-        bf %tmp.192 @C_dev_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_239_32_243_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 240 12 ]
+        bf %tmp.192 @D_workspace_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_239_32_243_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 240 12 ]
         %tmp.194 = lgetv %themedItems.5;
         %tmp.196 = const :title;
         %tmp.197 = agetv %tmp.194 %tmp.196;
         %tmp.198 = getv function %tmp.197 :setText;
         %tmp.200 = getv ? :mTitleValue;
         invoke %tmp.197 %tmp.198(%tmp.200);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 241 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 241 12 ]
         %tmp.202 = getv ? :View;
         %tmp.203 = getv function %tmp.202 :onUpdate;
         %tmp.205 = lgetv %dc;
         invoke %tmp.202 %tmp.203(%tmp.205);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 242 12 ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 242 12 ]
         ret ?;
-C_dev_zzSpeed_source_zzSpeedView_mc_239_32_243_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 245 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_239_32_243_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_239_8_243_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 245 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %mSubData.7 = local;
         %tmp.206 = "";
         lputv %mSubData.7 %tmp.206;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 246 8 ]
-        [ "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_start" "C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop" ]
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 246 8 ]
+        [ "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_start" "D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop" ]
         %mSubUnit.8 = local;
         %tmp.207 = "";
         lputv %mSubUnit.8 %tmp.207;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 248 8 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 248 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_stmt:
         %tmp.209 = getv ? :mSpeedSubValue;
         %tmp.210 = 100;
         %tmp.211 = lt %tmp.209 %tmp.210;
-        bf %tmp.211 @C_dev_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_false;
-C_dev_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_248_34_250_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 249 12 ]
+        bf %tmp.211 @D_workspace_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_248_34_250_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 249 12 ]
         %tmp.213 = getv ? :mSpeedSubValue;
         %tmp.214 = getv function %tmp.213 :format;
         %tmp.215 = "%.1f";
         %tmp.216 = invoke %tmp.213 %tmp.214(%tmp.215);
         lputv %mSubData.7 %tmp.216;
-C_dev_zzSpeed_source_zzSpeedView_mc_248_34_250_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_false:
-C_dev_zzSpeed_source_zzSpeedView_mc_250_15_252_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 251 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_248_34_250_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_250_15_252_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 251 12 ]
         %tmp.218 = getv ? :mSpeedSubValue;
         %tmp.219 = getv function %tmp.218 :format;
         %tmp.220 = "%d";
         %tmp.221 = invoke %tmp.218 %tmp.219(%tmp.220);
         lputv %mSubData.7 %tmp.221;
-C_dev_zzSpeed_source_zzSpeedView_mc_250_15_252_8_stop:
-C_dev_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 254 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_250_15_252_8_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_248_8_252_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 254 8 ]
         %tmp.223 = lgetv %mSpeedUnit.6;
         lputv %mSubUnit.8 %tmp.223;
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 256 8 ]
-C_dev_zzSpeed_source_zzSpeedView_mc_256_8_258_8_if_stmt:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 256 8 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_256_8_260_8_if_stmt:
         %tmp.225 = getv ? :mFieldMode;
         %tmp.227 = getv ? :HalfField;
         %tmp.228 = ne %tmp.225 %tmp.227;
-        bf %tmp.228 @C_dev_zzSpeed_source_zzSpeedView_mc_256_8_258_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_256_8_258_8_if_true:
-C_dev_zzSpeed_source_zzSpeedView_mc_256_37_258_8_start:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 257 12 ]
+        bf %tmp.228 @D_workspace_zzSpeed_source_zzSpeedView_mc_256_8_260_8_if_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_256_8_260_8_if_true:
+D_workspace_zzSpeed_source_zzSpeedView_mc_256_37_258_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 257 12 ]
         %tmp.230 = lgetv %themedItems.5;
         %tmp.232 = const :title;
         %tmp.233 = agetv %tmp.230 %tmp.232;
         %tmp.234 = getv function %tmp.233 :setText;
         %tmp.236 = getv ? :mTitleValue;
         invoke %tmp.233 %tmp.234(%tmp.236);
-C_dev_zzSpeed_source_zzSpeedView_mc_256_37_258_8_stop:
-        goto @C_dev_zzSpeed_source_zzSpeedView_mc_256_8_258_8_if_end;
-C_dev_zzSpeed_source_zzSpeedView_mc_256_8_258_8_if_end:
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 260 8 ]
-        %tmp.238 = lgetv %themedItems.5;
-        %tmp.240 = const :subData;
-        %tmp.241 = agetv %tmp.238 %tmp.240;
-        %tmp.242 = getv function %tmp.241 :setText;
-        %tmp.244 = lgetv %mSubData.7;
-        invoke %tmp.241 %tmp.242(%tmp.244);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 261 8 ]
-        %tmp.246 = lgetv %themedItems.5;
-        %tmp.248 = const :subUnit;
-        %tmp.249 = agetv %tmp.246 %tmp.248;
-        %tmp.250 = getv function %tmp.249 :setText;
-        %tmp.252 = lgetv %mSubUnit.8;
-        invoke %tmp.249 %tmp.250(%tmp.252);
-[ "C:\dev\zzSpeed\source\zzSpeedView.mc" 263 8 ]
-        %tmp.254 = getv ? :View;
-        %tmp.255 = getv function %tmp.254 :onUpdate;
-        %tmp.257 = lgetv %dc;
+D_workspace_zzSpeed_source_zzSpeedView_mc_256_37_258_8_stop:
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_256_8_260_8_if_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_256_8_260_8_if_false:
+D_workspace_zzSpeed_source_zzSpeedView_mc_258_15_260_8_start:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 259 12 ]
+D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_begin:
+        %tmp.238 = getv ? :metric;
+        bf %tmp.238 @D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_false;
+D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_true:
+        %tmp.239 = "k";
+        push %tmp.239;
+        goto @D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_end;
+D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_false:
+        %tmp.240 = "m";
+        push %tmp.240;
+D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_end:
+        %tmp.241 = phi [%tmp.238 @D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_begin] [%tmp.239 @D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_true] [%tmp.240 @D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_false] [%tmp.241 @D_workspace_zzSpeed_source_zzSpeedView_mc_259_23_259_38_end];
+        lputv %mSubUnit.8 %tmp.241;
+D_workspace_zzSpeed_source_zzSpeedView_mc_258_15_260_8_stop:
+D_workspace_zzSpeed_source_zzSpeedView_mc_256_8_260_8_if_end:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 262 8 ]
+        %tmp.243 = lgetv %themedItems.5;
+        %tmp.245 = const :subData;
+        %tmp.246 = agetv %tmp.243 %tmp.245;
+        %tmp.247 = getv function %tmp.246 :setText;
+        %tmp.249 = lgetv %mSubData.7;
+        invoke %tmp.246 %tmp.247(%tmp.249);
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 263 8 ]
+        %tmp.251 = lgetv %themedItems.5;
+        %tmp.253 = const :subUnit;
+        %tmp.254 = agetv %tmp.251 %tmp.253;
+        %tmp.255 = getv function %tmp.254 :setText;
+        %tmp.257 = lgetv %mSubUnit.8;
         invoke %tmp.254 %tmp.255(%tmp.257);
-C_dev_zzSpeed_source_zzSpeedView_mc_198_40_264_4_stop:
+[ "D:\workspace\zzSpeed\source\zzSpeedView.mc" 265 8 ]
+        %tmp.259 = getv ? :View;
+        %tmp.260 = getv function %tmp.259 :onUpdate;
+        %tmp.262 = lgetv %dc;
+        invoke %tmp.259 %tmp.260(%tmp.262);
+D_workspace_zzSpeed_source_zzSpeedView_mc_198_40_266_4_stop:
     }
 }
-[ @file = "C:\dev\zzSpeed\source\zzSpeedView.mc"; @line = 1; ]
+[ @file = "D:\workspace\zzSpeed\source\zzSpeedView.mc"; @line = 1; ]
 <init> {
 }

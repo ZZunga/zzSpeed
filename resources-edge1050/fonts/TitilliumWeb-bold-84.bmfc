@@ -3,7 +3,7 @@ fileVersion=1
 
 # font settings
 fontName=Titillium Web
-fontFile=TitilliumWeb/TitilliumWeb-Bold.ttf
+fontFile=TitilliumWeb-Bold.ttf
 charSet=0
 fontSize=-84
 aa=2
@@ -34,14 +34,14 @@ forceZero=0
 widthPaddingFactor=0.00
 
 # output file
-outWidth=200
-outHeight=200
+outWidth=216
+outHeight=117
 outBitDepth=32
 fontDescFormat=0
 fourChnlPacked=0
 textureFormat=png
 textureCompression=0
-alphaChnl=1
+alphaChnl=0
 redChnl=0
 greenChnl=0
 blueChnl=0
@@ -54,8 +54,6 @@ invB=0
 outlineThickness=0
 
 # selected chars
-chars=46,48-57,75,77
+chars=45-46,48-58
 
 # imported icon images
-icon="kmh-56_0.png",75,0,0,0
-icon="mih-56_0.png",77,0,0,0
