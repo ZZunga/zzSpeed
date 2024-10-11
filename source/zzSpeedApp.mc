@@ -26,7 +26,7 @@ class zzSpeedApp extends Application.AppBase {
 
 	// 세팅 변경되었으면 화면 업데이트
 	function onSettingsChanged() {
-		dataField.initVariables();
+		dataField.init_variables();
 	}
 }
 

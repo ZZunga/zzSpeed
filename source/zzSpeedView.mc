@@ -8,23 +8,23 @@ import Toybox.WatchUi;
 class zzSpeedView extends WatchUi.DataField {
 
     enum {
-        Edge1050,
-        Edge1040,
-        Edge840,
-        EdgeExplore
+        _edge1050,
+        _edge1040,
+        _edge840,
+        _edgeexplore2
     }
 
     enum {
-        HalfField,
-        FullField,
-        DoubleField
+        _singleField,
+        _doubleField,
+        _quadrupleField
     }
 
     enum {
-        mSpeedMov,
-        mSpeedAbs,
-        mSpeedMax,
-        mNone
+        _speedMov,
+        _speedAbs,
+        _speedMax,
+        _none
     }
 
     private var mSpeedValue = 0.0f;
@@ -32,21 +32,24 @@ class zzSpeedView extends WatchUi.DataField {
 
     private var metric = true;
 
-    private var mEdgeModel = Edge1040;
-    private var mFieldMode = HalfField;
+    private var gEdgeModel = _edge1040;
+    private var gFieldMode = _singleField;
 
-    private var mDataMode = mSpeedMov;
-    private var mTitleValue = "";
+    private var dataMode = _speedMov;
+    private var titleValue = "";
 
     private var mainFont;
     private var subFont;
 
     function initialize() {
         DataField.initialize();
-        initVariables();
+        init_variables();
     }
 
-    function initVariables() {
+    function init_variables() {
+        mSpeedValue = 0.0f;
+        mSpeedSubValue = 0.0f;
+
         mainFont = WatchUi.loadResource(Rez.Fonts.mainFont);
         subFont = WatchUi.loadResource(Rez.Fonts.subFont);
 
@@ -57,34 +60,37 @@ class zzSpeedView extends WatchUi.DataField {
             metric = false;
         }
 
-        mDataMode = Application.Properties.getValue("mDataMode");
-        mTitleValue = loadResource(Rez.Strings.mSpeed_title);
-        switch (mDataMode) {
-            case mSpeedMov :
-                mTitleValue += "/" + loadResource(Rez.Strings.mSpeedMov_title);
+        dataMode = Application.Properties.getValue("dataMode");
+        titleValue = loadResource(Rez.Strings.speed_title);
+        switch (dataMode) {
+            case _speedMov :
+                titleValue += "/" + loadResource(Rez.Strings.speedMov_title);
                 break;
-            case mSpeedAbs :
-                mTitleValue += "/" + loadResource(Rez.Strings.mSpeedAbs_title);
+            case _speedAbs :
+                titleValue += "/" + loadResource(Rez.Strings.speedAbs_title);
                 break;
-            case mSpeedMax :
-                mTitleValue += "/" + loadResource(Rez.Strings.mSpeedMax_title);
+            case _speedMax :
+                titleValue += "/" + loadResource(Rez.Strings.speedMax_title);
                 break;
             default:
-                mTitleValue += "";
+                titleValue += "";
         }
     }
 
     function onLayout(dc as Dc) as Void {
         getDeviceModels(dc.getWidth(), dc.getHeight());
-        switch (mFieldMode) {
-            case FullField:
-                View.setLayout(Rez.Layouts.FullLayout(dc));
+        switch (gFieldMode) {
+            case _singleField:
+                View.setLayout(Rez.Layouts.singleLayout(dc));
                 break;
-            case DoubleField:
-                View.setLayout(Rez.Layouts.DoubleLayout(dc));
+            case _doubleField:
+                View.setLayout(Rez.Layouts.doubleLayout(dc));
+                break;
+            case _quadrupleField:
+                View.setLayout(Rez.Layouts.quadrupleLayout(dc));
                 break;
             default:
-                View.setLayout(Rez.Layouts.HalfLayout(dc));
+                View.setLayout(Rez.Layouts.quadrupleLayout(dc));
         }
     }
 
@@ -93,63 +99,63 @@ class zzSpeedView extends WatchUi.DataField {
         switch (width) {
             // Edge 1050
             case 239: // height : 162,160,159,158
-                mEdgeModel = Edge1050;
-                mFieldMode = HalfField;
+                gEdgeModel = _edge1050;
+                gFieldMode = _singleField;
                 break;
             case 480: // height : 800, 399, 266,265, 319,318,316, 200,198, 162,160,159,158
-                mEdgeModel = Edge1050;
+                gEdgeModel = _edge1050;
                 if (height > 315) {
-                    mFieldMode = DoubleField;
+                    gFieldMode = _quadrupleField;
                 } else {
-                    mFieldMode = FullField;
+                    gFieldMode = _doubleField;
                 }
                 break;
             // Edge 1030, 1030plus, 1040, 1040 Solar
             case 140: // height : 93, 92
-                mEdgeModel = Edge1040;
-                mFieldMode = HalfField;
+                gEdgeModel = _edge1040;
+                gFieldMode = _singleField;
                 break;
             case 282: // height : 470, 234, 187,186, 155,154, 116,115, 93,92
-                mEdgeModel = Edge1040;
+                gEdgeModel = _edge1040;
                 if (height > 185) {
-                    mFieldMode = DoubleField;
+                    gFieldMode = _quadrupleField;
                 } else {
-                    mFieldMode = FullField;
+                    gFieldMode = _doubleField;
                 }
                 break;
             // Edge 530, 540, 540 Solar, 830, 840, 840 Solar
             case 122: // height : 66,64,63,62
-                mEdgeModel = Edge840;
-                mFieldMode = HalfField;
+                gEdgeModel = _edge840;
+                gFieldMode = _singleField;
                 break;
             case 246: // height : 322, 160, 129,126, 106, 79, 66,64,63,62
-                mEdgeModel = Edge840;
+                gEdgeModel = _edge840;
                 if (height > 125) {
-                    mFieldMode = DoubleField;
+                    gFieldMode = _quadrupleField;
                 } else {
-                    mFieldMode = FullField;
+                    gFieldMode = _doubleField;
                 }
                 break;
             // Edge Explore2
             case 119: // height : 79
-                mEdgeModel = EdgeExplore;
-                mFieldMode = HalfField;
+                gEdgeModel = _edgeexplore2;
+                gFieldMode = _singleField;
                 break;        
             case 240: // height : 400, 199, 159,158,156, 132, 100,98, 82,80,79,78
-                mEdgeModel = EdgeExplore;
+                gEdgeModel = _edgeexplore2;
                 if (height > 155) {
-                    mFieldMode = DoubleField;
+                    gFieldMode = _quadrupleField;
                 } else {
-                    mFieldMode = FullField;
+                    gFieldMode = _doubleField;
                 }
                 break;
             // For other devices, use the default layout
             default:
-                mEdgeModel = Edge1040;
-                mFieldMode = HalfField;
+                gEdgeModel = _edge1040;
+                gFieldMode = _singleField;
                 break;
         }
-        // System.println("Edge Model : " + mEdgeModel + ", Data Field : " + mFieldMode);        
+        // System.println("Edge Model : " + gEdgeModel + ", Data Field : " + gFieldMode);        
     }
 
     function compute(info as Activity.Info) as Void {
@@ -162,14 +168,14 @@ class zzSpeedView extends WatchUi.DataField {
             return;
         }
 
-        switch (mDataMode) {
-            case mSpeedMov :
+        switch (dataMode) {
+            case _speedMov :
                 if (info has :averageSpeed && info.averageSpeed != null) {
                     val = info.averageSpeed;
                     mSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
                 }
                 break;
-            case mSpeedAbs :
+            case _speedAbs :
                 var et; var ed;
                 if (info has :elapsedTime && info.elapsedTime != null) {
                     et = info.elapsedTime / 1000.0;
@@ -185,7 +191,7 @@ class zzSpeedView extends WatchUi.DataField {
                     mSpeedSubValue = metric ? ed / et * 3.6 : ed / et * 2.23694;
                 }
                 break;
-            case mSpeedMax :
+            case _speedMax :
                 if (info has :maxSpeed && info.maxSpeed != null) {
                     val = info.maxSpeed;
                     mSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
@@ -195,12 +201,16 @@ class zzSpeedView extends WatchUi.DataField {
         }
     }
     
+    function onTimerReset() {
+        init_variables();
+    }
+
     function onUpdate(dc as Dc) as Void {
         var mBackgroundColor = getBackgroundColor();
         var mBgIsBlack = mBackgroundColor == Graphics.COLOR_BLACK;
         var mTextColor = Graphics.COLOR_WHITE;
         var mIconColor = Graphics.COLOR_BLUE;
-        if (mBgIsBlack && (mEdgeModel == Edge1050)) {
+        if (mBgIsBlack && (gEdgeModel == _edge1050)) {
             mBackgroundColor = 0x17181D;
         }
 
@@ -216,13 +226,19 @@ class zzSpeedView extends WatchUi.DataField {
         };
 
         if (mBgIsBlack) {
-            themedItems[:zzIcon].setColor(mIconColor);
-            themedItems[:title].setColor(mTextColor);
-            themedItems[:mainData].setColor(mTextColor);
-            themedItems[:mainUnit].setColor(mTextColor);
-            themedItems[:subData].setColor(mTextColor);
-            themedItems[:subUnit].setColor(mTextColor);
+            mTextColor = Graphics.COLOR_WHITE;
+            mIconColor = Graphics.COLOR_BLUE;
+        } else {
+            mTextColor = Graphics.COLOR_BLACK;
+            mIconColor = Graphics.COLOR_DK_BLUE;
         }
+        
+        themedItems[:zzIcon].setColor(mIconColor);
+        themedItems[:title].setColor(mTextColor);
+        themedItems[:mainData].setColor(mTextColor);
+        themedItems[:mainUnit].setColor(mTextColor);
+        themedItems[:subData].setColor(mTextColor);
+        themedItems[:subUnit].setColor(mTextColor);
 
         themedItems[:zzIcon].setText("V");
 
@@ -236,8 +252,8 @@ class zzSpeedView extends WatchUi.DataField {
 
         themedItems[:mainUnit].setText(mSpeedUnit);
 
-        if (mDataMode == mNone) {
-            themedItems[:title].setText(mTitleValue);
+        if (dataMode == _none) {
+            themedItems[:title].setText(titleValue);
             View.onUpdate(dc);
             return;
         }
@@ -253,8 +269,8 @@ class zzSpeedView extends WatchUi.DataField {
 
         mSubUnit = mSpeedUnit;
 
-        if (mFieldMode != HalfField) {
-            themedItems[:title].setText(mTitleValue);
+        if (gFieldMode != _singleField) {
+            themedItems[:title].setText(titleValue);
         } else {
             mSubUnit = metric ? "k" : "m";
         }

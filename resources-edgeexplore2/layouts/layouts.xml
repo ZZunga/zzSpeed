@@ -1,6 +1,6 @@
 <layouts>
-    <!-- A generic, HalfField layout. -->
-    <layout id="HalfLayout">
+    <!-- A generic, singleField layout. -->
+    <layout id="singleLayout">
         <drawable class="Background" />
         <label id="zzIcon" x="8%" y="48%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="title" x="63%" y="25%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_CENTER|Gfx.TEXT_JUSTIFY_VCENTER" font="Gfx.FONT_SMALL" />
@@ -9,8 +9,8 @@
         <label id="mainData" x="75%" y="65%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
         <label id="mainUnit" x="78%" y="85%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
     </layout>
-    <!-- FullField layout. -->
-    <layout id="FullLayout">
+    <!-- doubleField layout. -->
+    <layout id="doubleLayout">
         <drawable class="Background" />
         <label id="zzIcon" x="4%" y="48%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="title" x="55%" y="25%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_CENTER|Gfx.TEXT_JUSTIFY_VCENTER" font="Gfx.FONT_SMALL" />
@@ -19,8 +19,8 @@
         <label id="mainData" x="38%" y="65%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_RIGHT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.mainFont" />
         <label id="mainUnit" x="39%" y="85%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
     </layout>
-    <!-- DoubleField layout. -->
-    <layout id="DoubleLayout">
+    <!-- quadrupleField layout. -->
+    <layout id="quadrupleLayout">
         <drawable class="Background" />
         <label id="zzIcon" x="4%" y="28%" color="Gfx.COLOR_DK_BLUE" justification="Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER" font="@Fonts.zzIcon" />
         <label id="title" x="55%" y="15%" color="Gfx.COLOR_BLACK" justification="Gfx.TEXT_JUSTIFY_CENTER|Gfx.TEXT_JUSTIFY_VCENTER" font="Gfx.FONT_SMALL" />

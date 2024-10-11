@@ -1,5 +1,5 @@
 <properties>
-    <!-- Last updated : 2024.10.05\ -->
-    <property id="appVersion" type="string">1.0.2</property>
-    <property id="mDataMode" type="number">1</property>
+    <!-- Last updated : 2024.10.11 -->
+    <property id="appVersion" type="string">1.0.4</property>
+    <property id="dataMode" type="number">1</property>
 </properties>

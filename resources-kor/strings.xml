@@ -2,10 +2,10 @@
     <string id="AppName">zz속도</string>
     <string id="appVersion_title">버전 정보</string>
 
-    <string id="mDataMode_title">추가 표시 항목 선택</string>
-    <string id="mSpeed_title">속도</string>
-    <string id="mSpeedMov_title">이동평균</string>
-    <string id="mSpeedAbs_title">절대평균</string>
-    <string id="mSpeedMax_title">최대속도</string>
-    <string id="mNone_title">없음</string>
+    <string id="dataMode_title">추가 표시 항목 선택</string>
+    <string id="speed_title">속도</string>
+    <string id="speedMov_title">이동평균</string>
+    <string id="speedAbs_title">절대평균</string>
+    <string id="speedMax_title">최대속도</string>
+    <string id="none_title">없음</string>
 </strings>
