@@ -2,7 +2,7 @@
   "settings" : [ {
     "key" : "appVersion",
     "valueType" : "string",
-    "defaultValue" : "1.0.4",
+    "defaultValue" : "1.0.5",
     "configTitle" : "appVersion_title",
     "configPrompt" : null,
     "configType" : "alphaNumeric",
@@ -35,8 +35,11 @@
       "display" : "speedMax_title",
       "value" : 2
     }, {
-      "display" : "none_title",
+      "display" : "speedLap_title",
       "value" : 3
+    }, {
+      "display" : "none_title",
+      "value" : 4
     } ],
     "configMin" : null,
     "configMax" : null,
@@ -46,13 +49,14 @@
   "languages" : {
     "valyrian" : {
       "none_title" : "None",
-      "speedAbs_title" : "Abs. Average",
+      "speedAbs_title" : "Abs. Avg",
       "speed_title" : "Speed",
       "dataMode_title" : "Select sub display item",
-      "speedMov_title" : "Mov. Average",
+      "speedMov_title" : "Mov. Avg",
       "appVersion_title" : "Version info.",
       "AppName" : "zzSpeed",
-      "speedMax_title" : "Max. Speed"
+      "speedMax_title" : "Max. Speed",
+      "speedLap_title" : "Lap. Avg"
     },
     "kor" : {
       "none_title" : "없음",
@@ -62,7 +66,8 @@
       "speedMov_title" : "이동평균",
       "appVersion_title" : "버전 정보",
       "AppName" : "zz속도",
-      "speedMax_title" : "최대속도"
+      "speedMax_title" : "최대속도",
+      "speedLap_title" : "랩평균"
     }
   }
 }

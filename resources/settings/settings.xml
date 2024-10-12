@@ -8,7 +8,8 @@
             <listEntry value="0">@Strings.speedMov_title</listEntry>
             <listEntry value="1">@Strings.speedAbs_title</listEntry>
             <listEntry value="2">@Strings.speedMax_title</listEntry>
-            <listEntry value="3">@Strings.none_title</listEntry>
+            <listEntry value="3">@Strings.speedLap_title</listEntry>
+            <listEntry value="4">@Strings.none_title</listEntry>
         </settingConfig>
     </setting>
 </settings>

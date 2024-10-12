@@ -24,22 +24,26 @@ class zzSpeedView extends WatchUi.DataField {
         _speedMov,
         _speedAbs,
         _speedMax,
+        _speedLap,
         _none
     }
 
-    private var mSpeedValue = 0.0f;
-    private var mSpeedSubValue = 0.0f;
+    hidden var dSpeedValue = 0.0f;
+    hidden var dSpeedSubValue = 0.0f;
 
-    private var metric = true;
+    hidden var lapCount = 0;
+    hidden var lastLapSpeed = 0.0f;
 
-    private var gEdgeModel = _edge1040;
-    private var gFieldMode = _singleField;
+    hidden var metric = true;
 
-    private var dataMode = _speedMov;
-    private var titleValue = "";
+    hidden var gEdgeModel = _edge1040;
+    hidden var gFieldMode = _singleField;
 
-    private var mainFont;
-    private var subFont;
+    hidden var dataMode = _speedMov;
+    hidden var titleValue = "";
+
+    hidden var mainFont;
+    hidden var subFont;
 
     function initialize() {
         DataField.initialize();
@@ -47,8 +51,11 @@ class zzSpeedView extends WatchUi.DataField {
     }
 
     function init_variables() {
-        mSpeedValue = 0.0f;
-        mSpeedSubValue = 0.0f;
+        dSpeedValue = 0.0f;
+        dSpeedSubValue = 0.0f;
+
+        lapCount = 0;
+        lastLapSpeed = 0.0f;
 
         mainFont = WatchUi.loadResource(Rez.Fonts.mainFont);
         subFont = WatchUi.loadResource(Rez.Fonts.subFont);
@@ -63,14 +70,17 @@ class zzSpeedView extends WatchUi.DataField {
         dataMode = Application.Properties.getValue("dataMode");
         titleValue = loadResource(Rez.Strings.speed_title);
         switch (dataMode) {
-            case _speedMov :
+            case _speedMov:
                 titleValue += "/" + loadResource(Rez.Strings.speedMov_title);
                 break;
-            case _speedAbs :
+            case _speedAbs:
                 titleValue += "/" + loadResource(Rez.Strings.speedAbs_title);
                 break;
-            case _speedMax :
+            case _speedMax:
                 titleValue += "/" + loadResource(Rez.Strings.speedMax_title);
+                break;
+            case _speedLap:
+                titleValue += "/" + loadResource(Rez.Strings.speedLap_title);
                 break;
             default:
                 titleValue += "";
@@ -162,20 +172,20 @@ class zzSpeedView extends WatchUi.DataField {
         var val;
     	if (info has :currentSpeed && info.currentSpeed != null) {
             val = info.currentSpeed;
-            mSpeedValue = metric ? val * 3.6 : val * 2.23694;
+            dSpeedValue = metric ? val * 3.6 : val * 2.23694;
         } else {
-            mSpeedValue = 0.0f;
+            dSpeedValue = 0.0f;
             return;
         }
 
         switch (dataMode) {
-            case _speedMov :
+            case _speedMov:
                 if (info has :averageSpeed && info.averageSpeed != null) {
                     val = info.averageSpeed;
-                    mSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
+                    dSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
                 }
                 break;
-            case _speedAbs :
+            case _speedAbs:
                 var et; var ed;
                 if (info has :elapsedTime && info.elapsedTime != null) {
                     et = info.elapsedTime / 1000.0;
@@ -188,19 +198,39 @@ class zzSpeedView extends WatchUi.DataField {
                     ed = 0;
                 }
                 if (et > 0) {
-                    mSpeedSubValue = metric ? ed / et * 3.6 : ed / et * 2.23694;
+                    dSpeedSubValue = metric ? ed / et * 3.6 : ed / et * 2.23694;
                 }
                 break;
-            case _speedMax :
+            case _speedMax:
                 if (info has :maxSpeed && info.maxSpeed != null) {
                     val = info.maxSpeed;
-                    mSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
+                    dSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
+                }
+                break;
+            case _speedLap:
+                var oldN = 0.0f;
+                var newN = 0.0f;
+                if (lapCount > 0) {
+                    oldN = (lapCount - 1.0) / lapCount;
+                    newN = 1.0 / lapCount;
+                    dSpeedSubValue = oldN * lastLapSpeed + newN * dSpeedValue;
+                    lastLapSpeed = dSpeedValue;
+                    lapCount++;
+                } else {
+                    dSpeedSubValue = 0;
+                    lastLapSpeed = dSpeedValue;
+                    lapCount++;
                 }
                 break;
             default:
         }
     }
-    
+
+    function onTimerLap() {
+        lapCount = 0;
+        lastLapSpeed = 0.0f;
+    }
+
     function onTimerReset() {
         init_variables();
     }
@@ -244,10 +274,10 @@ class zzSpeedView extends WatchUi.DataField {
 
         var mSpeedUnit = metric ? "K" : "M";
 
-        if (mSpeedValue < 100) {
-            themedItems[:mainData].setText(mSpeedValue.format("%.1f"));
+        if (dSpeedValue < 100) {
+            themedItems[:mainData].setText(dSpeedValue.format("%.1f"));
         } else {
-            themedItems[:mainData].setText(mSpeedValue.format("%d"));
+            themedItems[:mainData].setText(dSpeedValue.format("%d"));
         }
 
         themedItems[:mainUnit].setText(mSpeedUnit);
@@ -261,10 +291,10 @@ class zzSpeedView extends WatchUi.DataField {
         var mSubData = "";
         var mSubUnit = "";
 
-        if (mSpeedSubValue < 100) {
-            mSubData = mSpeedSubValue.format("%.1f");
+        if (dSpeedSubValue < 100) {
+            mSubData = dSpeedSubValue.format("%.1f");
         } else {
-            mSubData = mSpeedSubValue.format("%d");
+            mSubData = dSpeedSubValue.format("%d");
         }
 
         mSubUnit = mSpeedUnit;
