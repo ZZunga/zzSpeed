@@ -9,4 +9,18 @@
     <string id="speedMax_title">최대속도</string>
     <string id="speedLap_title">랩평균</string>
     <string id="none_title">없음</string>
+    
+	<string id="threshold">임계값 (0-100)%</string>
+
+    <string id="colorHigh">빠를때 케이던스 색상(기본:흑백)</string>
+	<string id="colorLow">느릴때 케이던스 색상(기본:흑백)</string>
+	<string id="colorRed">빨간색/어두운 빨간색(야간/주간)</string>
+	<string id="colorOrange">오렌지색</string>
+	<string id="colorYellow">노란색</string>
+	<string id="colorGreen">초록색/어두운 초록색(야간/주간)</string>
+	<string id="colorBlue">파란색/어두운 파란색(야간/주간)</string>
+	<string id="colorPurple">자주색</string>
+	<string id="colorPink">분홍색</string>
+	<string id="colorGray">회색/어두운 회색(야간/주간)</string>
+	<string id="colorDefault">분홍색/어두운 빨간색(야간/주간)</string>
 </strings>

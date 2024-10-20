@@ -12,4 +12,37 @@
             <listEntry value="4">@Strings.none_title</listEntry>
         </settingConfig>
     </setting>
+
+	<setting propertyKey="@Properties.threshold" title="@Strings.threshold">
+		<settingConfig type="numeric" min="0" max="100" />
+	</setting>
+
+	<setting propertyKey="@Properties.colorHigh" title="@Strings.colorHigh">
+		<settingConfig type="list">
+			<listEntry value="1">@Strings.colorRed</listEntry>
+			<listEntry value="2">@Strings.colorOrange</listEntry>
+			<listEntry value="3">@Strings.colorYellow</listEntry>
+			<listEntry value="4">@Strings.colorGreen</listEntry>
+			<listEntry value="5">@Strings.colorBlue</listEntry>
+			<listEntry value="6">@Strings.colorPurple</listEntry>
+			<listEntry value="7">@Strings.colorPink</listEntry>
+			<listEntry value="8">@Strings.colorGray</listEntry>
+			<listEntry value="0">@Strings.colorDefault</listEntry>
+		</settingConfig>
+	</setting>
+
+	<setting propertyKey="@Properties.colorLow" title="@Strings.colorLow">
+		<settingConfig type="list">
+			<listEntry value="1">@Strings.colorRed</listEntry>
+			<listEntry value="2">@Strings.colorOrange</listEntry>
+			<listEntry value="3">@Strings.colorYellow</listEntry>
+			<listEntry value="4">@Strings.colorGreen</listEntry>
+			<listEntry value="5">@Strings.colorBlue</listEntry>
+			<listEntry value="6">@Strings.colorPurple</listEntry>
+			<listEntry value="7">@Strings.colorPink</listEntry>
+			<listEntry value="8">@Strings.colorGray</listEntry>
+			<listEntry value="0">@Strings.colorDefault</listEntry>
+		</settingConfig>
+	</setting>
+    
 </settings>

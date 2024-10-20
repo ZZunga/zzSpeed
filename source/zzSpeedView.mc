@@ -28,6 +28,18 @@ class zzSpeedView extends WatchUi.DataField {
         _none
     }
 
+    enum {
+        _colorDefault,
+        _colorRed,
+        _colorOrange,
+        _colorYellow,
+        _colorGreen,
+        _colorBlue,
+        _colorPurple,
+        _colorPink,
+        _colorGray
+    }
+
     hidden var dSpeedValue = 0.0f;
     hidden var dSpeedSubValue = 0.0f;
 
@@ -38,6 +50,8 @@ class zzSpeedView extends WatchUi.DataField {
 
     hidden var gEdgeModel = _edge1040;
     hidden var gFieldMode = _singleField;
+    hidden var gColorHigh;
+    hidden var gColorLow;
 
     hidden var dataMode = _speedMov;
     hidden var titleValue = "";
@@ -84,6 +98,34 @@ class zzSpeedView extends WatchUi.DataField {
                 break;
             default:
                 titleValue += "";
+        }
+
+        var colorHigh = Application.Properties.getValue("colorHigh");
+        var colorLow = Application.Properties.getValue("colorLow");
+        gColorHigh = getColor(colorHigh, 1);
+        gColorLow = getColor(colorLow, 0);
+    }
+
+    function getColor(val, std) {
+        switch(val) {
+            case _colorRed:
+                return [Graphics.COLOR_RED, Graphics.COLOR_DK_RED];
+            case _colorOrange:
+                return [Graphics.COLOR_ORANGE, Graphics.COLOR_ORANGE];
+            case _colorYellow:
+                return [Graphics.COLOR_YELLOW, Graphics.COLOR_YELLOW];
+            case _colorGreen:
+                return [Graphics.COLOR_GREEN, Graphics.COLOR_DK_GREEN];
+            case _colorBlue:
+                return [Graphics.COLOR_BLUE, Graphics.COLOR_DK_BLUE];
+            case _colorPurple:
+                return [Graphics.COLOR_PURPLE, Graphics.COLOR_PURPLE];
+            case _colorPink:
+                return [Graphics.COLOR_PINK, Graphics.COLOR_PINK];
+            case _colorGray:
+                return [Graphics.COLOR_LT_GRAY, Graphics.COLOR_DK_GRAY];
+            default:
+                return [Graphics.COLOR_WHITE, Graphics.COLOR_BLACK];
         }
     }
 
@@ -236,15 +278,16 @@ class zzSpeedView extends WatchUi.DataField {
     }
 
     function onUpdate(dc as Dc) as Void {
-        var mBackgroundColor = getBackgroundColor();
-        var mBgIsBlack = mBackgroundColor == Graphics.COLOR_BLACK;
-        var mTextColor = Graphics.COLOR_WHITE;
-        var mIconColor = Graphics.COLOR_BLUE;
-        if (mBgIsBlack && (gEdgeModel == _edge1050)) {
-            mBackgroundColor = 0x17181D;
+        var backgroundColor = getBackgroundColor();
+        var bgIsBlack = backgroundColor == Graphics.COLOR_BLACK;
+        var textColor = Graphics.COLOR_WHITE;
+        var iconColor = Graphics.COLOR_BLUE;
+        var mainColor;
+        if (bgIsBlack && (gEdgeModel == _edge1050)) {
+            backgroundColor = 0x17181D;
         }
 
-        (View.findDrawableById("Background") as Text).setColor(mBackgroundColor);
+        (View.findDrawableById("Background") as Text).setColor(backgroundColor);
 
         var themedItems = {
             :zzIcon => View.findDrawableById("zzIcon") as Text,
@@ -255,20 +298,49 @@ class zzSpeedView extends WatchUi.DataField {
             :subUnit => View.findDrawableById("subUnit") as Text
         };
 
-        if (mBgIsBlack) {
-            mTextColor = Graphics.COLOR_WHITE;
-            mIconColor = Graphics.COLOR_BLUE;
+        var themeColor;
+        if (dSpeedValue != null) {
+            var variations = getVariations();
+			
+            if (dSpeedValue > variations[:max]) {
+                themeColor = gColorHigh;
+            } else if (dSpeedValue < variations[:min]) {
+                themeColor = gColorLow;
+            } else {
+                themeColor = [Graphics.COLOR_WHITE, Graphics.COLOR_BLACK];
+            }
+						
         } else {
-            mTextColor = Graphics.COLOR_BLACK;
-            mIconColor = Graphics.COLOR_DK_BLUE;
+            themeColor = [Graphics.COLOR_WHITE, Graphics.COLOR_BLACK];
+        }
+
+        if (bgIsBlack) {
+            if (gEdgeModel == _edge1050) {
+                backgroundColor = 0x17181D;
+            }
+            mainColor = themeColor[0];
+            textColor = Graphics.COLOR_WHITE;
+            iconColor = Graphics.COLOR_BLUE;
+        } else {
+            if (gEdgeModel == _edge1050) {
+                textColor = 0x313152;
+            } else {
+                textColor = Graphics.COLOR_BLACK;
+            }
+            if (themeColor[1] != Graphics.COLOR_BLACK) {
+                mainColor = themeColor[1];
+            } else {
+                mainColor = textColor;
+            }
+            iconColor = Graphics.COLOR_DK_BLUE;
         }
         
-        themedItems[:zzIcon].setColor(mIconColor);
-        themedItems[:title].setColor(mTextColor);
-        themedItems[:mainData].setColor(mTextColor);
-        themedItems[:mainUnit].setColor(mTextColor);
-        themedItems[:subData].setColor(mTextColor);
-        themedItems[:subUnit].setColor(mTextColor);
+        themedItems[:zzIcon].setColor(iconColor);
+        themedItems[:title].setColor(textColor);
+        themedItems[:mainData].setColor(mainColor);
+        themedItems[:mainUnit].setColor(textColor);
+        themedItems[:subData].setColor(textColor);
+        themedItems[:subUnit].setColor(textColor);
 
         themedItems[:zzIcon].setText("V");
 
@@ -310,4 +382,23 @@ class zzSpeedView extends WatchUi.DataField {
 
         View.onUpdate(dc);
     }
+
+    function getVariations() as Dictionary {
+        var threshold = Application.Properties.getValue("threshold");
+        var compareable = getComparableSpeed();
+        var control = compareable * (threshold/100.0);
+
+        return {
+            :min => compareable - control,
+            :max => compareable + control
+        };
+    }
+
+	function getComparableSpeed() as Numeric {
+		//var SpeedMode = Application.Properties.getValue("SpeedMode");
+		//if (SpeedMode == MODE_PERSONAL) {
+		//	return Application.Properties.getValue("personalSpeed");
+		//}
+		return dSpeedSubValue;
+	}
 }

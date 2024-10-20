@@ -9,4 +9,18 @@
     <string id="speedMax_title">Max. Speed</string>
     <string id="speedLap_title">Lap. Avg</string>
     <string id="none_title">None</string>
+    
+	<string id="threshold">%-Threshold (0-100%)</string>
+
+    <string id="colorHigh">Fast Font Color(default:Black,WHite)</string>
+	<string id="colorLow">Slow Font Color(default:Black,WHite)</string>
+	<string id="colorRed">Red/Dark Red Color(night/daytime)</string>
+	<string id="colorOrange">Orange Color</string>
+	<string id="colorYellow">Yellow Color</string>
+	<string id="colorGreen">Green/Dark Green Color(night/daytime)</string>
+	<string id="colorBlue">Blue/Dark Blue Color(night/daytime)</string>
+	<string id="colorPurple">Purple Color</string>
+	<string id="colorPink">Pink Color</string>
+	<string id="colorGray">Light Gray/Dark Gray Color</string>
+	<string id="colorDefault">Pink/Dark Red Color</string>
 </strings>
