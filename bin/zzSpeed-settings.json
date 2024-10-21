@@ -2,7 +2,7 @@
   "settings" : [ {
     "key" : "appVersion",
     "valueType" : "string",
-    "defaultValue" : "1.0.5",
+    "defaultValue" : "1.0.7",
     "configTitle" : "appVersion_title",
     "configPrompt" : null,
     "configType" : "alphaNumeric",
@@ -62,7 +62,7 @@
   }, {
     "key" : "colorHigh",
     "valueType" : "number",
-    "defaultValue" : 1,
+    "defaultValue" : 9,
     "configTitle" : "colorHigh",
     "configPrompt" : null,
     "configType" : "list",
@@ -80,20 +80,26 @@
       "display" : "colorYellow",
       "value" : 3
     }, {
-      "display" : "colorGreen",
+      "display" : "colorYellowOrange",
       "value" : 4
     }, {
-      "display" : "colorBlue",
+      "display" : "colorGreen",
       "value" : 5
     }, {
-      "display" : "colorPurple",
+      "display" : "colorBlue",
       "value" : 6
     }, {
-      "display" : "colorPink",
+      "display" : "colorPurple",
       "value" : 7
     }, {
-      "display" : "colorGray",
+      "display" : "colorPink",
       "value" : 8
+    }, {
+      "display" : "colorPinkRed",
+      "value" : 9
+    }, {
+      "display" : "colorGray",
+      "value" : 10
     }, {
       "display" : "colorDefault",
       "value" : 0
@@ -104,7 +110,7 @@
   }, {
     "key" : "colorLow",
     "valueType" : "number",
-    "defaultValue" : 4,
+    "defaultValue" : 5,
     "configTitle" : "colorLow",
     "configPrompt" : null,
     "configType" : "list",
@@ -122,20 +128,26 @@
       "display" : "colorYellow",
       "value" : 3
     }, {
-      "display" : "colorGreen",
+      "display" : "colorYellowOrange",
       "value" : 4
     }, {
-      "display" : "colorBlue",
+      "display" : "colorGreen",
       "value" : 5
     }, {
-      "display" : "colorPurple",
+      "display" : "colorBlue",
       "value" : 6
     }, {
-      "display" : "colorPink",
+      "display" : "colorPurple",
       "value" : 7
     }, {
-      "display" : "colorGray",
+      "display" : "colorPink",
       "value" : 8
+    }, {
+      "display" : "colorPinkRed",
+      "value" : 9
+    }, {
+      "display" : "colorGray",
+      "value" : 10
     }, {
       "display" : "colorDefault",
       "value" : 0
@@ -148,47 +160,51 @@
   "languages" : {
     "valyrian" : {
       "speedAbs_title" : "Abs. Avg",
-      "colorOrange" : "Orange Color",
-      "colorYellow" : "Yellow Color",
-      "colorPurple" : "Purple Color",
+      "colorOrange" : "Orange",
+      "colorYellowOrange" : "Yellow/Orange(night/daytime)",
+      "colorYellow" : "Yellow",
+      "colorPurple" : "Purple",
       "colorHigh" : "Fast Font Color(default:Black,WHite)",
-      "colorDefault" : "Pink/Dark Red Color",
-      "colorPink" : "Pink Color",
+      "colorDefault" : "White/Black(night/daytime)",
+      "colorPink" : "Pink",
       "threshold" : "%-Threshold (0-100%)",
-      "colorRed" : "Red/Dark Red Color(night/daytime)",
-      "colorGray" : "Light Gray/Dark Gray Color",
+      "colorRed" : "Red/Dark Red(night/daytime)",
+      "colorGray" : "Light Gray/Dark Gray",
       "dataMode_title" : "Select sub display item",
-      "colorGreen" : "Green/Dark Green Color(night/daytime)",
+      "colorGreen" : "Green/Dark Green(night/daytime)",
       "AppName" : "zzSpeed",
       "speedMax_title" : "Max. Speed",
       "speedLap_title" : "Lap. Avg",
       "none_title" : "None",
+      "colorPinkRed" : "Pink/Dark Red",
       "speed_title" : "Speed",
       "colorLow" : "Slow Font Color(default:Black,WHite)",
-      "colorBlue" : "Blue/Dark Blue Color(night/daytime)",
+      "colorBlue" : "Blue/Dark Blue(night/daytime)",
       "speedMov_title" : "Mov. Avg",
       "appVersion_title" : "Version info."
     },
     "kor" : {
       "speedAbs_title" : "절대평균",
-      "colorOrange" : "오렌지색",
-      "colorYellow" : "노란색",
-      "colorPurple" : "자주색",
-      "colorHigh" : "빠를때 케이던스 색상(기본:흑백)",
-      "colorDefault" : "분홍색/어두운 빨간색(야간/주간)",
-      "colorPink" : "분홍색",
+      "colorOrange" : "오렌지",
+      "colorYellowOrange" : "옐로우/오렌지(야간/주간)",
+      "colorYellow" : "옐로우",
+      "colorPurple" : "퍼플",
+      "colorHigh" : "빠를때 글자 색상(기본:블랙화이트)",
+      "colorDefault" : "화이트/블랙(야간/주간)",
+      "colorPink" : "핑크",
       "threshold" : "임계값 (0-100)%",
-      "colorRed" : "빨간색/어두운 빨간색(야간/주간)",
-      "colorGray" : "회색/어두운 회색(야간/주간)",
+      "colorRed" : "레드/다크레드(야간/주간)",
+      "colorGray" : "그레이/다크그레이(야간/주간)",
       "dataMode_title" : "추가 표시 항목 선택",
-      "colorGreen" : "초록색/어두운 초록색(야간/주간)",
+      "colorGreen" : "그린/다크그린(야간/주간)",
       "AppName" : "zz속도",
       "speedMax_title" : "최대속도",
       "speedLap_title" : "랩평균",
       "none_title" : "없음",
+      "colorPinkRed" : "핑크/다크레드(야간/주간)",
       "speed_title" : "속도",
-      "colorLow" : "느릴때 케이던스 색상(기본:흑백)",
-      "colorBlue" : "파란색/어두운 파란색(야간/주간)",
+      "colorLow" : "느릴때 글자 색상(기본:블랙화이트)",
+      "colorBlue" : "블루/다크블루(야간/주간)",
       "speedMov_title" : "이동평균",
       "appVersion_title" : "버전 정보"
     }

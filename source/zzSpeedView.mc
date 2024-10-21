@@ -33,10 +33,12 @@ class zzSpeedView extends WatchUi.DataField {
         _colorRed,
         _colorOrange,
         _colorYellow,
+        _colorYellowOrange,
         _colorGreen,
         _colorBlue,
         _colorPurple,
         _colorPink,
+        _colorPinkRed,
         _colorGray
     }
 
@@ -114,6 +116,8 @@ class zzSpeedView extends WatchUi.DataField {
                 return [Graphics.COLOR_ORANGE, Graphics.COLOR_ORANGE];
             case _colorYellow:
                 return [Graphics.COLOR_YELLOW, Graphics.COLOR_YELLOW];
+            case _colorYellowOrange:
+                return [Graphics.COLOR_YELLOW, Graphics.COLOR_ORANGE];
             case _colorGreen:
                 return [Graphics.COLOR_GREEN, Graphics.COLOR_DK_GREEN];
             case _colorBlue:
@@ -122,6 +126,8 @@ class zzSpeedView extends WatchUi.DataField {
                 return [Graphics.COLOR_PURPLE, Graphics.COLOR_PURPLE];
             case _colorPink:
                 return [Graphics.COLOR_PINK, Graphics.COLOR_PINK];
+            case _colorPinkRed:
+                return [Graphics.COLOR_PINK, Graphics.COLOR_DK_RED];
             case _colorGray:
                 return [Graphics.COLOR_LT_GRAY, Graphics.COLOR_DK_GRAY];
             default:

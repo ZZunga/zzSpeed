@@ -1,48 +1,48 @@
-[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 1; ]
+[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 1; ]
 import Toybox.Lang;
-[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 2; ]
+[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 2; ]
 using Toybox.WatchUi;
-[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 3; ]
+[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 3; ]
 using Toybox.WatchUi as :Ui;
-[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 4; ]
+[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 4; ]
 using Toybox.Graphics;
-[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 5; ]
+[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 5; ]
 using Toybox.Graphics as :Gfx;
-[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 7; ]
+[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 7; ]
 module Rez {
-    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 7; ]
+    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 7; ]
     <init> {
     }
-    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 8; ]
+    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 8; ]
     module Drawables {
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 8; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 8; ]
         <init> {
         }
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; ]
         var LauncherIcon as ResourceId;
     }
-    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 12; ]
+    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 12; ]
     module Fonts {
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 12; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 12; ]
         <init> {
         }
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; ]
         var zzIcon as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; ]
         var mainFont as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 15; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 15; @position = 27; initialized = true; ]
         var subFont as ResourceId;
     }
-    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 18; ]
+    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 18; ]
     module Layouts {
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 18; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 18; ]
         <init> {
         }
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 19; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 19; ]
         function singleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 20 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start:
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 20 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %local_Rez_Fonts_zzIcon.1 = local;
             %tmp.1 = getm $.Toybox.WatchUi;
             %tmp.2 = getv function %tmp.1 :loadResource;
@@ -51,10 +51,10 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.5 = getv %tmp.4 :Fonts;
             %tmp.6 = getv %tmp.5 :zzIcon;
             %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
-            %tmp.8 = as %tmp.7 WatchUi.FontResource;
+            %tmp.8 = as %tmp.7 Graphics.FontReference;
             lputv %local_Rez_Fonts_zzIcon.1 %tmp.8;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 21 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 21 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %local_Rez_Fonts_subFont.2 = local;
             %tmp.9 = getm $.Toybox.WatchUi;
             %tmp.10 = getv function %tmp.9 :loadResource;
@@ -63,10 +63,10 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.13 = getv %tmp.12 :Fonts;
             %tmp.14 = getv %tmp.13 :subFont;
             %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
-            %tmp.16 = as %tmp.15 WatchUi.FontResource;
+            %tmp.16 = as %tmp.15 Graphics.FontReference;
             lputv %local_Rez_Fonts_subFont.2 %tmp.16;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 22 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 22 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %local_Rez_Fonts_mainFont.3 = local;
             %tmp.17 = getm $.Toybox.WatchUi;
             %tmp.18 = getv function %tmp.17 :loadResource;
@@ -75,30 +75,30 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.21 = getv %tmp.20 :Fonts;
             %tmp.22 = getv %tmp.21 :mainFont;
             %tmp.23 = invoke %tmp.17 %tmp.18(%tmp.22);
-            %tmp.24 = as %tmp.23 WatchUi.FontResource;
+            %tmp.24 = as %tmp.23 Graphics.FontReference;
             lputv %local_Rez_Fonts_mainFont.3 %tmp.24;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 23 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 23 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_var_dc_getHeight.4 = local;
             %tmp.25 = lgetv %dc;
             %tmp.26 = getv function %tmp.25 :getHeight;
             %tmp.27 = invoke %tmp.25 %tmp.26();
             lputv %rez_cmp_local_var_dc_getHeight.4 %tmp.27;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 25 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 25 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_var_dc_getWidth.5 = local;
             %tmp.28 = lgetv %dc;
             %tmp.29 = getv function %tmp.28 :getWidth;
             %tmp.30 = invoke %tmp.28 %tmp.29();
             lputv %rez_cmp_local_var_dc_getWidth.5 %tmp.30;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 27 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
-            %rez_cmp_local_custom_drawable_91416582216873667091.6 = local;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 27 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
+            %rez_cmp_local_custom_drawable_56527077314048458931.6 = local;
             %tmp.34 = getv ? :Background;
             %tmp.31 = newc %tmp.34 ();
-            lputv %rez_cmp_local_custom_drawable_91416582216873667091.6 %tmp.31;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 29 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+            lputv %rez_cmp_local_custom_drawable_56527077314048458931.6 %tmp.31;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 29 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_text_zzIcon.7 = local;
             %tmp.37 = getm $.Toybox.WatchUi;
             %tmp.38 = getv function ? %tmp.37 :Text;
@@ -142,8 +142,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.85 = aputv %tmp.84 %tmp.81 %tmp.83;
             %tmp.35 = newc %tmp.38 (%tmp.85);
             lputv %rez_cmp_local_text_zzIcon.7 %tmp.35;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 31 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 31 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_text_title.8 = local;
             %tmp.88 = getm $.Toybox.WatchUi;
             %tmp.89 = getv function ? %tmp.88 :Text;
@@ -188,8 +188,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.136 = aputv %tmp.135 %tmp.132 %tmp.134;
             %tmp.86 = newc %tmp.89 (%tmp.136);
             lputv %rez_cmp_local_text_title.8 %tmp.86;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 33 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 33 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_text_subData.9 = local;
             %tmp.139 = getm $.Toybox.WatchUi;
             %tmp.140 = getv function ? %tmp.139 :Text;
@@ -233,8 +233,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.187 = aputv %tmp.186 %tmp.183 %tmp.185;
             %tmp.137 = newc %tmp.140 (%tmp.187);
             lputv %rez_cmp_local_text_subData.9 %tmp.137;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 35 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 35 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_text_subUnit.10 = local;
             %tmp.190 = getm $.Toybox.WatchUi;
             %tmp.191 = getv function ? %tmp.190 :Text;
@@ -278,8 +278,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.238 = aputv %tmp.237 %tmp.234 %tmp.236;
             %tmp.188 = newc %tmp.191 (%tmp.238);
             lputv %rez_cmp_local_text_subUnit.10 %tmp.188;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 37 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 37 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_text_mainData.11 = local;
             %tmp.241 = getm $.Toybox.WatchUi;
             %tmp.242 = getv function ? %tmp.241 :Text;
@@ -323,8 +323,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.289 = aputv %tmp.288 %tmp.285 %tmp.287;
             %tmp.239 = newc %tmp.242 (%tmp.289);
             lputv %rez_cmp_local_text_mainData.11 %tmp.239;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 39 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 39 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop" ]
             %rez_cmp_local_text_mainUnit.12 = local;
             %tmp.292 = getm $.Toybox.WatchUi;
             %tmp.293 = getv function ? %tmp.292 :Text;
@@ -368,9 +368,9 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.340 = aputv %tmp.339 %tmp.336 %tmp.338;
             %tmp.290 = newc %tmp.293 (%tmp.340);
             lputv %rez_cmp_local_text_mainUnit.12 %tmp.290;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 41 12 ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 41 12 ]
             %tmp.341 = newa 7 Array<WatchUi.Drawable>;
-            %tmp.343 = lgetv %rez_cmp_local_custom_drawable_91416582216873667091.6;
+            %tmp.343 = lgetv %rez_cmp_local_custom_drawable_56527077314048458931.6;
             %tmp.344 = dup %tmp.341;
             %tmp.345 = aputv %tmp.344 0 %tmp.343;
             %tmp.347 = lgetv %rez_cmp_local_text_zzIcon.7;
@@ -392,13 +392,13 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_start:
             %tmp.368 = dup %tmp.365;
             %tmp.369 = aputv %tmp.368 6 %tmp.367;
             ret %tmp.369;
-e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_19_76_42_8_stop:
+e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_19_76_42_8_stop:
         }
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 44; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 44; ]
         function doubleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 45 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start:
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 45 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %local_Rez_Fonts_zzIcon.1 = local;
             %tmp.1 = getm $.Toybox.WatchUi;
             %tmp.2 = getv function %tmp.1 :loadResource;
@@ -407,10 +407,10 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.5 = getv %tmp.4 :Fonts;
             %tmp.6 = getv %tmp.5 :zzIcon;
             %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
-            %tmp.8 = as %tmp.7 WatchUi.FontResource;
+            %tmp.8 = as %tmp.7 Graphics.FontReference;
             lputv %local_Rez_Fonts_zzIcon.1 %tmp.8;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 46 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 46 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %local_Rez_Fonts_mainFont.2 = local;
             %tmp.9 = getm $.Toybox.WatchUi;
             %tmp.10 = getv function %tmp.9 :loadResource;
@@ -419,30 +419,30 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.13 = getv %tmp.12 :Fonts;
             %tmp.14 = getv %tmp.13 :mainFont;
             %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
-            %tmp.16 = as %tmp.15 WatchUi.FontResource;
+            %tmp.16 = as %tmp.15 Graphics.FontReference;
             lputv %local_Rez_Fonts_mainFont.2 %tmp.16;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 47 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 47 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_var_dc_getHeight.3 = local;
             %tmp.17 = lgetv %dc;
             %tmp.18 = getv function %tmp.17 :getHeight;
             %tmp.19 = invoke %tmp.17 %tmp.18();
             lputv %rez_cmp_local_var_dc_getHeight.3 %tmp.19;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 49 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 49 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_var_dc_getWidth.4 = local;
             %tmp.20 = lgetv %dc;
             %tmp.21 = getv function %tmp.20 :getWidth;
             %tmp.22 = invoke %tmp.20 %tmp.21();
             lputv %rez_cmp_local_var_dc_getWidth.4 %tmp.22;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 51 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
-            %rez_cmp_local_custom_drawable_64270709119564703112.5 = local;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 51 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
+            %rez_cmp_local_custom_drawable_12121162929911536652.5 = local;
             %tmp.26 = getv ? :Background;
             %tmp.23 = newc %tmp.26 ();
-            lputv %rez_cmp_local_custom_drawable_64270709119564703112.5 %tmp.23;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 53 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+            lputv %rez_cmp_local_custom_drawable_12121162929911536652.5 %tmp.23;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 53 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_text_zzIcon.6 = local;
             %tmp.29 = getm $.Toybox.WatchUi;
             %tmp.30 = getv function ? %tmp.29 :Text;
@@ -486,8 +486,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.77 = aputv %tmp.76 %tmp.73 %tmp.75;
             %tmp.27 = newc %tmp.30 (%tmp.77);
             lputv %rez_cmp_local_text_zzIcon.6 %tmp.27;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 55 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 55 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_text_title.7 = local;
             %tmp.80 = getm $.Toybox.WatchUi;
             %tmp.81 = getv function ? %tmp.80 :Text;
@@ -532,8 +532,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.128 = aputv %tmp.127 %tmp.124 %tmp.126;
             %tmp.78 = newc %tmp.81 (%tmp.128);
             lputv %rez_cmp_local_text_title.7 %tmp.78;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 57 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 57 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_text_subData.8 = local;
             %tmp.131 = getm $.Toybox.WatchUi;
             %tmp.132 = getv function ? %tmp.131 :Text;
@@ -577,8 +577,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.179 = aputv %tmp.178 %tmp.175 %tmp.177;
             %tmp.129 = newc %tmp.132 (%tmp.179);
             lputv %rez_cmp_local_text_subData.8 %tmp.129;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 59 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 59 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_text_subUnit.9 = local;
             %tmp.182 = getm $.Toybox.WatchUi;
             %tmp.183 = getv function ? %tmp.182 :Text;
@@ -622,8 +622,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.230 = aputv %tmp.229 %tmp.226 %tmp.228;
             %tmp.180 = newc %tmp.183 (%tmp.230);
             lputv %rez_cmp_local_text_subUnit.9 %tmp.180;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 61 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 61 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_text_mainData.10 = local;
             %tmp.233 = getm $.Toybox.WatchUi;
             %tmp.234 = getv function ? %tmp.233 :Text;
@@ -667,8 +667,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.281 = aputv %tmp.280 %tmp.277 %tmp.279;
             %tmp.231 = newc %tmp.234 (%tmp.281);
             lputv %rez_cmp_local_text_mainData.10 %tmp.231;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 63 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 63 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop" ]
             %rez_cmp_local_text_mainUnit.11 = local;
             %tmp.284 = getm $.Toybox.WatchUi;
             %tmp.285 = getv function ? %tmp.284 :Text;
@@ -712,9 +712,9 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.332 = aputv %tmp.331 %tmp.328 %tmp.330;
             %tmp.282 = newc %tmp.285 (%tmp.332);
             lputv %rez_cmp_local_text_mainUnit.11 %tmp.282;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 65 12 ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 65 12 ]
             %tmp.333 = newa 7 Array<WatchUi.Drawable>;
-            %tmp.335 = lgetv %rez_cmp_local_custom_drawable_64270709119564703112.5;
+            %tmp.335 = lgetv %rez_cmp_local_custom_drawable_12121162929911536652.5;
             %tmp.336 = dup %tmp.333;
             %tmp.337 = aputv %tmp.336 0 %tmp.335;
             %tmp.339 = lgetv %rez_cmp_local_text_zzIcon.6;
@@ -736,13 +736,13 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_start:
             %tmp.360 = dup %tmp.357;
             %tmp.361 = aputv %tmp.360 6 %tmp.359;
             ret %tmp.361;
-e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_44_76_66_8_stop:
+e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_44_76_66_8_stop:
         }
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 68; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 68; ]
         function quadrupleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 69 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start:
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 69 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %local_Rez_Fonts_zzIcon.1 = local;
             %tmp.1 = getm $.Toybox.WatchUi;
             %tmp.2 = getv function %tmp.1 :loadResource;
@@ -751,10 +751,10 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.5 = getv %tmp.4 :Fonts;
             %tmp.6 = getv %tmp.5 :zzIcon;
             %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
-            %tmp.8 = as %tmp.7 WatchUi.FontResource;
+            %tmp.8 = as %tmp.7 Graphics.FontReference;
             lputv %local_Rez_Fonts_zzIcon.1 %tmp.8;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 70 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 70 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %local_Rez_Fonts_mainFont.2 = local;
             %tmp.9 = getm $.Toybox.WatchUi;
             %tmp.10 = getv function %tmp.9 :loadResource;
@@ -763,30 +763,30 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.13 = getv %tmp.12 :Fonts;
             %tmp.14 = getv %tmp.13 :mainFont;
             %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
-            %tmp.16 = as %tmp.15 WatchUi.FontResource;
+            %tmp.16 = as %tmp.15 Graphics.FontReference;
             lputv %local_Rez_Fonts_mainFont.2 %tmp.16;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 71 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 71 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_var_dc_getHeight.3 = local;
             %tmp.17 = lgetv %dc;
             %tmp.18 = getv function %tmp.17 :getHeight;
             %tmp.19 = invoke %tmp.17 %tmp.18();
             lputv %rez_cmp_local_var_dc_getHeight.3 %tmp.19;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 73 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 73 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_var_dc_getWidth.4 = local;
             %tmp.20 = lgetv %dc;
             %tmp.21 = getv function %tmp.20 :getWidth;
             %tmp.22 = invoke %tmp.20 %tmp.21();
             lputv %rez_cmp_local_var_dc_getWidth.4 %tmp.22;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 75 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
-            %rez_cmp_local_custom_drawable_24865968565328409518.5 = local;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 75 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
+            %rez_cmp_local_custom_drawable_14681467801097092020.5 = local;
             %tmp.26 = getv ? :Background;
             %tmp.23 = newc %tmp.26 ();
-            lputv %rez_cmp_local_custom_drawable_24865968565328409518.5 %tmp.23;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 77 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+            lputv %rez_cmp_local_custom_drawable_14681467801097092020.5 %tmp.23;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 77 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_text_zzIcon.6 = local;
             %tmp.29 = getm $.Toybox.WatchUi;
             %tmp.30 = getv function ? %tmp.29 :Text;
@@ -830,8 +830,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.77 = aputv %tmp.76 %tmp.73 %tmp.75;
             %tmp.27 = newc %tmp.30 (%tmp.77);
             lputv %rez_cmp_local_text_zzIcon.6 %tmp.27;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 79 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 79 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_text_title.7 = local;
             %tmp.80 = getm $.Toybox.WatchUi;
             %tmp.81 = getv function ? %tmp.80 :Text;
@@ -876,8 +876,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.128 = aputv %tmp.127 %tmp.124 %tmp.126;
             %tmp.78 = newc %tmp.81 (%tmp.128);
             lputv %rez_cmp_local_text_title.7 %tmp.78;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 81 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 81 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_text_subData.8 = local;
             %tmp.131 = getm $.Toybox.WatchUi;
             %tmp.132 = getv function ? %tmp.131 :Text;
@@ -921,8 +921,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.179 = aputv %tmp.178 %tmp.175 %tmp.177;
             %tmp.129 = newc %tmp.132 (%tmp.179);
             lputv %rez_cmp_local_text_subData.8 %tmp.129;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 83 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 83 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_text_subUnit.9 = local;
             %tmp.182 = getm $.Toybox.WatchUi;
             %tmp.183 = getv function ? %tmp.182 :Text;
@@ -966,8 +966,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.230 = aputv %tmp.229 %tmp.226 %tmp.228;
             %tmp.180 = newc %tmp.183 (%tmp.230);
             lputv %rez_cmp_local_text_subUnit.9 %tmp.180;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 85 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 85 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_text_mainData.10 = local;
             %tmp.233 = getm $.Toybox.WatchUi;
             %tmp.234 = getv function ? %tmp.233 :Text;
@@ -1011,8 +1011,8 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.281 = aputv %tmp.280 %tmp.277 %tmp.279;
             %tmp.231 = newc %tmp.234 (%tmp.281);
             lputv %rez_cmp_local_text_mainData.10 %tmp.231;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 87 12 ]
-            [ "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop" ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 87 12 ]
+            [ "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_start" "e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop" ]
             %rez_cmp_local_text_mainUnit.11 = local;
             %tmp.284 = getm $.Toybox.WatchUi;
             %tmp.285 = getv function ? %tmp.284 :Text;
@@ -1056,9 +1056,9 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.332 = aputv %tmp.331 %tmp.328 %tmp.330;
             %tmp.282 = newc %tmp.285 (%tmp.332);
             lputv %rez_cmp_local_text_mainUnit.11 %tmp.282;
-[ "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen" 89 12 ]
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 89 12 ]
             %tmp.333 = newa 7 Array<WatchUi.Drawable>;
-            %tmp.335 = lgetv %rez_cmp_local_custom_drawable_24865968565328409518.5;
+            %tmp.335 = lgetv %rez_cmp_local_custom_drawable_14681467801097092020.5;
             %tmp.336 = dup %tmp.333;
             %tmp.337 = aputv %tmp.336 0 %tmp.335;
             %tmp.339 = lgetv %rez_cmp_local_text_zzIcon.6;
@@ -1080,58 +1080,1455 @@ e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_start:
             %tmp.360 = dup %tmp.357;
             %tmp.361 = aputv %tmp.360 6 %tmp.359;
             ret %tmp.361;
-e_workspace_zzSpeed_bin_gen_006_B3095_00_source_Rez_mcgen_68_79_90_8_stop:
+e_workspace_zzSpeed_bin_gen_006_B3843_00_source_Rez_mcgen_68_79_90_8_stop:
         }
     }
-    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 93; ]
+    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 93; ]
     module Strings {
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 93; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 93; ]
         <init> {
         }
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 94; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 94; @position = 27; initialized = true; ]
         var speedAbs_title as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 95; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 95; @position = 27; initialized = true; ]
         var colorOrange as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 96; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 96; @position = 27; initialized = true; ]
+        var colorYellowOrange as ResourceId;
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 97; @position = 27; initialized = true; ]
         var colorYellow as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 97; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 98; @position = 27; initialized = true; ]
         var colorPurple as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 98; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 99; @position = 27; initialized = true; ]
         var colorHigh as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 99; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 100; @position = 27; initialized = true; ]
         var colorDefault as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 100; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 101; @position = 27; initialized = true; ]
         var colorPink as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 101; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 102; @position = 27; initialized = true; ]
         var threshold as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 102; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 103; @position = 27; initialized = true; ]
         var colorRed as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 103; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 104; @position = 27; initialized = true; ]
         var colorGray as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 104; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 105; @position = 27; initialized = true; ]
         var dataMode_title as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 105; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 106; @position = 27; initialized = true; ]
         var colorGreen as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 106; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 107; @position = 27; initialized = true; ]
         var AppName as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 107; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 108; @position = 27; initialized = true; ]
         var speedMax_title as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 108; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 109; @position = 27; initialized = true; ]
         var speedLap_title as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 109; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 110; @position = 27; initialized = true; ]
         var none_title as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 110; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 111; @position = 27; initialized = true; ]
+        var colorPinkRed as ResourceId;
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 112; @position = 27; initialized = true; ]
         var speed_title as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 111; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 113; @position = 27; initialized = true; ]
         var colorLow as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 112; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 114; @position = 27; initialized = true; ]
         var colorBlue as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 113; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 115; @position = 27; initialized = true; ]
         var speedMov_title as ResourceId;
-        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 114; @position = 27; initialized = true; ]
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 116; @position = 27; initialized = true; ]
         var appVersion_title as ResourceId;
     }
+    [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 119; ]
+    module Styles {
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 119; ]
+        <init> {
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 120; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 120; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 121; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 124; ]
+        module system_size__menu_header {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 124; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 125; @position = 18; ]
+            const height as Number = 0;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 128; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 128; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 129; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 132; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 132; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 133; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 136; ]
+        module prompt_loc__body_no_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 136; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 137; @position = 18; ]
+            const x as Number = 20;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 138; @position = 18; ]
+            const y as Number = 20;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 141; ]
+        module system_icon_dark__about {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 141; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 142; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__about.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 143; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 144; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 145; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 148; ]
+        module system_icon_light__question {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 148; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 149; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__question.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 150; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 151; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 152; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 155; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 155; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 156; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 159; ]
+        module prompt_font__title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 159; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 160; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 163; ]
+        module system_icon_dark__discard {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 163; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 164; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 165; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 166; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 167; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 170; ]
+        module system_size__menu_item {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 170; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 171; @position = 18; ]
+            const width as Number = 282;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 172; @position = 18; ]
+            const height as Number = 70;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 175; ]
+        module system_color_dark__text {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 175; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 177 18 ]
+                %tmp.362 = getm $.Toybox.Graphics;
+                %tmp.363 = getv %tmp.362 :COLOR_TRANSPARENT;
+                putv self :background %tmp.363;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 176; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 177; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 180; ]
+        module system_icon_destructive__discard {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 180; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 181; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__discard.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 182; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 183; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 184; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 187; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 187; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 188; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 191; ]
+        module prompt_size__title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 191; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 192; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 195; ]
+        module confirmation_font__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 195; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 196 18 ]
+                %tmp.364 = getm $.Toybox.Graphics;
+                %tmp.365 = getv %tmp.364 :TEXT_JUSTIFY_CENTER;
+                %tmp.366 = getm $.Toybox.Graphics;
+                %tmp.367 = getv %tmp.366 :TEXT_JUSTIFY_VCENTER;
+                %tmp.368 = bitor %tmp.365 %tmp.367;
+                putv self :justification %tmp.368;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 197 18 ]
+                %tmp.369 = getm $.Toybox.Graphics;
+                %tmp.370 = getv %tmp.369 :FONT_MEDIUM;
+                putv self :font %tmp.370;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 196; @position = 18; ]
+            const justification;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 197; @position = 18; ]
+            const font;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 200; ]
+        module system_color_dark__background {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 200; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 201; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 202; @position = 18; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 205; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 205; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 206; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 209; ]
+        module system_size__launch_icon {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 209; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 210; @position = 18; ]
+            const scaleX as Number = 40;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 211; @position = 18; ]
+            const scaleY as Number = 40;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 212; @position = 18; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 215; ]
+        module confirmation_input__confirm {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 215; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 216; @position = 18; ]
+            const y1 as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 217; @position = 18; ]
+            const x1 as Number = 218;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 218; @position = 18; ]
+            const y2 as Number = 405;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 219; @position = 18; ]
+            const x2 as Number = 250;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 222; ]
+        module prompt_font__body_with_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 222; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 223 18 ]
+                %tmp.371 = getm $.Toybox.Graphics;
+                %tmp.372 = getv %tmp.371 :TEXT_JUSTIFY_CENTER;
+                %tmp.373 = getm $.Toybox.Graphics;
+                %tmp.374 = getv %tmp.373 :TEXT_JUSTIFY_VCENTER;
+                %tmp.375 = bitor %tmp.372 %tmp.374;
+                putv self :justification %tmp.375;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 224 18 ]
+                %tmp.376 = getm $.Toybox.Graphics;
+                %tmp.377 = getv %tmp.376 :FONT_MEDIUM;
+                putv self :font %tmp.377;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 223; @position = 18; ]
+            const justification;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 224; @position = 18; ]
+            const font;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 227; ]
+        module confirmation_loc__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 227; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 228; @position = 18; ]
+            const x as Number = 20;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 229; @position = 18; ]
+            const y as Number = 269;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 232; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 232; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 233; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 236; ]
+        module prompt_color_dark__background {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 236; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 237; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 238; @position = 18; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 241; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 241; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 242; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 245; ]
+        module system_loc__hint_action_menu {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 245; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 246; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 249; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 249; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 250; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 251; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 252; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 253; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 256; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 256; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 257; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 260; ]
+        module prompt_size__body_no_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 260; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 261; @position = 18; ]
+            const width as Number = 242;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 262; @position = 18; ]
+            const height as Number = 329;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 265; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 265; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 266; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 269; ]
+        module prompt_color_light__background {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 269; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 270; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 271; @position = 18; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 274; ]
+        module confirmation_input__delete {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 274; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 275; @position = 18; ]
+            const y1 as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 276; @position = 18; ]
+            const x1 as Number = 218;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 277; @position = 18; ]
+            const y2 as Number = 405;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 278; @position = 18; ]
+            const x2 as Number = 250;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 281; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 281; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 282; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 285; ]
+        module system_input__action_menu {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 285; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 286 18 ]
+                %tmp.378 = getm $.Toybox.WatchUi;
+                %tmp.379 = getv %tmp.378 :KEY_MENU;
+                putv self :button %tmp.379;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 286; @position = 18; ]
+            const button;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 289; ]
+        module system_icon_light__save {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 289; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 290; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__save.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 291; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 292; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 293; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 296; ]
+        module prompt_color_light__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 296; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 298 18 ]
+                %tmp.380 = getm $.Toybox.Graphics;
+                %tmp.381 = getv %tmp.380 :COLOR_TRANSPARENT;
+                putv self :background %tmp.381;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 297; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 298; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 301; ]
+        module system_loc__subwindow {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 301; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 302; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 305; ]
+        module system_icon_light__warning {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 305; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 306; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__warning.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 307; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 308; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 309; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 312; ]
+        module confirmation_color_light__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 312; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 314 18 ]
+                %tmp.382 = getm $.Toybox.Graphics;
+                %tmp.383 = getv %tmp.382 :COLOR_TRANSPARENT;
+                putv self :background %tmp.383;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 313; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 314; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 317; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 317; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 318; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 319; @position = 18; ]
+            const disableTransparency as Boolean = false;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 320; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 321; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 324; ]
+        module activity_color_light__background {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 324; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 325; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 326; @position = 18; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 329; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 329; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 330; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 333; ]
+        module system_size__screen {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 333; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 334; @position = 18; ]
+            const width as Number = 282;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 335; @position = 18; ]
+            const height as Number = 470;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 338; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 338; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 339; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 342; ]
+        module system_color_light__background {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 342; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 343; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 344; @position = 18; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 347; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 347; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 348; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 351; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 351; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 352; @position = 18; ]
+            const x as Number = 218;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 353; @position = 18; ]
+            const y as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 354; @position = 18; ]
+            const horizontalJustification as String = "center";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 355; @position = 18; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 358; ]
+        module activity_color_dark__text {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 358; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 360 18 ]
+                %tmp.384 = getm $.Toybox.Graphics;
+                %tmp.385 = getv %tmp.384 :COLOR_TRANSPARENT;
+                putv self :background %tmp.385;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 359; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 360; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 363; ]
+        module confirmation_input__keep {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 363; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 364; @position = 18; ]
+            const y1 as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 365; @position = 18; ]
+            const x1 as Number = 63;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 366; @position = 18; ]
+            const y2 as Number = 405;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 367; @position = 18; ]
+            const x2 as Number = 85;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 370; ]
+        module prompt_loc__body_with_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 370; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 371; @position = 18; ]
+            const x as Number = 20;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 372; @position = 18; ]
+            const y as Number = 142;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 375; ]
+        module system_icon_dark__search {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 375; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 376; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__search.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 377; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 378; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 379; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 382; ]
+        module activity_color_light__text {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 382; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 384 18 ]
+                %tmp.386 = getm $.Toybox.Graphics;
+                %tmp.387 = getv %tmp.386 :COLOR_TRANSPARENT;
+                putv self :background %tmp.387;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 383; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 384; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 387; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 387; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 388; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 389; @position = 18; ]
+            const disableTransparency as Boolean = false;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 390; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 391; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 394; ]
+        module system_icon_dark__save {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 394; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 395; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__save.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 396; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 397; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 398; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 401; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 401; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 402; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 405; ]
+        module system_icon_light__search {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 405; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 406; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__search.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 407; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 408; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 409; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 412; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 412; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 413; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 416; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 416; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 417; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 420; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 420; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 421; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 424; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 424; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 425; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 426; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 427; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 428; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 431; ]
+        module confirmation_color_dark__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 431; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 433 18 ]
+                %tmp.388 = getm $.Toybox.Graphics;
+                %tmp.389 = getv %tmp.388 :COLOR_TRANSPARENT;
+                putv self :background %tmp.389;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 432; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 433; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 436; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 436; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 437; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 438; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 439; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 440; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 443; ]
+        module prompt_color_dark__title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 443; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 445 18 ]
+                %tmp.390 = getm $.Toybox.Graphics;
+                %tmp.391 = getv %tmp.390 :COLOR_TRANSPARENT;
+                putv self :background %tmp.391;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 444; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 445; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 448; ]
+        module system_icon_destructive__cancel {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 448; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 449; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__cancel.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 450; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 451; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 452; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 455; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 455; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 456; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 459; ]
+        module prompt_loc__title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 459; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 460; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 463; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 463; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 464; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 467; ]
+        module prompt_color_light__title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 467; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 469 18 ]
+                %tmp.392 = getm $.Toybox.Graphics;
+                %tmp.393 = getv %tmp.392 :COLOR_TRANSPARENT;
+                putv self :background %tmp.393;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 468; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 469; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 472; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 472; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 473; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 476; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 476; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 477; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 480; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 480; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 481; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 482; @position = 18; ]
+            const disableTransparency as Boolean = false;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 483; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 484; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 487; ]
+        module system_icon_light__cancel {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 487; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 488; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__cancel.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 489; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 490; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 491; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 494; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 494; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 495; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 496; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 497; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 498; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 501; ]
+        module system_icon_light__about {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 501; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 502; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__about.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 503; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 504; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 505; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 508; ]
+        module system_size__toast_icon {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 508; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 509; @position = 18; ]
+            const scaleX as Number = 40;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 510; @position = 18; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 513; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 513; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 514; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 517; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 517; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 518; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 519; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 520; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 521; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 524; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 524; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 525; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 528; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 528; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 529; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 532; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 532; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 533; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 536; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 536; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 537; @position = 18; ]
+            const x as Number = 63;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 538; @position = 18; ]
+            const y as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 539; @position = 18; ]
+            const horizontalJustification as String = "center";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 540; @position = 18; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 543; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 543; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 544; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 545; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 546; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 547; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 550; ]
+        module activity_color_dark__background {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 550; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 551; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 552; @position = 18; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 555; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 555; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 556; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 559; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 559; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 560; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 563; ]
+        module system_size__menu_icon {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 563; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 564; @position = 18; ]
+            const scaleX as Number = 24;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 565; @position = 18; ]
+            const scaleY as Number = 24;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 566; @position = 18; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 569; ]
+        module system_icon_destructive__warning {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 569; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 570; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__warning.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 571; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 572; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 573; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 576; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 576; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 577; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 580; ]
+        module system_icon_dark__cancel {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 580; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 581; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__cancel.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 582; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 583; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 584; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 587; ]
+        module prompt_size__body_with_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 587; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 588; @position = 18; ]
+            const width as Number = 242;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 589; @position = 18; ]
+            const height as Number = 186;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 592; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 592; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 593; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 596; ]
+        module system_color_light__text {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 596; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 598 18 ]
+                %tmp.394 = getm $.Toybox.Graphics;
+                %tmp.395 = getv %tmp.394 :COLOR_TRANSPARENT;
+                putv self :background %tmp.395;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 597; @position = 18; ]
+            const color as Number = 0x000000;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 598; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 601; ]
+        module system_icon_light__check {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 601; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 602; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__check.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 603; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 604; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 605; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 608; ]
+        module confirmation_input__reject {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 608; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 609; @position = 18; ]
+            const y1 as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 610; @position = 18; ]
+            const x1 as Number = 63;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 611; @position = 18; ]
+            const y2 as Number = 405;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 612; @position = 18; ]
+            const x2 as Number = 85;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 615; ]
+        module system_icon_light__revert {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 615; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 616; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__revert.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 617; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 618; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 619; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 622; ]
+        module system_size__subwindow {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 622; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 623; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 626; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 626; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 627; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 630; ]
+        module system_icon_dark__check {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 630; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 631; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__check.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 632; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 633; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 634; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 637; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 637; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 638; @position = 18; ]
+            const x as Number = 63;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 639; @position = 18; ]
+            const y as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 640; @position = 18; ]
+            const horizontalJustification as String = "center";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 641; @position = 18; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 644; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 644; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 645; @position = 18; ]
+            const x as Number = 218;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 646; @position = 18; ]
+            const y as Number = 373;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 647; @position = 18; ]
+            const horizontalJustification as String = "center";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 648; @position = 18; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 651; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 651; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 652; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 655; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 655; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 656; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 659; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 659; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 660; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 663; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 663; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 664; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 667; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 667; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 668; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 671; ]
+        module system_icon_dark__revert {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 671; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 672; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__revert.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 673; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 674; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 675; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 678; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 678; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 679; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 680; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 681; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 682; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 685; ]
+        module system_icon_dark__question {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 685; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 686; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__question.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 687; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 688; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 689; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 692; ]
+        module system_icon_light__discard {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 692; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 693; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__discard.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 694; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 695; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 696; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 699; ]
+        module device_info {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 699; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 701 18 ]
+                %tmp.396 = getm $.Toybox.System;
+                %tmp.397 = getv %tmp.396 :SCREEN_SHAPE_RECTANGLE;
+                putv self :screenShape %tmp.397;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 700; @position = 18; ]
+            const screenWidth as Number = 282;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 701; @position = 18; ]
+            const screenShape;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 702; @position = 18; ]
+            const hasNightMode as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 703; @position = 18; ]
+            const hasGpu as Boolean = false;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 704; @position = 18; ]
+            const screenHeight as Number = 470;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 705; @position = 18; ]
+            const hasTouchScreen as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 706; @position = 18; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 709; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 709; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 710; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 711; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 712; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 713; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 716; ]
+        module prompt_font__body_no_title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 716; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 717 18 ]
+                %tmp.398 = getm $.Toybox.Graphics;
+                %tmp.399 = getv %tmp.398 :TEXT_JUSTIFY_CENTER;
+                %tmp.400 = getm $.Toybox.Graphics;
+                %tmp.401 = getv %tmp.400 :TEXT_JUSTIFY_VCENTER;
+                %tmp.402 = bitor %tmp.399 %tmp.401;
+                putv self :justification %tmp.402;
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 718 18 ]
+                %tmp.403 = getm $.Toybox.Graphics;
+                %tmp.404 = getv %tmp.403 :FONT_MEDIUM;
+                putv self :font %tmp.404;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 717; @position = 18; ]
+            const justification;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 718; @position = 18; ]
+            const font;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 721; ]
+        module prompt_size__title_icon {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 721; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 722; @position = 18; ]
+            const scaleX as Number = 75;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 723; @position = 18; ]
+            const scaleY as Number = 75;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 724; @position = 18; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 727; ]
+        module system_icon_dark__warning {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 727; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 728; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__warning.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 729; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 730; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 731; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 734; ]
+        module prompt_loc__title_icon {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 734; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 735; @position = 18; ]
+            const x as Number = 141;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 736; @position = 18; ]
+            const y as Number = 50;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 737; @position = 18; ]
+            const horizontalJustification as String = "center";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 738; @position = 18; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 741; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 741; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 742; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 745; ]
+        module prompt_color_dark__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 745; ]
+            <init> {
+[ "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen" 747 18 ]
+                %tmp.405 = getm $.Toybox.Graphics;
+                %tmp.406 = getv %tmp.405 :COLOR_TRANSPARENT;
+                putv self :background %tmp.406;
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 746; @position = 18; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 747; @position = 18; ]
+            const background;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 750; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 750; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 751; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 752; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 753; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 754; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 757; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 757; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 758; @position = 18; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 761; ]
+        module confirmation_size__body {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 761; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 762; @position = 18; ]
+            const width as Number = 242;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 763; @position = 18; ]
+            const height as Number = 100;
+        }
+        [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 766; ]
+        module system_icon_positive__check {
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 766; ]
+            <init> {
+            }
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 767; @position = 18; ]
+            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_positive__check.svg";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 768; @position = 18; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 769; @position = 18; ]
+            const dithering as String = "none";
+            [ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 770; @position = 18; ]
+            const automaticPalette as Boolean = true;
+        }
+    }
 }
-[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3095-00\source\Rez.mcgen"; @line = 1; ]
+[ @file = "e:\workspace\zzSpeed\bin\gen\006-B3843-00\source\Rez.mcgen"; @line = 1; ]
 <init> {
 }

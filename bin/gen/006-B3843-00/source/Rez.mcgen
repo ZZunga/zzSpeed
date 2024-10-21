@@ -24,7 +24,7 @@ module Rez {
 
             var rez_cmp_local_var_dc_getWidth = dc.getWidth();
 
-            var rez_cmp_local_custom_drawable_82665628049758091468 = new Background();
+            var rez_cmp_local_custom_drawable_56527077314048458931 = new Background();
 
             var rez_cmp_local_text_zzIcon = new WatchUi.Text({:identifier=>"zzIcon", :color=>Gfx.COLOR_DK_BLUE, :locX=>(rez_cmp_local_var_dc_getWidth * (6 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (44 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
@@ -38,7 +38,7 @@ module Rez {
 
             var rez_cmp_local_text_mainUnit = new WatchUi.Text({:identifier=>"mainUnit", :color=>Gfx.COLOR_BLACK, :locX=>(rez_cmp_local_var_dc_getWidth * (78 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (75 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
-            return [rez_cmp_local_custom_drawable_82665628049758091468, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_custom_drawable_56527077314048458931, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
         }
 
         function doubleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
@@ -48,7 +48,7 @@ module Rez {
 
             var rez_cmp_local_var_dc_getWidth = dc.getWidth();
 
-            var rez_cmp_local_custom_drawable_76800675916115319571 = new Background();
+            var rez_cmp_local_custom_drawable_12121162929911536652 = new Background();
 
             var rez_cmp_local_text_zzIcon = new WatchUi.Text({:identifier=>"zzIcon", :color=>Gfx.COLOR_DK_BLUE, :locX=>(rez_cmp_local_var_dc_getWidth * (3 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (42 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
@@ -62,7 +62,7 @@ module Rez {
 
             var rez_cmp_local_text_mainUnit = new WatchUi.Text({:identifier=>"mainUnit", :color=>Gfx.COLOR_BLACK, :locX=>(rez_cmp_local_var_dc_getWidth * (39 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (75 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
-            return [rez_cmp_local_custom_drawable_76800675916115319571, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_custom_drawable_12121162929911536652, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
         }
 
         function quadrupleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
@@ -72,7 +72,7 @@ module Rez {
 
             var rez_cmp_local_var_dc_getWidth = dc.getWidth();
 
-            var rez_cmp_local_custom_drawable_15724182148802692421 = new Background();
+            var rez_cmp_local_custom_drawable_14681467801097092020 = new Background();
 
             var rez_cmp_local_text_zzIcon = new WatchUi.Text({:identifier=>"zzIcon", :color=>Gfx.COLOR_DK_BLUE, :locX=>(rez_cmp_local_var_dc_getWidth * (3 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (22 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
@@ -86,13 +86,14 @@ module Rez {
 
             var rez_cmp_local_text_mainUnit = new WatchUi.Text({:identifier=>"mainUnit", :color=>Gfx.COLOR_BLACK, :locX=>(rez_cmp_local_var_dc_getWidth * (39 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (61 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
-            return [rez_cmp_local_custom_drawable_15724182148802692421, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_custom_drawable_14681467801097092020, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
         }
     } // Layouts
 
     module Strings {
         (:initialized) var speedAbs_title as ResourceId;
         (:initialized) var colorOrange as ResourceId;
+        (:initialized) var colorYellowOrange as ResourceId;
         (:initialized) var colorYellow as ResourceId;
         (:initialized) var colorPurple as ResourceId;
         (:initialized) var colorHigh as ResourceId;
@@ -107,6 +108,7 @@ module Rez {
         (:initialized) var speedMax_title as ResourceId;
         (:initialized) var speedLap_title as ResourceId;
         (:initialized) var none_title as ResourceId;
+        (:initialized) var colorPinkRed as ResourceId;
         (:initialized) var speed_title as ResourceId;
         (:initialized) var colorLow as ResourceId;
         (:initialized) var colorBlue as ResourceId;

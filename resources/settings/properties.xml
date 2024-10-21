@@ -1,7 +1,7 @@
 <properties>
-    <property id="appVersion" type="string">1.0.6</property>
+    <property id="appVersion" type="string">1.0.7</property>
     <property id="dataMode" type="number">1</property>
     <property id="threshold" type="number">5</property>
-    <property id="colorHigh" type="number">1</property>
-    <property id="colorLow" type="number">4</property>    
+    <property id="colorHigh" type="number">9</property>
+    <property id="colorLow" type="number">5</property>    
 </properties>

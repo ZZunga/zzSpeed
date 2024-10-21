@@ -14,13 +14,16 @@
 
     <string id="colorHigh">Fast Font Color(default:Black,WHite)</string>
 	<string id="colorLow">Slow Font Color(default:Black,WHite)</string>
-	<string id="colorRed">Red/Dark Red Color(night/daytime)</string>
-	<string id="colorOrange">Orange Color</string>
-	<string id="colorYellow">Yellow Color</string>
-	<string id="colorGreen">Green/Dark Green Color(night/daytime)</string>
-	<string id="colorBlue">Blue/Dark Blue Color(night/daytime)</string>
-	<string id="colorPurple">Purple Color</string>
-	<string id="colorPink">Pink Color</string>
-	<string id="colorGray">Light Gray/Dark Gray Color</string>
-	<string id="colorDefault">Pink/Dark Red Color</string>
+	<string id="colorRed">Red/Dark Red(night/daytime)</string>
+	<string id="colorOrange">Orange</string>
+	<string id="colorYellow">Yellow</string>
+	<string id="colorYellowOrange">Yellow/Orange(night/daytime)</string>
+	<string id="colorGreen">Green/Dark Green(night/daytime)</string>
+	<string id="colorBlue">Blue/Dark Blue(night/daytime)</string>
+	<string id="colorPurple">Purple</string>
+	<string id="colorPink">Pink</string>
+	<string id="colorPinkRed">Pink/Dark Red</string>
+	<string id="colorGray">Light Gray/Dark Gray</string>
+    <string id="colorDefault">White/Black(night/daytime)</string>
+
 </strings>

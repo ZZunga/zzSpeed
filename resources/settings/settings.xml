@@ -22,11 +22,13 @@
 			<listEntry value="1">@Strings.colorRed</listEntry>
 			<listEntry value="2">@Strings.colorOrange</listEntry>
 			<listEntry value="3">@Strings.colorYellow</listEntry>
-			<listEntry value="4">@Strings.colorGreen</listEntry>
-			<listEntry value="5">@Strings.colorBlue</listEntry>
-			<listEntry value="6">@Strings.colorPurple</listEntry>
-			<listEntry value="7">@Strings.colorPink</listEntry>
-			<listEntry value="8">@Strings.colorGray</listEntry>
+			<listEntry value="4">@Strings.colorYellowOrange</listEntry>
+			<listEntry value="5">@Strings.colorGreen</listEntry>
+			<listEntry value="6">@Strings.colorBlue</listEntry>
+			<listEntry value="7">@Strings.colorPurple</listEntry>
+			<listEntry value="8">@Strings.colorPink</listEntry>
+			<listEntry value="9">@Strings.colorPinkRed</listEntry>
+			<listEntry value="10">@Strings.colorGray</listEntry>
 			<listEntry value="0">@Strings.colorDefault</listEntry>
 		</settingConfig>
 	</setting>
@@ -36,11 +38,13 @@
 			<listEntry value="1">@Strings.colorRed</listEntry>
 			<listEntry value="2">@Strings.colorOrange</listEntry>
 			<listEntry value="3">@Strings.colorYellow</listEntry>
-			<listEntry value="4">@Strings.colorGreen</listEntry>
-			<listEntry value="5">@Strings.colorBlue</listEntry>
-			<listEntry value="6">@Strings.colorPurple</listEntry>
-			<listEntry value="7">@Strings.colorPink</listEntry>
-			<listEntry value="8">@Strings.colorGray</listEntry>
+			<listEntry value="4">@Strings.colorYellowOrange</listEntry>
+			<listEntry value="5">@Strings.colorGreen</listEntry>
+			<listEntry value="6">@Strings.colorBlue</listEntry>
+			<listEntry value="7">@Strings.colorPurple</listEntry>
+			<listEntry value="8">@Strings.colorPink</listEntry>
+			<listEntry value="9">@Strings.colorPinkRed</listEntry>
+			<listEntry value="10">@Strings.colorGray</listEntry>
 			<listEntry value="0">@Strings.colorDefault</listEntry>
 		</settingConfig>
 	</setting>
