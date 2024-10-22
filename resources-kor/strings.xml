@@ -9,6 +9,7 @@
     <string id="speedMax_title">최대속도</string>
     <string id="speedLap_title">랩평균</string>
     <string id="none_title">없음</string>
+	<string id="showTwoDecimal_title">소수 둘째자리 표시</string>
     
 	<string id="threshold">임계값 (0-100)%</string>
 

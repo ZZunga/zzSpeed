@@ -9,6 +9,7 @@
     <string id="speedMax_title">Max. Speed</string>
     <string id="speedLap_title">Lap. Avg</string>
     <string id="none_title">None</string>
+    <string id="showTwoDecimal_title">Show two decimals</string>
     
 	<string id="threshold">%-Threshold (0-100%)</string>
 

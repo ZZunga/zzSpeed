@@ -56,6 +56,7 @@ class zzSpeedView extends WatchUi.DataField {
     hidden var gColorLow;
 
     hidden var dataMode = _speedMov;
+    hidden var showTwoDecimal = false;
     hidden var titleValue = "";
 
     hidden var mainFont;
@@ -84,6 +85,7 @@ class zzSpeedView extends WatchUi.DataField {
         }
 
         dataMode = Application.Properties.getValue("dataMode");
+        showTwoDecimal = Application.Properties.getValue("showTwoDecimal");
         titleValue = loadResource(Rez.Strings.speed_title);
         switch (dataMode) {
             case _speedMov:
@@ -223,7 +225,6 @@ class zzSpeedView extends WatchUi.DataField {
             dSpeedValue = metric ? val * 3.6 : val * 2.23694;
         } else {
             dSpeedValue = 0.0f;
-            return;
         }
 
         switch (dataMode) {
@@ -293,8 +294,6 @@ class zzSpeedView extends WatchUi.DataField {
             backgroundColor = 0x17181D;
         }
 
-        (View.findDrawableById("Background") as Text).setColor(backgroundColor);
-
         var themedItems = {
             :zzIcon => View.findDrawableById("zzIcon") as Text,
             :title => View.findDrawableById("title") as Text,
@@ -341,6 +340,8 @@ class zzSpeedView extends WatchUi.DataField {
             iconColor = Graphics.COLOR_DK_BLUE;
         }
         
+        (View.findDrawableById("Background") as Text).setColor(backgroundColor);
+
         themedItems[:zzIcon].setColor(iconColor);
         themedItems[:title].setColor(textColor);
         themedItems[:mainData].setColor(mainColor);
@@ -356,6 +357,15 @@ class zzSpeedView extends WatchUi.DataField {
             themedItems[:mainData].setText(dSpeedValue.format("%.1f"));
         } else {
             themedItems[:mainData].setText(dSpeedValue.format("%d"));
+        }
+        if (showTwoDecimal) {
+            themedItems[:mainData].setText(dSpeedValue.format("%.2f"));
+            if (gFieldMode == _singleField) {
+                themedItems[:mainData].locX = dc.getWidth() * 0.94;
+            } else {
+                themedItems[:mainData].locX = dc.getWidth() * 0.48;
+            }
+            themedItems[:mainUnit].setVisible(false);            
         }
 
         themedItems[:mainUnit].setText(mSpeedUnit);
