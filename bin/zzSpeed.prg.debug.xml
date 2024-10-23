@@ -7,7 +7,7 @@
 <entry filename="E:\\workspace\\zzSpeed\\source\\Background.mc" id="2" lineNum="5" parent="globals/Background" pc="268435481" symbol="&lt;init&gt;"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedApp.mc" id="3" lineNum="5" parent="globals/zzSpeedApp" pc="268435493" symbol="&lt;init&gt;"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="4" lineNum="8" parent="globals/zzSpeedView" pc="268435505" symbol="&lt;init&gt;"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="5" lineNum="7" parent="globals/Rez" pc="268435517" symbol="&lt;init&gt;"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="5" lineNum="7" parent="globals/Rez" pc="268435517" symbol="&lt;init&gt;"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\Background.mc" id="6" lineNum="19" parent="globals/Background" pc="268435537" symbol="setColor"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\Background.mc" id="6" lineNum="20" parent="globals/Background" pc="268435539" symbol="setColor"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\Background.mc" id="7" lineNum="9" parent="globals/Background" pc="268435549" symbol="initialize"/>
@@ -26,55 +26,55 @@
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedApp.mc" id="12" lineNum="9" parent="globals/zzSpeedApp" pc="268435689" symbol="initialize"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedApp.mc" id="12" lineNum="10" parent="globals/zzSpeedApp" pc="268435691" symbol="initialize"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedApp.mc" id="13" lineNum="18" parent="globals/zzSpeedApp" pc="268435704" symbol="onStop"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="14" lineNum="278" parent="globals/zzSpeedView" pc="268435707" symbol="onTimerLap"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="14" lineNum="279" parent="globals/zzSpeedView" pc="268435709" symbol="onTimerLap"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="14" lineNum="280" parent="globals/zzSpeedView" pc="268435717" symbol="onTimerLap"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="158" parent="globals/zzSpeedView" pc="268435726" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="159" parent="globals/zzSpeedView" pc="268435728" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="161" parent="globals/zzSpeedView" pc="268435730" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="165" parent="globals/zzSpeedView" pc="268435747" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="174" parent="globals/zzSpeedView" pc="268435764" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="178" parent="globals/zzSpeedView" pc="268435781" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="187" parent="globals/zzSpeedView" pc="268435798" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="191" parent="globals/zzSpeedView" pc="268435814" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="200" parent="globals/zzSpeedView" pc="268435831" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="204" parent="globals/zzSpeedView" pc="268435847" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="213" parent="globals/zzSpeedView" pc="268435864" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="162" parent="globals/zzSpeedView" pc="268435867" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="163" parent="globals/zzSpeedView" pc="268435875" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="164" parent="globals/zzSpeedView" pc="268435883" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="166" parent="globals/zzSpeedView" pc="268435886" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="167" parent="globals/zzSpeedView" pc="268435894" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="168" parent="globals/zzSpeedView" pc="268435903" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="170" parent="globals/zzSpeedView" pc="268435915" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="172" parent="globals/zzSpeedView" pc="268435924" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="175" parent="globals/zzSpeedView" pc="268435927" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="176" parent="globals/zzSpeedView" pc="268435936" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="177" parent="globals/zzSpeedView" pc="268435944" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="179" parent="globals/zzSpeedView" pc="268435947" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="180" parent="globals/zzSpeedView" pc="268435956" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="181" parent="globals/zzSpeedView" pc="268435965" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="183" parent="globals/zzSpeedView" pc="268435977" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="185" parent="globals/zzSpeedView" pc="268435986" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="188" parent="globals/zzSpeedView" pc="268435989" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="189" parent="globals/zzSpeedView" pc="268435998" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="190" parent="globals/zzSpeedView" pc="268436006" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="192" parent="globals/zzSpeedView" pc="268436009" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="193" parent="globals/zzSpeedView" pc="268436018" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="194" parent="globals/zzSpeedView" pc="268436026" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="196" parent="globals/zzSpeedView" pc="268436038" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="198" parent="globals/zzSpeedView" pc="268436047" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="201" parent="globals/zzSpeedView" pc="268436050" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="202" parent="globals/zzSpeedView" pc="268436059" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="203" parent="globals/zzSpeedView" pc="268436067" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="205" parent="globals/zzSpeedView" pc="268436070" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="206" parent="globals/zzSpeedView" pc="268436079" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="207" parent="globals/zzSpeedView" pc="268436088" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="209" parent="globals/zzSpeedView" pc="268436100" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="211" parent="globals/zzSpeedView" pc="268436109" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="214" parent="globals/zzSpeedView" pc="268436112" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="215" parent="globals/zzSpeedView" pc="268436121" symbol="getDeviceModels"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="216" parent="globals/zzSpeedView" pc="268436129" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="14" lineNum="276" parent="globals/zzSpeedView" pc="268435707" symbol="onTimerLap"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="14" lineNum="277" parent="globals/zzSpeedView" pc="268435709" symbol="onTimerLap"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="14" lineNum="278" parent="globals/zzSpeedView" pc="268435717" symbol="onTimerLap"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="156" parent="globals/zzSpeedView" pc="268435726" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="157" parent="globals/zzSpeedView" pc="268435728" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="159" parent="globals/zzSpeedView" pc="268435730" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="163" parent="globals/zzSpeedView" pc="268435747" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="172" parent="globals/zzSpeedView" pc="268435764" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="176" parent="globals/zzSpeedView" pc="268435781" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="185" parent="globals/zzSpeedView" pc="268435798" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="189" parent="globals/zzSpeedView" pc="268435814" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="198" parent="globals/zzSpeedView" pc="268435831" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="202" parent="globals/zzSpeedView" pc="268435847" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="211" parent="globals/zzSpeedView" pc="268435864" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="160" parent="globals/zzSpeedView" pc="268435867" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="161" parent="globals/zzSpeedView" pc="268435875" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="162" parent="globals/zzSpeedView" pc="268435883" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="164" parent="globals/zzSpeedView" pc="268435886" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="165" parent="globals/zzSpeedView" pc="268435894" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="166" parent="globals/zzSpeedView" pc="268435903" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="168" parent="globals/zzSpeedView" pc="268435915" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="170" parent="globals/zzSpeedView" pc="268435924" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="173" parent="globals/zzSpeedView" pc="268435927" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="174" parent="globals/zzSpeedView" pc="268435936" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="175" parent="globals/zzSpeedView" pc="268435944" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="177" parent="globals/zzSpeedView" pc="268435947" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="178" parent="globals/zzSpeedView" pc="268435956" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="179" parent="globals/zzSpeedView" pc="268435965" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="181" parent="globals/zzSpeedView" pc="268435977" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="183" parent="globals/zzSpeedView" pc="268435986" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="186" parent="globals/zzSpeedView" pc="268435989" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="187" parent="globals/zzSpeedView" pc="268435998" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="188" parent="globals/zzSpeedView" pc="268436006" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="190" parent="globals/zzSpeedView" pc="268436009" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="191" parent="globals/zzSpeedView" pc="268436018" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="192" parent="globals/zzSpeedView" pc="268436026" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="194" parent="globals/zzSpeedView" pc="268436038" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="196" parent="globals/zzSpeedView" pc="268436047" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="199" parent="globals/zzSpeedView" pc="268436050" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="200" parent="globals/zzSpeedView" pc="268436059" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="201" parent="globals/zzSpeedView" pc="268436067" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="203" parent="globals/zzSpeedView" pc="268436070" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="204" parent="globals/zzSpeedView" pc="268436079" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="205" parent="globals/zzSpeedView" pc="268436088" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="207" parent="globals/zzSpeedView" pc="268436100" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="209" parent="globals/zzSpeedView" pc="268436109" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="212" parent="globals/zzSpeedView" pc="268436112" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="213" parent="globals/zzSpeedView" pc="268436121" symbol="getDeviceModels"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="15" lineNum="214" parent="globals/zzSpeedView" pc="268436129" symbol="getDeviceModels"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="70" parent="globals/zzSpeedView" pc="268436134" symbol="init_variables"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="71" parent="globals/zzSpeedView" pc="268436137" symbol="init_variables"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="72" parent="globals/zzSpeedView" pc="268436145" symbol="init_variables"/>
@@ -105,203 +105,203 @@
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="102" parent="globals/zzSpeedView" pc="268436646" symbol="init_variables"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="104" parent="globals/zzSpeedView" pc="268436649" symbol="init_variables"/>
 <entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="107" parent="globals/zzSpeedView" pc="268436668" symbol="init_variables"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="108" parent="globals/zzSpeedView" pc="268436693" symbol="init_variables"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="109" parent="globals/zzSpeedView" pc="268436718" symbol="init_variables"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="110" parent="globals/zzSpeedView" pc="268436737" symbol="init_variables"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="221" parent="globals/zzSpeedView" pc="268436756" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="223" parent="globals/zzSpeedView" pc="268436759" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="224" parent="globals/zzSpeedView" pc="268436781" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="225" parent="globals/zzSpeedView" pc="268436790" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="227" parent="globals/zzSpeedView" pc="268436827" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="230" parent="globals/zzSpeedView" pc="268436835" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="231" parent="globals/zzSpeedView" pc="268436840" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="237" parent="globals/zzSpeedView" pc="268436855" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="253" parent="globals/zzSpeedView" pc="268436871" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="259" parent="globals/zzSpeedView" pc="268436887" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="274" parent="globals/zzSpeedView" pc="268436903" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="232" parent="globals/zzSpeedView" pc="268436906" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="233" parent="globals/zzSpeedView" pc="268436928" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="234" parent="globals/zzSpeedView" pc="268436937" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="236" parent="globals/zzSpeedView" pc="268436974" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="239" parent="globals/zzSpeedView" pc="268436977" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="240" parent="globals/zzSpeedView" pc="268436999" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="242" parent="globals/zzSpeedView" pc="268437017" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="244" parent="globals/zzSpeedView" pc="268437020" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="245" parent="globals/zzSpeedView" pc="268437042" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="247" parent="globals/zzSpeedView" pc="268437054" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="249" parent="globals/zzSpeedView" pc="268437057" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="250" parent="globals/zzSpeedView" pc="268437064" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="252" parent="globals/zzSpeedView" pc="268437107" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="254" parent="globals/zzSpeedView" pc="268437110" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="255" parent="globals/zzSpeedView" pc="268437132" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="256" parent="globals/zzSpeedView" pc="268437141" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="258" parent="globals/zzSpeedView" pc="268437178" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="260" parent="globals/zzSpeedView" pc="268437181" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="261" parent="globals/zzSpeedView" pc="268437184" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="262" parent="globals/zzSpeedView" pc="268437187" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="263" parent="globals/zzSpeedView" pc="268437197" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="264" parent="globals/zzSpeedView" pc="268437216" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="265" parent="globals/zzSpeedView" pc="268437229" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="266" parent="globals/zzSpeedView" pc="268437253" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="267" parent="globals/zzSpeedView" pc="268437265" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="269" parent="globals/zzSpeedView" pc="268437283" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="270" parent="globals/zzSpeedView" pc="268437291" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="271" parent="globals/zzSpeedView" pc="268437303" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="273" parent="globals/zzSpeedView" pc="268437318" symbol="compute"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="402" parent="globals/zzSpeedView" pc="268437323" symbol="getVariations"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="403" parent="globals/zzSpeedView" pc="268437326" symbol="getVariations"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="404" parent="globals/zzSpeedView" pc="268437351" symbol="getVariations"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="405" parent="globals/zzSpeedView" pc="268437359" symbol="getVariations"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="407" parent="globals/zzSpeedView" pc="268437372" symbol="getVariations"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="140" parent="globals/zzSpeedView" pc="268437400" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="141" parent="globals/zzSpeedView" pc="268437402" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="142" parent="globals/zzSpeedView" pc="268437425" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="143" parent="globals/zzSpeedView" pc="268437430" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="146" parent="globals/zzSpeedView" pc="268437445" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="149" parent="globals/zzSpeedView" pc="268437461" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="152" parent="globals/zzSpeedView" pc="268437477" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="144" parent="globals/zzSpeedView" pc="268437480" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="145" parent="globals/zzSpeedView" pc="268437522" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="147" parent="globals/zzSpeedView" pc="268437525" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="148" parent="globals/zzSpeedView" pc="268437567" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="150" parent="globals/zzSpeedView" pc="268437570" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="151" parent="globals/zzSpeedView" pc="268437612" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="153" parent="globals/zzSpeedView" pc="268437615" symbol="onLayout"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="113" parent="globals/zzSpeedView" pc="268437659" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="114" parent="globals/zzSpeedView" pc="268437661" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="115" parent="globals/zzSpeedView" pc="268437663" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="117" parent="globals/zzSpeedView" pc="268437679" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="119" parent="globals/zzSpeedView" pc="268437695" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="121" parent="globals/zzSpeedView" pc="268437711" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="123" parent="globals/zzSpeedView" pc="268437727" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="125" parent="globals/zzSpeedView" pc="268437743" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="127" parent="globals/zzSpeedView" pc="268437759" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="129" parent="globals/zzSpeedView" pc="268437775" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="131" parent="globals/zzSpeedView" pc="268437791" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="133" parent="globals/zzSpeedView" pc="268437807" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="135" parent="globals/zzSpeedView" pc="268437823" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="116" parent="globals/zzSpeedView" pc="268437826" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="118" parent="globals/zzSpeedView" pc="268437832" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="120" parent="globals/zzSpeedView" pc="268437838" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="122" parent="globals/zzSpeedView" pc="268437844" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="124" parent="globals/zzSpeedView" pc="268437850" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="126" parent="globals/zzSpeedView" pc="268437856" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="128" parent="globals/zzSpeedView" pc="268437862" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="130" parent="globals/zzSpeedView" pc="268437868" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="132" parent="globals/zzSpeedView" pc="268437874" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="134" parent="globals/zzSpeedView" pc="268437880" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="136" parent="globals/zzSpeedView" pc="268437886" symbol="getColor"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="21" lineNum="283" parent="globals/zzSpeedView" pc="268437894" symbol="onTimerReset"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="21" lineNum="284" parent="globals/zzSpeedView" pc="268437896" symbol="onTimerReset"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="22" lineNum="413" parent="globals/zzSpeedView" pc="268437904" symbol="getComparableSpeed"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="22" lineNum="418" parent="globals/zzSpeedView" pc="268437906" symbol="getComparableSpeed"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="23" lineNum="65" parent="globals/zzSpeedView" pc="268437912" symbol="initialize"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="23" lineNum="66" parent="globals/zzSpeedView" pc="268437914" symbol="initialize"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="23" lineNum="67" parent="globals/zzSpeedView" pc="268437926" symbol="initialize"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="287" parent="globals/zzSpeedView" pc="268437934" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="288" parent="globals/zzSpeedView" pc="268437937" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="289" parent="globals/zzSpeedView" pc="268437945" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="290" parent="globals/zzSpeedView" pc="268437951" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="291" parent="globals/zzSpeedView" pc="268437958" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="293" parent="globals/zzSpeedView" pc="268437964" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="294" parent="globals/zzSpeedView" pc="268437979" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="297" parent="globals/zzSpeedView" pc="268437988" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="307" parent="globals/zzSpeedView" pc="268438163" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="308" parent="globals/zzSpeedView" pc="268438172" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="310" parent="globals/zzSpeedView" pc="268438180" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="311" parent="globals/zzSpeedView" pc="268438197" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="312" parent="globals/zzSpeedView" pc="268438207" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="313" parent="globals/zzSpeedView" pc="268438224" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="315" parent="globals/zzSpeedView" pc="268438234" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="319" parent="globals/zzSpeedView" pc="268438244" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="322" parent="globals/zzSpeedView" pc="268438251" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="323" parent="globals/zzSpeedView" pc="268438256" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="324" parent="globals/zzSpeedView" pc="268438266" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="326" parent="globals/zzSpeedView" pc="268438275" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="327" parent="globals/zzSpeedView" pc="268438281" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="328" parent="globals/zzSpeedView" pc="268438288" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="330" parent="globals/zzSpeedView" pc="268438297" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="331" parent="globals/zzSpeedView" pc="268438307" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="333" parent="globals/zzSpeedView" pc="268438316" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="335" parent="globals/zzSpeedView" pc="268438319" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="336" parent="globals/zzSpeedView" pc="268438329" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="338" parent="globals/zzSpeedView" pc="268438339" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="340" parent="globals/zzSpeedView" pc="268438343" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="343" parent="globals/zzSpeedView" pc="268438348" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="345" parent="globals/zzSpeedView" pc="268438381" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="346" parent="globals/zzSpeedView" pc="268438400" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="347" parent="globals/zzSpeedView" pc="268438419" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="348" parent="globals/zzSpeedView" pc="268438438" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="349" parent="globals/zzSpeedView" pc="268438457" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="350" parent="globals/zzSpeedView" pc="268438476" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="352" parent="globals/zzSpeedView" pc="268438495" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="354" parent="globals/zzSpeedView" pc="268438517" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="356" parent="globals/zzSpeedView" pc="268438540" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="357" parent="globals/zzSpeedView" pc="268438551" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="359" parent="globals/zzSpeedView" pc="268438589" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="361" parent="globals/zzSpeedView" pc="268438624" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="362" parent="globals/zzSpeedView" pc="268438632" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="363" parent="globals/zzSpeedView" pc="268438667" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="364" parent="globals/zzSpeedView" pc="268438677" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="366" parent="globals/zzSpeedView" pc="268438707" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="368" parent="globals/zzSpeedView" pc="268438734" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="371" parent="globals/zzSpeedView" pc="268438755" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="373" parent="globals/zzSpeedView" pc="268438774" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="374" parent="globals/zzSpeedView" pc="268438785" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="375" parent="globals/zzSpeedView" pc="268438807" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="376" parent="globals/zzSpeedView" pc="268438827" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="379" parent="globals/zzSpeedView" pc="268438831" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="380" parent="globals/zzSpeedView" pc="268438838" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="382" parent="globals/zzSpeedView" pc="268438845" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="383" parent="globals/zzSpeedView" pc="268438856" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="385" parent="globals/zzSpeedView" pc="268438879" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="388" parent="globals/zzSpeedView" pc="268438899" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="390" parent="globals/zzSpeedView" pc="268438903" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="391" parent="globals/zzSpeedView" pc="268438913" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="393" parent="globals/zzSpeedView" pc="268438938" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="396" parent="globals/zzSpeedView" pc="268438961" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="397" parent="globals/zzSpeedView" pc="268438980" symbol="onUpdate"/>
-<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="399" parent="globals/zzSpeedView" pc="268438999" symbol="onUpdate"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="19" parent="globals/Rez/Layouts" pc="268439020" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="20" parent="globals/Rez/Layouts" pc="268439031" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="21" parent="globals/Rez/Layouts" pc="268439064" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="22" parent="globals/Rez/Layouts" pc="268439097" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="23" parent="globals/Rez/Layouts" pc="268439130" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="25" parent="globals/Rez/Layouts" pc="268439139" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="27" parent="globals/Rez/Layouts" pc="268439148" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="29" parent="globals/Rez/Layouts" pc="268439172" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="31" parent="globals/Rez/Layouts" pc="268439265" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="33" parent="globals/Rez/Layouts" pc="268439356" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="35" parent="globals/Rez/Layouts" pc="268439447" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="37" parent="globals/Rez/Layouts" pc="268439538" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="39" parent="globals/Rez/Layouts" pc="268439629" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="25" lineNum="41" parent="globals/Rez/Layouts" pc="268439720" symbol="singleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="68" parent="globals/Rez/Layouts" pc="268439760" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="69" parent="globals/Rez/Layouts" pc="268439771" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="70" parent="globals/Rez/Layouts" pc="268439804" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="71" parent="globals/Rez/Layouts" pc="268439837" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="73" parent="globals/Rez/Layouts" pc="268439846" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="75" parent="globals/Rez/Layouts" pc="268439855" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="77" parent="globals/Rez/Layouts" pc="268439879" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="79" parent="globals/Rez/Layouts" pc="268439972" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="81" parent="globals/Rez/Layouts" pc="268440063" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="83" parent="globals/Rez/Layouts" pc="268440154" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="85" parent="globals/Rez/Layouts" pc="268440245" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="87" parent="globals/Rez/Layouts" pc="268440336" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="26" lineNum="89" parent="globals/Rez/Layouts" pc="268440427" symbol="quadrupleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="44" parent="globals/Rez/Layouts" pc="268440467" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="45" parent="globals/Rez/Layouts" pc="268440478" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="46" parent="globals/Rez/Layouts" pc="268440511" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="47" parent="globals/Rez/Layouts" pc="268440544" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="49" parent="globals/Rez/Layouts" pc="268440553" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="51" parent="globals/Rez/Layouts" pc="268440562" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="53" parent="globals/Rez/Layouts" pc="268440586" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="55" parent="globals/Rez/Layouts" pc="268440679" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="57" parent="globals/Rez/Layouts" pc="268440770" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="59" parent="globals/Rez/Layouts" pc="268440861" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="61" parent="globals/Rez/Layouts" pc="268440952" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="63" parent="globals/Rez/Layouts" pc="268441043" symbol="doubleLayout"/>
-<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B4062-00\\source\\Rez.mcgen" id="27" lineNum="65" parent="globals/Rez/Layouts" pc="268441134" symbol="doubleLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="16" lineNum="108" parent="globals/zzSpeedView" pc="268436698" symbol="init_variables"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="219" parent="globals/zzSpeedView" pc="268436729" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="221" parent="globals/zzSpeedView" pc="268436732" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="222" parent="globals/zzSpeedView" pc="268436754" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="223" parent="globals/zzSpeedView" pc="268436763" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="225" parent="globals/zzSpeedView" pc="268436800" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="228" parent="globals/zzSpeedView" pc="268436808" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="229" parent="globals/zzSpeedView" pc="268436813" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="235" parent="globals/zzSpeedView" pc="268436828" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="251" parent="globals/zzSpeedView" pc="268436844" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="257" parent="globals/zzSpeedView" pc="268436860" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="272" parent="globals/zzSpeedView" pc="268436876" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="230" parent="globals/zzSpeedView" pc="268436879" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="231" parent="globals/zzSpeedView" pc="268436901" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="232" parent="globals/zzSpeedView" pc="268436910" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="234" parent="globals/zzSpeedView" pc="268436947" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="237" parent="globals/zzSpeedView" pc="268436950" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="238" parent="globals/zzSpeedView" pc="268436972" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="240" parent="globals/zzSpeedView" pc="268436990" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="242" parent="globals/zzSpeedView" pc="268436993" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="243" parent="globals/zzSpeedView" pc="268437015" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="245" parent="globals/zzSpeedView" pc="268437027" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="247" parent="globals/zzSpeedView" pc="268437030" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="248" parent="globals/zzSpeedView" pc="268437037" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="250" parent="globals/zzSpeedView" pc="268437080" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="252" parent="globals/zzSpeedView" pc="268437083" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="253" parent="globals/zzSpeedView" pc="268437105" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="254" parent="globals/zzSpeedView" pc="268437114" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="256" parent="globals/zzSpeedView" pc="268437151" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="258" parent="globals/zzSpeedView" pc="268437154" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="259" parent="globals/zzSpeedView" pc="268437157" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="260" parent="globals/zzSpeedView" pc="268437160" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="261" parent="globals/zzSpeedView" pc="268437170" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="262" parent="globals/zzSpeedView" pc="268437189" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="263" parent="globals/zzSpeedView" pc="268437202" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="264" parent="globals/zzSpeedView" pc="268437226" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="265" parent="globals/zzSpeedView" pc="268437238" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="267" parent="globals/zzSpeedView" pc="268437256" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="268" parent="globals/zzSpeedView" pc="268437264" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="269" parent="globals/zzSpeedView" pc="268437276" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="17" lineNum="271" parent="globals/zzSpeedView" pc="268437291" symbol="compute"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="401" parent="globals/zzSpeedView" pc="268437296" symbol="getVariations"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="402" parent="globals/zzSpeedView" pc="268437299" symbol="getVariations"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="403" parent="globals/zzSpeedView" pc="268437324" symbol="getVariations"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="404" parent="globals/zzSpeedView" pc="268437332" symbol="getVariations"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="18" lineNum="406" parent="globals/zzSpeedView" pc="268437345" symbol="getVariations"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="138" parent="globals/zzSpeedView" pc="268437373" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="139" parent="globals/zzSpeedView" pc="268437375" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="140" parent="globals/zzSpeedView" pc="268437398" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="141" parent="globals/zzSpeedView" pc="268437403" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="144" parent="globals/zzSpeedView" pc="268437418" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="147" parent="globals/zzSpeedView" pc="268437434" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="150" parent="globals/zzSpeedView" pc="268437450" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="142" parent="globals/zzSpeedView" pc="268437453" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="143" parent="globals/zzSpeedView" pc="268437495" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="145" parent="globals/zzSpeedView" pc="268437498" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="146" parent="globals/zzSpeedView" pc="268437540" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="148" parent="globals/zzSpeedView" pc="268437543" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="149" parent="globals/zzSpeedView" pc="268437585" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="19" lineNum="151" parent="globals/zzSpeedView" pc="268437588" symbol="onLayout"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="111" parent="globals/zzSpeedView" pc="268437632" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="112" parent="globals/zzSpeedView" pc="268437634" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="113" parent="globals/zzSpeedView" pc="268437636" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="115" parent="globals/zzSpeedView" pc="268437652" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="117" parent="globals/zzSpeedView" pc="268437668" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="119" parent="globals/zzSpeedView" pc="268437684" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="121" parent="globals/zzSpeedView" pc="268437700" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="123" parent="globals/zzSpeedView" pc="268437716" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="125" parent="globals/zzSpeedView" pc="268437732" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="127" parent="globals/zzSpeedView" pc="268437748" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="129" parent="globals/zzSpeedView" pc="268437764" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="131" parent="globals/zzSpeedView" pc="268437780" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="133" parent="globals/zzSpeedView" pc="268437796" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="114" parent="globals/zzSpeedView" pc="268437799" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="116" parent="globals/zzSpeedView" pc="268437805" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="118" parent="globals/zzSpeedView" pc="268437811" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="120" parent="globals/zzSpeedView" pc="268437817" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="122" parent="globals/zzSpeedView" pc="268437823" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="124" parent="globals/zzSpeedView" pc="268437829" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="126" parent="globals/zzSpeedView" pc="268437835" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="128" parent="globals/zzSpeedView" pc="268437841" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="130" parent="globals/zzSpeedView" pc="268437847" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="132" parent="globals/zzSpeedView" pc="268437853" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="20" lineNum="134" parent="globals/zzSpeedView" pc="268437859" symbol="getColor"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="21" lineNum="281" parent="globals/zzSpeedView" pc="268437867" symbol="onTimerReset"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="21" lineNum="282" parent="globals/zzSpeedView" pc="268437869" symbol="onTimerReset"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="22" lineNum="412" parent="globals/zzSpeedView" pc="268437877" symbol="getComparableSpeed"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="22" lineNum="417" parent="globals/zzSpeedView" pc="268437879" symbol="getComparableSpeed"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="23" lineNum="65" parent="globals/zzSpeedView" pc="268437885" symbol="initialize"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="23" lineNum="66" parent="globals/zzSpeedView" pc="268437887" symbol="initialize"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="23" lineNum="67" parent="globals/zzSpeedView" pc="268437899" symbol="initialize"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="285" parent="globals/zzSpeedView" pc="268437907" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="286" parent="globals/zzSpeedView" pc="268437910" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="287" parent="globals/zzSpeedView" pc="268437918" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="288" parent="globals/zzSpeedView" pc="268437924" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="289" parent="globals/zzSpeedView" pc="268437931" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="291" parent="globals/zzSpeedView" pc="268437937" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="292" parent="globals/zzSpeedView" pc="268437952" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="295" parent="globals/zzSpeedView" pc="268437961" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="305" parent="globals/zzSpeedView" pc="268438136" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="306" parent="globals/zzSpeedView" pc="268438156" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="307" parent="globals/zzSpeedView" pc="268438170" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="308" parent="globals/zzSpeedView" pc="268438179" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="309" parent="globals/zzSpeedView" pc="268438187" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="310" parent="globals/zzSpeedView" pc="268438204" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="311" parent="globals/zzSpeedView" pc="268438222" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="312" parent="globals/zzSpeedView" pc="268438239" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="314" parent="globals/zzSpeedView" pc="268438257" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="318" parent="globals/zzSpeedView" pc="268438271" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="321" parent="globals/zzSpeedView" pc="268438282" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="322" parent="globals/zzSpeedView" pc="268438287" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="323" parent="globals/zzSpeedView" pc="268438297" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="325" parent="globals/zzSpeedView" pc="268438306" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="326" parent="globals/zzSpeedView" pc="268438312" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="327" parent="globals/zzSpeedView" pc="268438319" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="329" parent="globals/zzSpeedView" pc="268438328" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="330" parent="globals/zzSpeedView" pc="268438338" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="332" parent="globals/zzSpeedView" pc="268438347" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="334" parent="globals/zzSpeedView" pc="268438350" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="335" parent="globals/zzSpeedView" pc="268438360" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="337" parent="globals/zzSpeedView" pc="268438370" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="339" parent="globals/zzSpeedView" pc="268438374" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="342" parent="globals/zzSpeedView" pc="268438379" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="344" parent="globals/zzSpeedView" pc="268438412" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="345" parent="globals/zzSpeedView" pc="268438431" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="346" parent="globals/zzSpeedView" pc="268438450" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="347" parent="globals/zzSpeedView" pc="268438469" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="348" parent="globals/zzSpeedView" pc="268438488" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="349" parent="globals/zzSpeedView" pc="268438507" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="351" parent="globals/zzSpeedView" pc="268438526" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="353" parent="globals/zzSpeedView" pc="268438548" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="355" parent="globals/zzSpeedView" pc="268438571" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="356" parent="globals/zzSpeedView" pc="268438582" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="358" parent="globals/zzSpeedView" pc="268438620" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="360" parent="globals/zzSpeedView" pc="268438655" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="361" parent="globals/zzSpeedView" pc="268438663" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="362" parent="globals/zzSpeedView" pc="268438698" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="363" parent="globals/zzSpeedView" pc="268438708" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="365" parent="globals/zzSpeedView" pc="268438738" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="367" parent="globals/zzSpeedView" pc="268438765" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="370" parent="globals/zzSpeedView" pc="268438786" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="372" parent="globals/zzSpeedView" pc="268438805" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="373" parent="globals/zzSpeedView" pc="268438816" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="374" parent="globals/zzSpeedView" pc="268438838" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="375" parent="globals/zzSpeedView" pc="268438858" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="378" parent="globals/zzSpeedView" pc="268438862" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="379" parent="globals/zzSpeedView" pc="268438869" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="381" parent="globals/zzSpeedView" pc="268438876" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="382" parent="globals/zzSpeedView" pc="268438887" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="384" parent="globals/zzSpeedView" pc="268438910" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="387" parent="globals/zzSpeedView" pc="268438930" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="389" parent="globals/zzSpeedView" pc="268438934" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="390" parent="globals/zzSpeedView" pc="268438944" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="392" parent="globals/zzSpeedView" pc="268438969" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="395" parent="globals/zzSpeedView" pc="268438992" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="396" parent="globals/zzSpeedView" pc="268439011" symbol="onUpdate"/>
+<entry filename="E:\\workspace\\zzSpeed\\source\\zzSpeedView.mc" id="24" lineNum="398" parent="globals/zzSpeedView" pc="268439030" symbol="onUpdate"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="19" parent="globals/Rez/Layouts" pc="268439051" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="20" parent="globals/Rez/Layouts" pc="268439062" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="21" parent="globals/Rez/Layouts" pc="268439095" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="22" parent="globals/Rez/Layouts" pc="268439128" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="23" parent="globals/Rez/Layouts" pc="268439161" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="25" parent="globals/Rez/Layouts" pc="268439170" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="27" parent="globals/Rez/Layouts" pc="268439179" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="29" parent="globals/Rez/Layouts" pc="268439203" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="31" parent="globals/Rez/Layouts" pc="268439296" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="33" parent="globals/Rez/Layouts" pc="268439387" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="35" parent="globals/Rez/Layouts" pc="268439478" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="37" parent="globals/Rez/Layouts" pc="268439569" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="39" parent="globals/Rez/Layouts" pc="268439660" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="25" lineNum="41" parent="globals/Rez/Layouts" pc="268439751" symbol="singleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="68" parent="globals/Rez/Layouts" pc="268439791" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="69" parent="globals/Rez/Layouts" pc="268439802" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="70" parent="globals/Rez/Layouts" pc="268439835" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="71" parent="globals/Rez/Layouts" pc="268439868" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="73" parent="globals/Rez/Layouts" pc="268439877" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="75" parent="globals/Rez/Layouts" pc="268439886" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="77" parent="globals/Rez/Layouts" pc="268439910" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="79" parent="globals/Rez/Layouts" pc="268440003" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="81" parent="globals/Rez/Layouts" pc="268440094" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="83" parent="globals/Rez/Layouts" pc="268440185" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="85" parent="globals/Rez/Layouts" pc="268440276" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="87" parent="globals/Rez/Layouts" pc="268440367" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="26" lineNum="89" parent="globals/Rez/Layouts" pc="268440458" symbol="quadrupleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="44" parent="globals/Rez/Layouts" pc="268440498" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="45" parent="globals/Rez/Layouts" pc="268440509" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="46" parent="globals/Rez/Layouts" pc="268440542" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="47" parent="globals/Rez/Layouts" pc="268440575" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="49" parent="globals/Rez/Layouts" pc="268440584" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="51" parent="globals/Rez/Layouts" pc="268440593" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="53" parent="globals/Rez/Layouts" pc="268440617" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="55" parent="globals/Rez/Layouts" pc="268440710" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="57" parent="globals/Rez/Layouts" pc="268440801" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="59" parent="globals/Rez/Layouts" pc="268440892" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="61" parent="globals/Rez/Layouts" pc="268440983" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="63" parent="globals/Rez/Layouts" pc="268441074" symbol="doubleLayout"/>
+<entry filename="e:\\workspace\\zzSpeed\\bin\\gen\\006-B3843-00\\source\\Rez.mcgen" id="27" lineNum="65" parent="globals/Rez/Layouts" pc="268441165" symbol="doubleLayout"/>
 </pcToLineNum>
 <symbolTable>
 <entry field="true" id="9" symbol="&lt;globals/zzSpeedApp/&lt;&gt;dataField&gt;"/>
@@ -414,72 +414,69 @@
 <entry arg="true" endPc="268435626" name="dc" stackId="1" startPc="268435599"/>
 <entry arg="true" endPc="268436133" name="width" stackId="1" startPc="268435726"/>
 <entry arg="true" endPc="268436133" name="height" stackId="2" startPc="268435726"/>
-<entry endPc="268436754" name="settings" stackId="1" startPc="268436137"/>
-<entry endPc="268436754" name="colorHigh" stackId="2" startPc="268436137"/>
-<entry endPc="268436754" name="colorLow" stackId="3" startPc="268436137"/>
-<entry arg="true" endPc="268437322" name="info" stackId="1" startPc="268436756"/>
-<entry endPc="268437321" name="val" stackId="2" startPc="268436759"/>
-<entry endPc="268437320" name="et" stackId="3" startPc="268436840"/>
-<entry endPc="268437320" name="ed" stackId="4" startPc="268436840"/>
-<entry endPc="268437320" name="oldN" stackId="5" startPc="268436840"/>
-<entry endPc="268437320" name="newN" stackId="6" startPc="268436840"/>
-<entry endPc="268437399" name="threshold" stackId="1" startPc="268437326"/>
-<entry endPc="268437399" name="compareable" stackId="2" startPc="268437326"/>
-<entry endPc="268437399" name="control" stackId="3" startPc="268437326"/>
-<entry arg="true" endPc="268437658" name="dc" stackId="1" startPc="268437400"/>
-<entry arg="true" endPc="268437893" name="val" stackId="1" startPc="268437659"/>
-<entry arg="true" endPc="268437893" name="std" stackId="2" startPc="268437659"/>
-<entry arg="true" endPc="268439019" name="dc" stackId="1" startPc="268437934"/>
-<entry endPc="268439018" name="backgroundColor" stackId="2" startPc="268437937"/>
-<entry endPc="268439018" name="bgIsBlack" stackId="3" startPc="268437937"/>
-<entry endPc="268439018" name="textColor" stackId="4" startPc="268437937"/>
-<entry endPc="268439018" name="iconColor" stackId="5" startPc="268437937"/>
-<entry endPc="268439018" name="mainColor" stackId="6" startPc="268437937"/>
-<entry endPc="268439018" name="themedItems" stackId="7" startPc="268437937"/>
-<entry endPc="268439018" name="themeColor" stackId="8" startPc="268437937"/>
-<entry endPc="268438240" name="variations" stackId="9" startPc="268438172"/>
-<entry endPc="268439018" name="mSpeedUnit" stackId="10" startPc="268437937"/>
-<entry endPc="268439018" name="mSubData" stackId="11" startPc="268437937"/>
-<entry endPc="268439018" name="mSubUnit" stackId="12" startPc="268437937"/>
-<entry arg="true" endPc="268439759" name="dc" stackId="1" startPc="268439020"/>
-<entry endPc="268439759" name="local_Rez_Fonts_zzIcon" stackId="2" startPc="268439031"/>
-<entry endPc="268439759" name="local_Rez_Fonts_subFont" stackId="3" startPc="268439031"/>
-<entry endPc="268439759" name="local_Rez_Fonts_mainFont" stackId="4" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_var_dc_getHeight" stackId="5" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_var_dc_getWidth" stackId="6" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_custom_drawable_14288884531547789233" stackId="7" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_text_zzIcon" stackId="8" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_text_title" stackId="9" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_text_subData" stackId="10" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_text_subUnit" stackId="11" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_text_mainData" stackId="12" startPc="268439031"/>
-<entry endPc="268439759" name="rez_cmp_local_text_mainUnit" stackId="13" startPc="268439031"/>
-<entry arg="true" endPc="268440466" name="dc" stackId="1" startPc="268439760"/>
-<entry endPc="268440466" name="local_Rez_Fonts_zzIcon" stackId="2" startPc="268439771"/>
-<entry endPc="268440466" name="local_Rez_Fonts_mainFont" stackId="3" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_var_dc_getHeight" stackId="4" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_var_dc_getWidth" stackId="5" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_custom_drawable_64839637612027473004" stackId="6" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_text_zzIcon" stackId="7" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_text_title" stackId="8" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_text_subData" stackId="9" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_text_subUnit" stackId="10" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_text_mainData" stackId="11" startPc="268439771"/>
-<entry endPc="268440466" name="rez_cmp_local_text_mainUnit" stackId="12" startPc="268439771"/>
-<entry arg="true" endPc="268441173" name="dc" stackId="1" startPc="268440467"/>
-<entry endPc="268441173" name="local_Rez_Fonts_zzIcon" stackId="2" startPc="268440478"/>
-<entry endPc="268441173" name="local_Rez_Fonts_mainFont" stackId="3" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_var_dc_getHeight" stackId="4" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_var_dc_getWidth" stackId="5" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_custom_drawable_14301766692039612755" stackId="6" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_text_zzIcon" stackId="7" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_text_title" stackId="8" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_text_subData" stackId="9" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_text_subUnit" stackId="10" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_text_mainData" stackId="11" startPc="268440478"/>
-<entry endPc="268441173" name="rez_cmp_local_text_mainUnit" stackId="12" startPc="268440478"/>
+<entry endPc="268436727" name="settings" stackId="1" startPc="268436137"/>
+<entry arg="true" endPc="268437295" name="info" stackId="1" startPc="268436729"/>
+<entry endPc="268437294" name="val" stackId="2" startPc="268436732"/>
+<entry endPc="268437293" name="et" stackId="3" startPc="268436813"/>
+<entry endPc="268437293" name="ed" stackId="4" startPc="268436813"/>
+<entry endPc="268437293" name="oldN" stackId="5" startPc="268436813"/>
+<entry endPc="268437293" name="newN" stackId="6" startPc="268436813"/>
+<entry endPc="268437372" name="threshold" stackId="1" startPc="268437299"/>
+<entry endPc="268437372" name="compareable" stackId="2" startPc="268437299"/>
+<entry endPc="268437372" name="control" stackId="3" startPc="268437299"/>
+<entry arg="true" endPc="268437631" name="dc" stackId="1" startPc="268437373"/>
+<entry arg="true" endPc="268437866" name="val" stackId="1" startPc="268437632"/>
+<entry arg="true" endPc="268439050" name="dc" stackId="1" startPc="268437907"/>
+<entry endPc="268439049" name="backgroundColor" stackId="2" startPc="268437910"/>
+<entry endPc="268439049" name="bgIsBlack" stackId="3" startPc="268437910"/>
+<entry endPc="268439049" name="textColor" stackId="4" startPc="268437910"/>
+<entry endPc="268439049" name="iconColor" stackId="5" startPc="268437910"/>
+<entry endPc="268439049" name="mainColor" stackId="6" startPc="268437910"/>
+<entry endPc="268439049" name="themedItems" stackId="7" startPc="268437910"/>
+<entry endPc="268439049" name="themeColor" stackId="8" startPc="268437910"/>
+<entry endPc="268438267" name="variations" stackId="9" startPc="268438179"/>
+<entry endPc="268439049" name="mSpeedUnit" stackId="10" startPc="268437910"/>
+<entry endPc="268439049" name="mSubData" stackId="11" startPc="268437910"/>
+<entry endPc="268439049" name="mSubUnit" stackId="12" startPc="268437910"/>
+<entry arg="true" endPc="268439790" name="dc" stackId="1" startPc="268439051"/>
+<entry endPc="268439790" name="local_Rez_Fonts_zzIcon" stackId="2" startPc="268439062"/>
+<entry endPc="268439790" name="local_Rez_Fonts_subFont" stackId="3" startPc="268439062"/>
+<entry endPc="268439790" name="local_Rez_Fonts_mainFont" stackId="4" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_var_dc_getHeight" stackId="5" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_var_dc_getWidth" stackId="6" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_custom_drawable_18000634506806074382" stackId="7" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_text_zzIcon" stackId="8" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_text_title" stackId="9" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_text_subData" stackId="10" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_text_subUnit" stackId="11" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_text_mainData" stackId="12" startPc="268439062"/>
+<entry endPc="268439790" name="rez_cmp_local_text_mainUnit" stackId="13" startPc="268439062"/>
+<entry arg="true" endPc="268440497" name="dc" stackId="1" startPc="268439791"/>
+<entry endPc="268440497" name="local_Rez_Fonts_zzIcon" stackId="2" startPc="268439802"/>
+<entry endPc="268440497" name="local_Rez_Fonts_mainFont" stackId="3" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_var_dc_getHeight" stackId="4" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_var_dc_getWidth" stackId="5" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_custom_drawable_59681636569225273916" stackId="6" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_text_zzIcon" stackId="7" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_text_title" stackId="8" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_text_subData" stackId="9" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_text_subUnit" stackId="10" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_text_mainData" stackId="11" startPc="268439802"/>
+<entry endPc="268440497" name="rez_cmp_local_text_mainUnit" stackId="12" startPc="268439802"/>
+<entry arg="true" endPc="268441204" name="dc" stackId="1" startPc="268440498"/>
+<entry endPc="268441204" name="local_Rez_Fonts_zzIcon" stackId="2" startPc="268440509"/>
+<entry endPc="268441204" name="local_Rez_Fonts_mainFont" stackId="3" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_var_dc_getHeight" stackId="4" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_var_dc_getWidth" stackId="5" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_custom_drawable_52620462169759785215" stackId="6" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_text_zzIcon" stackId="7" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_text_title" stackId="8" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_text_subData" stackId="9" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_text_subUnit" stackId="10" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_text_mainData" stackId="11" startPc="268440509"/>
+<entry endPc="268441204" name="rez_cmp_local_text_mainUnit" stackId="12" startPc="268440509"/>
 </localVars>
-<deviceInfo deviceVersion="85752c82f0edc7cb314aaadc3429577cfaad3234" partNumber="006-B4062-00"/>
+<deviceInfo deviceVersion="4299d997e583742fce5778ba418308d893b5f9e9" partNumber="006-B3843-00"/>
 <annotations>
 <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
 <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="speed_title"/>
@@ -573,35 +570,34 @@
 <param id="height"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268436755" name="init_variables" parent="zzSpeedView" startPc="268436134">
+<functionEntry accessMode="public" endPc="268436728" name="init_variables" parent="zzSpeedView" startPc="268436134">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268437322" name="compute" parent="zzSpeedView" startPc="268436756">
+<functionEntry accessMode="public" endPc="268437295" name="compute" parent="zzSpeedView" startPc="268436729">
 <param id="info"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268437399" name="getVariations" parent="zzSpeedView" startPc="268437323">
+<functionEntry accessMode="public" endPc="268437372" name="getVariations" parent="zzSpeedView" startPc="268437296">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268437658" name="onLayout" parent="zzSpeedView" startPc="268437400">
+<functionEntry accessMode="public" endPc="268437631" name="onLayout" parent="zzSpeedView" startPc="268437373">
 <param id="dc"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268437893" name="getColor" parent="zzSpeedView" startPc="268437659">
+<functionEntry accessMode="public" endPc="268437866" name="getColor" parent="zzSpeedView" startPc="268437632">
 <param id="val"/>
-<param id="std"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268437903" name="onTimerReset" parent="zzSpeedView" startPc="268437894">
+<functionEntry accessMode="public" endPc="268437876" name="onTimerReset" parent="zzSpeedView" startPc="268437867">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268437911" name="getComparableSpeed" parent="zzSpeedView" startPc="268437904">
+<functionEntry accessMode="public" endPc="268437884" name="getComparableSpeed" parent="zzSpeedView" startPc="268437877">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268437933" name="initialize" parent="zzSpeedView" startPc="268437912">
+<functionEntry accessMode="public" endPc="268437906" name="initialize" parent="zzSpeedView" startPc="268437885">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268439019" name="onUpdate" parent="zzSpeedView" startPc="268437934">
+<functionEntry accessMode="public" endPc="268439050" name="onUpdate" parent="zzSpeedView" startPc="268437907">
 <param id="dc"/>
 <documentation/>
 </functionEntry>
@@ -617,15 +613,15 @@
 <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268439759" name="singleLayout" parent="Layouts" startPc="268439020">
+<functionEntry accessMode="public" endPc="268439790" name="singleLayout" parent="Layouts" startPc="268439051">
 <param id="dc"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268440466" name="quadrupleLayout" parent="Layouts" startPc="268439760">
+<functionEntry accessMode="public" endPc="268440497" name="quadrupleLayout" parent="Layouts" startPc="268439791">
 <param id="dc"/>
 <documentation/>
 </functionEntry>
-<functionEntry accessMode="public" endPc="268441173" name="doubleLayout" parent="Layouts" startPc="268440467">
+<functionEntry accessMode="public" endPc="268441204" name="doubleLayout" parent="Layouts" startPc="268440498">
 <param id="dc"/>
 <documentation/>
 </functionEntry>

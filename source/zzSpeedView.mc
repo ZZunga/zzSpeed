@@ -52,8 +52,8 @@ class zzSpeedView extends WatchUi.DataField {
 
     hidden var gEdgeModel = _edge1040;
     hidden var gFieldMode = _singleField;
-    hidden var gColorHigh;
-    hidden var gColorLow;
+    hidden var gColorHigh = _colorDefault;
+    hidden var gColorLow = _colorDefault;
 
     hidden var dataMode = _speedMov;
     hidden var showTwoDecimal = false;
@@ -104,13 +104,11 @@ class zzSpeedView extends WatchUi.DataField {
                 titleValue += "";
         }
 
-        var colorHigh = Application.Properties.getValue("colorHigh");
-        var colorLow = Application.Properties.getValue("colorLow");
-        gColorHigh = getColor(colorHigh, 1);
-        gColorLow = getColor(colorLow, 0);
+        gColorHigh = Application.Properties.getValue("colorHigh");
+        gColorLow = Application.Properties.getValue("colorLow");
     }
 
-    function getColor(val, std) {
+    function getColor(val) {
         switch(val) {
             case _colorRed:
                 return [Graphics.COLOR_RED, Graphics.COLOR_DK_RED];
@@ -276,8 +274,8 @@ class zzSpeedView extends WatchUi.DataField {
     }
 
     function onTimerLap() {
-        lapCount = 0;
-        lastLapSpeed = 0.0f;
+        lapCount = 1;
+        lastLapSpeed = dSpeedValue;
     }
 
     function onTimerReset() {
@@ -304,19 +302,20 @@ class zzSpeedView extends WatchUi.DataField {
         };
 
         var themeColor;
-        if (dSpeedValue != null) {
+        if (gColorHigh == _colorDefault && gColorLow == _colorDefault) {
+            themeColor = getColor(_colorDefault);
+        } else if (dSpeedValue != null) {
             var variations = getVariations();
-			
             if (dSpeedValue > variations[:max]) {
-                themeColor = gColorHigh;
+                themeColor = getColor(gColorHigh);
             } else if (dSpeedValue < variations[:min]) {
-                themeColor = gColorLow;
+                themeColor = getColor(gColorLow);
             } else {
-                themeColor = [Graphics.COLOR_WHITE, Graphics.COLOR_BLACK];
+                themeColor = getColor(_colorDefault);
             }
 						
         } else {
-            themeColor = [Graphics.COLOR_WHITE, Graphics.COLOR_BLACK];
+            themeColor = getColor(_colorDefault);
         }
 
         if (bgIsBlack) {
