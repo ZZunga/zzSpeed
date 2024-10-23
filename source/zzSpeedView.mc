@@ -164,7 +164,7 @@ class zzSpeedView extends WatchUi.DataField {
                 break;
             case 480: // height : 800, 399, 266,265, 319,318,316, 200,198, 162,160,159,158
                 gEdgeModel = _edge1050;
-                if (height > 315) {
+                if (height > 310) {
                     gFieldMode = _quadrupleField;
                 } else {
                     gFieldMode = _doubleField;
@@ -177,7 +177,7 @@ class zzSpeedView extends WatchUi.DataField {
                 break;
             case 282: // height : 470, 234, 187,186, 155,154, 116,115, 93,92
                 gEdgeModel = _edge1040;
-                if (height > 185) {
+                if (height > 180) {
                     gFieldMode = _quadrupleField;
                 } else {
                     gFieldMode = _doubleField;
@@ -190,7 +190,7 @@ class zzSpeedView extends WatchUi.DataField {
                 break;
             case 246: // height : 322, 160, 129,126, 106, 79, 66,64,63,62
                 gEdgeModel = _edge840;
-                if (height > 125) {
+                if (height > 120) {
                     gFieldMode = _quadrupleField;
                 } else {
                     gFieldMode = _doubleField;
@@ -203,7 +203,7 @@ class zzSpeedView extends WatchUi.DataField {
                 break;        
             case 240: // height : 400, 199, 159,158,156, 132, 100,98, 82,80,79,78
                 gEdgeModel = _edgeexplore2;
-                if (height > 155) {
+                if (height > 150) {
                     gFieldMode = _quadrupleField;
                 } else {
                     gFieldMode = _doubleField;
