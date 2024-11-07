@@ -217,30 +217,44 @@ class zzSpeedView extends WatchUi.DataField {
     }
 
     function compute(info as Activity.Info) as Void {
-        var val;
-    	if (info has :currentSpeed && info.currentSpeed != null) {
+        var val = 0.0f;
+        dSpeedValue = 0.0f;
+    	if (info has :currentSpeed) {
             val = info.currentSpeed;
-            dSpeedValue = metric ? val * 3.6 : val * 2.23694;
-        } else {
-            dSpeedValue = 0.0f;
+            if (val != null) {
+                dSpeedValue = metric ? val * 3.6 : val * 2.23694;
+            }
         }
-
+        val = 0.0f;
         switch (dataMode) {
             case _speedMov:
-                if (info has :averageSpeed && info.averageSpeed != null) {
+                if (info has :averageSpeed) {
                     val = info.averageSpeed;
-                    dSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
+                    if (val != null) {
+                        dSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
+                    }
                 }
                 break;
             case _speedAbs:
                 var et; var ed;
-                if (info has :elapsedTime && info.elapsedTime != null) {
-                    et = info.elapsedTime / 1000.0;
+                if (info has :elapsedTime) {
+                    val = info.elapsedTime;
+                    if (val != null) {
+                        et = val / 1000.0;
+                    } else {
+                        et = 0;
+                    }
                 } else {
                     et = 0;
                 }
-                if (info has :elapsedDistance && info.elapsedDistance != null) {
-                    ed = info.elapsedDistance;
+                val = 0.0f;
+                if (info has :elapsedDistance) {
+                    val = info.elapsedDistance;
+                    if (val != null) {
+                        ed = val;
+                    } else {
+                        ed = 0;
+                    }
                 } else {
                     ed = 0;
                 }
@@ -249,9 +263,11 @@ class zzSpeedView extends WatchUi.DataField {
                 }
                 break;
             case _speedMax:
-                if (info has :maxSpeed && info.maxSpeed != null) {
+                if (info has :maxSpeed) {
                     val = info.maxSpeed;
-                    dSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
+                    if (val != null) {
+                        dSpeedSubValue = metric ? val * 3.6 : val * 2.23694;
+                    }
                 }
                 break;
             case _speedLap:
@@ -261,13 +277,11 @@ class zzSpeedView extends WatchUi.DataField {
                     oldN = (lapCount - 1.0) / lapCount;
                     newN = 1.0 / lapCount;
                     dSpeedSubValue = oldN * lastLapSpeed + newN * dSpeedValue;
-                    lastLapSpeed = dSpeedValue;
-                    lapCount++;
                 } else {
                     dSpeedSubValue = 0;
-                    lastLapSpeed = dSpeedValue;
-                    lapCount++;
                 }
+                lastLapSpeed = dSpeedSubValue;
+                lapCount++;
                 break;
             default:
         }
