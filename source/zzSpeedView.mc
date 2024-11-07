@@ -397,7 +397,15 @@ class zzSpeedView extends WatchUi.DataField {
         } else {
             mSubData = dSpeedSubValue.format("%d");
         }
-
+        if (showTwoDecimal) {
+            mSubData = dSpeedSubValue.format("%.2f");
+            if (gFieldMode == _singleField) {
+                themedItems[:subData].locX = dc.getWidth() * 0.94;
+            } else {
+                themedItems[:subData].locX = dc.getWidth() * 0.94;
+            }
+            themedItems[:subUnit].setVisible(false);         
+        }
         mSubUnit = mSpeedUnit;
 
         if (gFieldMode != _singleField) {
