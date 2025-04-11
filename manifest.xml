@@ -5,7 +5,7 @@
         Use "Monkey C: Edit Application" from the Visual Studio Code command palette
         to update the application attributes.
     -->
-    <iq:application id="a3696c8c-db62-47d4-a3a4-82d5ad307611" type="datafield" name="@Strings.AppName" entry="zzSpeedApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
+    <iq:application id="a3696c8c-db62-47d4-a3a4-82d5ad307611" type="datafield" name="@Strings.AppName" entry="zzSpeedApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.0.0">
         <!--
             Use the following from the Visual Studio Code comand palette to edit
             the build targets:
