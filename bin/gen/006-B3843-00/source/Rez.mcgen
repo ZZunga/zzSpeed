@@ -24,7 +24,7 @@ module Rez {
 
             var rez_cmp_local_var_dc_getWidth = dc.getWidth();
 
-            var rez_cmp_local_custom_drawable_18733067872046575037 = new Background();
+            var rez_cmp_local_custom_drawable_11939594661139614796 = new Background();
 
             var rez_cmp_local_text_zzIcon = new WatchUi.Text({:identifier=>"zzIcon", :color=>Gfx.COLOR_DK_BLUE, :locX=>(rez_cmp_local_var_dc_getWidth * (6 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (44 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
@@ -38,7 +38,7 @@ module Rez {
 
             var rez_cmp_local_text_mainUnit = new WatchUi.Text({:identifier=>"mainUnit", :color=>Gfx.COLOR_BLACK, :locX=>(rez_cmp_local_var_dc_getWidth * (78 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (75 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
-            return [rez_cmp_local_custom_drawable_18733067872046575037, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_custom_drawable_11939594661139614796, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
         }
 
         function doubleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
@@ -48,7 +48,7 @@ module Rez {
 
             var rez_cmp_local_var_dc_getWidth = dc.getWidth();
 
-            var rez_cmp_local_custom_drawable_14905325581113688505 = new Background();
+            var rez_cmp_local_custom_drawable_83741574912206153191 = new Background();
 
             var rez_cmp_local_text_zzIcon = new WatchUi.Text({:identifier=>"zzIcon", :color=>Gfx.COLOR_DK_BLUE, :locX=>(rez_cmp_local_var_dc_getWidth * (3 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (42 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
@@ -62,7 +62,7 @@ module Rez {
 
             var rez_cmp_local_text_mainUnit = new WatchUi.Text({:identifier=>"mainUnit", :color=>Gfx.COLOR_BLACK, :locX=>(rez_cmp_local_var_dc_getWidth * (39 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (75 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
-            return [rez_cmp_local_custom_drawable_14905325581113688505, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_custom_drawable_83741574912206153191, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
         }
 
         function quadrupleLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
@@ -72,7 +72,7 @@ module Rez {
 
             var rez_cmp_local_var_dc_getWidth = dc.getWidth();
 
-            var rez_cmp_local_custom_drawable_45024406432267626766 = new Background();
+            var rez_cmp_local_custom_drawable_11824933295158922413 = new Background();
 
             var rez_cmp_local_text_zzIcon = new WatchUi.Text({:identifier=>"zzIcon", :color=>Gfx.COLOR_DK_BLUE, :locX=>(rez_cmp_local_var_dc_getWidth * (3 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (22 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
@@ -86,7 +86,7 @@ module Rez {
 
             var rez_cmp_local_text_mainUnit = new WatchUi.Text({:identifier=>"mainUnit", :color=>Gfx.COLOR_BLACK, :locX=>(rez_cmp_local_var_dc_getWidth * (39 / 100.0)), :locY=>(rez_cmp_local_var_dc_getHeight * (61 / 100.0)), :justification=>Gfx.TEXT_JUSTIFY_LEFT|Gfx.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_zzIcon});
 
-            return [rez_cmp_local_custom_drawable_45024406432267626766, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_custom_drawable_11824933295158922413, rez_cmp_local_text_zzIcon, rez_cmp_local_text_title, rez_cmp_local_text_subData, rez_cmp_local_text_subUnit, rez_cmp_local_text_mainData, rez_cmp_local_text_mainUnit] as Array<WatchUi.Drawable>;
         }
     } // Layouts
 
@@ -140,14 +140,14 @@ module Rez {
         } // prompt_loc__body_no_title
 
         module system_icon_dark__about {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__about.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__about.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // system_icon_dark__about
 
         module system_icon_light__question {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__question.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__question.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -162,7 +162,7 @@ module Rez {
         } // prompt_font__title
 
         module system_icon_dark__discard {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -179,7 +179,7 @@ module Rez {
         } // system_color_dark__text
 
         module system_icon_destructive__discard {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__discard.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__discard.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -248,7 +248,7 @@ module Rez {
         } // system_loc__hint_action_menu
 
         module confirmation_icon__hint_confirm {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -288,7 +288,7 @@ module Rez {
         } // system_input__action_menu
 
         module system_icon_light__save {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__save.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__save.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -304,7 +304,7 @@ module Rez {
         } // system_loc__subwindow
 
         module system_icon_light__warning {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__warning.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__warning.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -316,7 +316,7 @@ module Rez {
         } // confirmation_color_light__body
 
         module confirmation_icon_light__hint_keep {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
             const disableTransparency as Boolean = false;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -374,7 +374,7 @@ module Rez {
         } // prompt_loc__body_with_title
 
         module system_icon_dark__search {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__search.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__search.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -386,14 +386,14 @@ module Rez {
         } // activity_color_light__text
 
         module confirmation_icon__hint_keep {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
             const disableTransparency as Boolean = false;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // confirmation_icon__hint_keep
 
         module system_icon_dark__save {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__save.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__save.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -404,7 +404,7 @@ module Rez {
         } // system_icon_destructive__hint_button_left_middle
 
         module system_icon_light__search {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__search.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__search.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -423,7 +423,7 @@ module Rez {
         } // system_loc__hint_button_right_bottom
 
         module confirmation_icon_dark__hint_reject {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -435,7 +435,7 @@ module Rez {
         } // confirmation_color_dark__body
 
         module confirmation_icon_light__hint_confirm {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -447,7 +447,7 @@ module Rez {
         } // prompt_color_dark__title
 
         module system_icon_destructive__cancel {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__cancel.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__cancel.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -479,28 +479,28 @@ module Rez {
         } // system_icon_dark__hint_button_left_middle
 
         module confirmation_icon_dark__hint_keep {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_keep.svg";
             const disableTransparency as Boolean = false;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // confirmation_icon_dark__hint_keep
 
         module system_icon_light__cancel {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__cancel.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__cancel.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // system_icon_light__cancel
 
         module confirmation_icon_light__hint_reject {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // confirmation_icon_light__hint_reject
 
         module system_icon_light__about {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__about.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__about.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -516,7 +516,7 @@ module Rez {
         } // system_icon_dark__hint_button_right_middle
 
         module confirmation_icon__hint_reject {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_reject.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -542,7 +542,7 @@ module Rez {
         } // confirmation_loc__hint_reject
 
         module confirmation_icon_dark__hint_delete {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -568,7 +568,7 @@ module Rez {
         } // system_size__menu_icon
 
         module system_icon_destructive__warning {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__warning.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_destructive__warning.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -579,7 +579,7 @@ module Rez {
         } // system_loc__hint_button_right_middle
 
         module system_icon_dark__cancel {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__cancel.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__cancel.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -600,7 +600,7 @@ module Rez {
         } // system_color_light__text
 
         module system_icon_light__check {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__check.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__check.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -614,7 +614,7 @@ module Rez {
         } // confirmation_input__reject
 
         module system_icon_light__revert {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__revert.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__revert.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -629,7 +629,7 @@ module Rez {
         } // system_icon_positive__hint_button_left_bottom
 
         module system_icon_dark__check {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__check.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__check.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -670,28 +670,28 @@ module Rez {
         } // system_icon_positive__hint_button_right_bottom
 
         module system_icon_dark__revert {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__revert.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__revert.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // system_icon_dark__revert
 
         module confirmation_icon_light__hint_delete {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // confirmation_icon_light__hint_delete
 
         module system_icon_dark__question {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__question.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__question.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
         } // system_icon_dark__question
 
         module system_icon_light__discard {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__discard.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_light__discard.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -708,7 +708,7 @@ module Rez {
         } // device_info
 
         module confirmation_icon_dark__hint_confirm {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\confirmation_icon__hint_completion.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -726,7 +726,7 @@ module Rez {
         } // prompt_size__title_icon
 
         module system_icon_dark__warning {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__warning.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__warning.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -749,7 +749,7 @@ module Rez {
         } // prompt_color_dark__body
 
         module confirmation_icon__hint_delete {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_dark__discard.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
@@ -765,7 +765,7 @@ module Rez {
         } // confirmation_size__body
 
         module system_icon_positive__check {
-            const filename as String = "C:\\Users\\woonie\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_positive__check.svg";
+            const filename as String = "C:\\Users\\GAWOON\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\edge1040\\system_icon_positive__check.svg";
             const disableTransparency as Boolean = true;
             const dithering as String = "none";
             const automaticPalette as Boolean = true;
