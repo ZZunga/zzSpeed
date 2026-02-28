@@ -127,6 +127,7 @@ class zzSpeedView extends WatchUi.DataField {
         var iconText     = View.findDrawableById("zzIcon") as Text;
 
         var mUnitStr = metric ? "K" : "M";
+        var mSubUnitStr = metric ? "K" : "M";
 
         // 5. 데이터 렌더링
         mainDataText.setColor(mainColor);
@@ -139,13 +140,16 @@ class zzSpeedView extends WatchUi.DataField {
             titleText.setColor(_textColor);
             titleText.setText(titleValue);
             titleText.setVisible(true);
-        } else { titleText.setVisible(false); }
+        } else {
+            mSubUnitStr = metric ? "k" : "m";
+            titleText.setVisible(false); 
+        }
 
         if (dataMode != _none) {
             subDataText.setColor(_textColor);
             subDataText.setText(dSpeedSubValue.format(_subFormat));
             subUnitText.setColor(_textColor);
-            subUnitText.setText(mUnitStr);
+            subUnitText.setText(mSubUnitStr);
             subUnitText.setVisible(!showTwoDecimal);
         }
 
