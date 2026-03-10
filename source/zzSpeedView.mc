@@ -16,11 +16,18 @@ class zzSpeedView extends WatchUi.DataField {
     private var _backgroundColor = Graphics.COLOR_WHITE, _textColor = Graphics.COLOR_BLACK;
     
     hidden var dSpeedValue = 0.0f, dSpeedSubValue = 0.0f;
-    hidden var lapCount = 0, lastLapSpeed = 0.0f;
     hidden var metric = true, gEdgeModel = _edge1040, gFieldMode = _singleField;
     hidden var gColorHigh = _colorDefault, gColorLow = _colorDefault;
     hidden var dataMode = _speedMov, showTwoDecimal = false, titleValue = "";
     hidden var vMin = 0.0f, vMax = 0.0f;
+
+    // [버그수정] 랩 계산 변수 - 델타 방식
+    private var _lapCount            = 0;
+    private var _lapDistSum          = 0.0f;
+    private var _lapTimeSum          = 0.0f;
+    private var _lastLapAvg          = 0.0f;
+    private var _prevElapsedTime     = 0.0f;
+    private var _prevElapsedDistance = 0.0f;
 
     function initialize() {
         DataField.initialize();
@@ -52,7 +59,19 @@ class zzSpeedView extends WatchUi.DataField {
 
         titleValue = (subTitleRes != null) ? speedTitle + "/" + WatchUi.loadResource(subTitleRes) : speedTitle;
         dSpeedValue = 0.0f; dSpeedSubValue = 0.0f;
-        lapCount = 0; lastLapSpeed = 0.0f;
+        vMin = 0.0f; vMax = 0.0f;
+        _resetLap();
+    }
+
+    // [버그수정] 랩 상태 초기화
+    private function _resetLap() as Void {
+        _lapCount            = 0;
+        _lapDistSum          = 0.0f;
+        _lapTimeSum          = 0.0f;
+        _lastLapAvg          = 0.0f;
+        _prevElapsedTime     = 0.0f;
+        _prevElapsedDistance = 0.0f;
+        dSpeedSubValue       = 0.0f;
     }
 
     // 활동 데이터 연산
@@ -62,16 +81,13 @@ class zzSpeedView extends WatchUi.DataField {
 
         switch (dataMode) {
             case _speedMov:
-                // averageSpeed가 null이거나 아직 계산 전(0)일 때를 대비한 꼼꼼한 체크
                 if (info has :averageSpeed && info.averageSpeed != null && info.averageSpeed > 0) {
                     dSpeedSubValue = metric ? info.averageSpeed * 3.6f : info.averageSpeed * 2.23694f;
                 } else {
-                    // 데이터가 아직 없을 때는 0.0으로 초기화하여 이전 값이 남지 않게 함
                     dSpeedSubValue = 0.0f;
                 }
                 break;
             case _speedAbs:
-                // 절대 속도 (정지 시간 포함 전체)
                 var et = (info has :elapsedTime && info.elapsedTime != null) ? info.elapsedTime / 1000.0f : 0.0f;
                 var ed = (info has :elapsedDistance && info.elapsedDistance != null) ? info.elapsedDistance : 0.0f;
                 dSpeedSubValue = (et > 0) ? (metric ? (ed / et) * 3.6f : (ed / et) * 2.23694f) : 0.0f;
@@ -80,9 +96,23 @@ class zzSpeedView extends WatchUi.DataField {
                 if (info has :maxSpeed && info.maxSpeed != null) { dSpeedSubValue = metric ? info.maxSpeed * 3.6f : info.maxSpeed * 2.23694f; }
                 break;
             case _speedLap:
-                if (lapCount > 0) { dSpeedSubValue = (((lapCount - 1.0f) / lapCount) * lastLapSpeed) + ((1.0f / lapCount) * dSpeedValue); }
-                lastLapSpeed = dSpeedSubValue;
-                lapCount++;
+                // [버그수정] 델타 방식으로 현재 랩 내 평균속도 계산
+                var curTime = (info has :elapsedTime && info.elapsedTime != null)
+                              ? info.elapsedTime / 1000.0f : 0.0f;
+                var curDist = (info has :elapsedDistance && info.elapsedDistance != null)
+                              ? info.elapsedDistance : 0.0f;
+                var dt = curTime - _prevElapsedTime;
+                var dd = curDist - _prevElapsedDistance;
+                if (dt > 0.0f) {
+                    _lapTimeSum += dt;
+                    _lapDistSum += dd;
+                }
+                _prevElapsedTime     = curTime;
+                _prevElapsedDistance = curDist;
+                dSpeedSubValue = (_lapTimeSum > 0.0f)
+                    ? (metric ? (_lapDistSum / _lapTimeSum) * 3.6f
+                              : (_lapDistSum / _lapTimeSum) * 2.23694f)
+                    : _lastLapAvg;
                 break;
         }
 
@@ -95,7 +125,6 @@ class zzSpeedView extends WatchUi.DataField {
         _backgroundColor = getBackgroundColor();
         var bgIsBlack = (_backgroundColor == Graphics.COLOR_BLACK);
         
-        // 1. 배경 및 텍스트 기본색 설정
         if (bgIsBlack) {
             if (gEdgeModel == _edge1050) { _backgroundColor = 0x17181D; }
             _textColor = Graphics.COLOR_WHITE;
@@ -103,7 +132,6 @@ class zzSpeedView extends WatchUi.DataField {
             _textColor = (gEdgeModel == _edge1050) ? 0x313152 : Graphics.COLOR_BLACK;
         }
 
-        // 2. [워닝 해결] 단일 색상 반환 방식으로 변경된 getColor 호출
         var mainColor = getColor(_colorDefault, bgIsBlack);
         if (gColorHigh != _colorDefault || gColorLow != _colorDefault) {
             if (dSpeedValue > vMax) { 
@@ -114,11 +142,9 @@ class zzSpeedView extends WatchUi.DataField {
         }
         if (!bgIsBlack && mainColor == Graphics.COLOR_BLACK) { mainColor = _textColor; }
 
-        // 3. 배경 드로어블 설정
         var bgObj = View.findDrawableById("Background");
         if (bgObj != null && bgObj has :setColor) { (bgObj as Background).setColor(_backgroundColor); }
 
-        // 4. [워닝 해결] 개별 변수 직접 할당 (Container access 방지)
         var mainDataText = View.findDrawableById("mainData") as Text;
         var subDataText  = View.findDrawableById("subData") as Text;
         var titleText    = View.findDrawableById("title") as Text;
@@ -129,7 +155,6 @@ class zzSpeedView extends WatchUi.DataField {
         var mUnitStr = metric ? "K" : "M";
         var mSubUnitStr = metric ? "K" : "M";
 
-        // 5. 데이터 렌더링
         mainDataText.setColor(mainColor);
         mainDataText.setText(dSpeedValue.format(_speedFormat));
         mainUnitText.setColor(_textColor);
@@ -156,7 +181,6 @@ class zzSpeedView extends WatchUi.DataField {
         iconText.setColor(bgIsBlack ? Graphics.COLOR_BLUE : Graphics.COLOR_DK_BLUE);
         iconText.setText("V");
 
-        // 6. 좌표 보정
         if (showTwoDecimal) {
             mainDataText.locX = (gFieldMode == _singleField) ? dc.getWidth() * 0.94 : dc.getWidth() * 0.48;
             subDataText.locX = dc.getWidth() * 0.94;
@@ -165,10 +189,16 @@ class zzSpeedView extends WatchUi.DataField {
         View.onUpdate(dc);
     }
 
-    function onTimerLap() { lapCount = 1; lastLapSpeed = dSpeedValue; }
+    // [버그수정] 랩 이벤트 - 직전 랩 평균 저장 후 누적값 리셋
+    function onTimerLap() {
+        _lastLapAvg  = dSpeedSubValue;
+        _lapCount++;
+        _lapDistSum  = 0.0f;
+        _lapTimeSum  = 0.0f;
+    }
+
     function onTimerReset() { init_variables(); }
 
-    // [최적화] 배열 인덱스 접근 워닝을 피하기 위해 단일 색상(ColorValue) 반환
     function getColor(val, isNight) as Graphics.ColorValue {
         var c = Graphics;
         switch(val) {

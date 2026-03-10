@@ -6,10 +6,10 @@ import Toybox.WatchUi;
 class Background extends WatchUi.Drawable {
     [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 4; ]
     <init> {
-[ "D:\dev\zzSpeed\source\Background.mc" 7 16 ]
-        symbol [ Graphics %tmp.1 7 39 47 ];
+[ "D:\dev\zzSpeed\source\Background.mc" 6 16 ]
+        symbol [ Graphics %tmp.1 6 48 56 ];
         %tmp.1 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.2 7 48 59 ];
+        symbol [ COLOR_WHITE %tmp.2 6 57 68 ];
         %tmp.2 = getv %tmp.1 :COLOR_WHITE;
         putv self :mColor %tmp.2;
     }
@@ -17,87 +17,66 @@ class Background extends WatchUi.Drawable {
     static
     <init> {
     }
-    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 7; @position = 16; @symbol_vardef = [mColor,7,16,22]; @symbol_type<0> = [ColorValue,7,26,36]; ]
+    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 6; @position = 16; @symbol_vardef = [mColor,6,16,22]; @symbol_type<0> = [Graphics,6,26,34]; @symbol_type<1> = [ColorValue,6,35,45]; ]
     private
-    var mColor as ColorValue;
-    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 9; @symbol_functiondef = [initialize,9,13,23]; ]
+    var mColor as Graphics.ColorValue;
+    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
     function initialize() as Void {
-D__dev_zzSpeed_source_Background_mc_9_26_21_4_start:
-[ "D:\dev\zzSpeed\source\Background.mc" 10 8 ]
-        [ "D__dev_zzSpeed_source_Background_mc_9_26_21_4_start" "D__dev_zzSpeed_source_Background_mc_9_26_21_4_stop" ]
+D__dev_zzSpeed_source_Background_mc_8_26_14_4_start:
+[ "D:\dev\zzSpeed\source\Background.mc" 9 8 ]
+        [ "D__dev_zzSpeed_source_Background_mc_8_26_14_4_start" "D__dev_zzSpeed_source_Background_mc_8_26_14_4_stop" ]
         %dictionary.1 = local;
-        symbol [ dictionary %dictionary.1 10 12 22 ];
+        symbol [ dictionary %dictionary.1 9 12 22 ];
         %tmp.1 = newd 1;
         %tmp.3 = const :identifier;
-        symbol [ identifier %tmp.3 11 13 23 const ];
+        symbol [ identifier %tmp.3 10 13 23 const ];
         %tmp.4 = "Background";
         %tmp.5 = dup %tmp.1;
         %tmp.6 = aputv %tmp.5 %tmp.3 %tmp.4;
         lputv %dictionary.1 %tmp.6;
-        symbol [ dictionary %dictionary.1 10 12 22 ];
-[ "D:\dev\zzSpeed\source\Background.mc" 13 8 ]
-        symbol [ Drawable %tmp.8 13 8 16 ];
+        symbol [ dictionary %dictionary.1 9 12 22 ];
+[ "D:\dev\zzSpeed\source\Background.mc" 12 8 ]
+        symbol [ Drawable %tmp.8 12 8 16 ];
         %tmp.8 = getv ? :Drawable;
-        symbol [ initialize %tmp.9 13 17 27 ];
+        symbol [ initialize %tmp.9 12 17 27 ];
         %tmp.9 = getv function %tmp.8 :initialize;
         %tmp.10 = lgetv %dictionary.1;
-        symbol [ dictionary %tmp.10 13 28 38 ];
+        symbol [ dictionary %tmp.10 12 28 38 ];
         invoke %tmp.8 %tmp.9(%tmp.10);
-[ "D:\dev\zzSpeed\source\Background.mc" 18 8 ]
-D__dev_zzSpeed_source_Background_mc_18_8_20_8_if_stmt:
-        symbol [ WatchUi %tmp.11 18 12 19 ];
-        %tmp.11 = getm $.Toybox.WatchUi;
-        %tmp.13 = const :getBackgroundColor;
-        symbol [ getBackgroundColor %tmp.13 18 25 43 const ];
-        %tmp.14 = canhazplz %tmp.11 %tmp.13;
-        bf %tmp.14 @D__dev_zzSpeed_source_Background_mc_18_8_20_8_if_end;
-D__dev_zzSpeed_source_Background_mc_18_8_20_8_if_true:
-D__dev_zzSpeed_source_Background_mc_18_45_20_8_start:
-[ "D:\dev\zzSpeed\source\Background.mc" 19 12 ]
-        symbol [ WatchUi %tmp.15 19 21 28 ];
-        %tmp.15 = getm $.Toybox.WatchUi;
-        symbol [ getBackgroundColor %tmp.16 19 29 47 ];
-        %tmp.16 = getv function %tmp.15 :getBackgroundColor;
-        %tmp.17 = invoke %tmp.15 %tmp.16();
-        symbol [ mColor ? 19 12 18 ];
-        putv self :mColor %tmp.17;
-D__dev_zzSpeed_source_Background_mc_18_45_20_8_stop:
-        goto @D__dev_zzSpeed_source_Background_mc_18_8_20_8_if_end;
-D__dev_zzSpeed_source_Background_mc_18_8_20_8_if_end:
-D__dev_zzSpeed_source_Background_mc_9_26_21_4_stop:
+D__dev_zzSpeed_source_Background_mc_8_26_14_4_stop:
     }
-    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 23; @symbol_functiondef = [setColor,23,13,21]; @symbol_param<0> = [color,23,22,27]; @symbol_param<0>_type<0> = [ColorValue,23,31,41]; ]
-    function setColor(color as ColorValue) as Void {
-D__dev_zzSpeed_source_Background_mc_23_51_25_4_start:
-[ "D:\dev\zzSpeed\source\Background.mc" 24 8 ]
+    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 16; @symbol_functiondef = [setColor,16,13,21]; @symbol_param<0> = [color,16,22,27]; @symbol_param<0>_type<0> = [Graphics,16,31,39]; @symbol_param<0>_type<1> = [ColorValue,16,40,50]; ]
+    function setColor(color as Graphics.ColorValue) as Void {
+D__dev_zzSpeed_source_Background_mc_16_60_18_4_start:
+[ "D:\dev\zzSpeed\source\Background.mc" 17 8 ]
         %tmp.1 = lgetv %color;
-        symbol [ color %tmp.1 24 17 22 ];
-        symbol [ mColor ? 24 8 14 ];
+        symbol [ color %tmp.1 17 17 22 ];
+        symbol [ mColor ? 17 8 14 ];
         putv self :mColor %tmp.1;
-D__dev_zzSpeed_source_Background_mc_23_51_25_4_stop:
+D__dev_zzSpeed_source_Background_mc_16_60_18_4_stop:
     }
-    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 27; @symbol_functiondef = [draw,27,13,17]; @symbol_param<0> = [dc,27,18,20]; @symbol_param<0>_type<0> = [Dc,27,24,26]; ]
+    [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 20; @symbol_functiondef = [draw,20,13,17]; @symbol_param<0> = [dc,20,18,20]; @symbol_param<0>_type<0> = [Dc,20,24,26]; ]
     function draw(dc as Dc) as Void {
-D__dev_zzSpeed_source_Background_mc_27_36_31_4_start:
-[ "D:\dev\zzSpeed\source\Background.mc" 29 8 ]
+D__dev_zzSpeed_source_Background_mc_20_36_23_4_start:
+[ "D:\dev\zzSpeed\source\Background.mc" 21 8 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 29 8 10 ];
-        symbol [ setColor %tmp.2 29 11 19 ];
+        symbol [ dc %tmp.1 21 8 10 ];
+        symbol [ setColor %tmp.2 21 11 19 ];
         %tmp.2 = getv function %tmp.1 :setColor;
-        symbol [ Graphics %tmp.3 29 20 28 ];
+        symbol [ Graphics %tmp.3 21 20 28 ];
         %tmp.3 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.4 29 29 46 ];
+        symbol [ COLOR_TRANSPARENT %tmp.4 21 29 46 ];
         %tmp.4 = getv %tmp.3 :COLOR_TRANSPARENT;
-        symbol [ mColor %tmp.6 29 48 54 ];
+        symbol [ mColor %tmp.6 21 48 54 ];
         %tmp.6 = getv ? :mColor;
         invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
-[ "D:\dev\zzSpeed\source\Background.mc" 30 8 ]
+[ "D:\dev\zzSpeed\source\Background.mc" 22 8 ]
         %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 30 8 10 ];
-        symbol [ clear %tmp.8 30 11 16 ];
+        symbol [ dc %tmp.7 22 8 10 ];
+        symbol [ clear %tmp.8 22 11 16 ];
         %tmp.8 = getv function %tmp.7 :clear;
         invoke %tmp.7 %tmp.8();
-D__dev_zzSpeed_source_Background_mc_27_36_31_4_stop:
+D__dev_zzSpeed_source_Background_mc_20_36_23_4_stop:
     }
 }
 [ @file = "D:\dev\zzSpeed\source\Background.mc"; @line = 1; ]
