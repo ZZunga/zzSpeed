@@ -1,0 +1,41 @@
+[Title]
+zzSpeed - Current speed with an average beside it, and color when you drop off
+
+[Description]
+A data field that puts your current speed in large digits with one average above it to compare against.
+The number changes color when you are faster or slower than that average, so you can hold a pace without staring at the screen.
+
+- Everything is calculated on the device. No phone connection needed.
+- Text scales from a single field to a multi field layout.
+
+[Sub value (upper)]
+- Mov. Avg: the average speed Garmin reports, with stopped time taken out
+- Abs. Avg: the overall average including breaks, for how a long ride is really going
+- Max. Speed: the fastest speed of this ride
+- Lap. Avg: the average of the current lap, restarted on every lap button press
+- None: current speed only
+
+[How the color works]
+- Set a threshold as a percentage. At 5%, anything within 5% of the average above keeps the default color.
+- Above it the number takes the "fast" color, below it the "slow" color.
+- Eleven colors to choose from. Each is a pair tuned for the night and daytime screen, so it stays readable either way.
+
+[Settings]
+- Sub display item (Mov. Avg / Abs. Avg / Max. Speed / Lap. Avg / None)
+- Show two decimals
+- Threshold (0-100%)
+- Fast font color, slow font color
+
+[Units]
+Follows the device distance unit, shown as km/h or mph.
+
+[Supported devices]
+Edge 530 / 540 / 830 / 840 / 1030 / 1030 Plus / 1030 Bontrager / 1040 / 1050 / 1060 / Explore 2
+
+[What's new]
+v2.0.3
+- Fixed lap average not matching the native Garmin data field. Stopped time is now excluded.
+- Fixed the speed unit following the elevation unit setting. It now follows the distance unit.
+- Fixed a crash when a setting was empty
+- Background and text color matched to the native data fields on Edge 1050 / 1060
+- Edge 1060 support added

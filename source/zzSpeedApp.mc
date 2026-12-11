@@ -10,6 +10,9 @@ class zzSpeedApp extends Application.AppBase {
         AppBase.initialize();
     }
 
+    // 업데이트한 기기의 설정 화면에도 새 버전이 보이게 덮어쓴다
+    const APP_VERSION = "2.0.3";
+
     // onStart() is called on application start up
     function onStart(state as Dictionary?) {
     }
@@ -20,13 +23,20 @@ class zzSpeedApp extends Application.AppBase {
 
     //! Return the initial view of your application here
     function getInitialView() {
+        // onStart() 는 백그라운드 프로세스에서도 불리는데 거기서는 설정값을 못 쓴다
+        if (Application.Properties.getValue("appVersion") != APP_VERSION) {
+            Application.Properties.setValue("appVersion", APP_VERSION);
+        }
         dataField = new zzSpeedView();
         return [ dataField ];
     }
 
 	// 세팅 변경되었으면 화면 업데이트
 	function onSettingsChanged() {
-		dataField.init_variables();
+		if (dataField != null) {
+			dataField.init_variables();
+			WatchUi.requestUpdate();
+		}
 	}
 }
 

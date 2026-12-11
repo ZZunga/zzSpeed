@@ -14,6 +14,8 @@ class zzSpeedView extends WatchUi.DataField {
     // 설정 및 캐싱 변수
     private var _threshold = 0, _speedFormat = "%.1f", _subFormat = "%.1f";
     private var _backgroundColor = Graphics.COLOR_WHITE, _textColor = Graphics.COLOR_BLACK;
+    // 기기 야간 모드. 배경이 투명일 때 주야를 가리는 데 쓴다 (API 4.1.2 이상에서만 값이 있다)
+    private var _nightMode = false;
     
     hidden var dSpeedValue = 0.0f, dSpeedSubValue = 0.0f;
     hidden var metric = true, gEdgeModel = _edge1040, gFieldMode = _singleField;
@@ -36,16 +38,17 @@ class zzSpeedView extends WatchUi.DataField {
 
     // 설정값 로드 및 초기화 (onUpdate 부하 감소)
     function init_variables() {
-        dataMode = Application.Properties.getValue("dataMode");
-        showTwoDecimal = Application.Properties.getValue("showTwoDecimal");
-        _threshold = Application.Properties.getValue("threshold");
-        _threshold = (_threshold == null) ? 0 : _threshold;
-        gColorHigh = Application.Properties.getValue("colorHigh");
-        gColorLow = Application.Properties.getValue("colorLow");
+        // 설정값이 없거나 범위를 벗어나도 터지지 않게 읽는다
+        dataMode = numProp("dataMode", _speedAbs, 4);
+        showTwoDecimal = boolProp("showTwoDecimal", false);
+        _threshold = numProp("threshold", 5, 100);
+        gColorHigh = numProp("colorHigh", _colorPinkRed, 10);
+        gColorLow = numProp("colorLow", _colorGreen, 10);
 
         _speedFormat = showTwoDecimal ? "%.2f" : "%.1f";
         _subFormat = showTwoDecimal ? "%.2f" : "%.1f";
-        metric = (System.getDeviceSettings().elevationUnits == System.UNIT_METRIC);
+        // 속도는 거리 단위를 따라간다 (예전에는 고도 단위를 보고 있었다)
+        metric = (System.getDeviceSettings().distanceUnits == System.UNIT_METRIC);
         
         var speedTitle = WatchUi.loadResource(Rez.Strings.speed_title);
         var subTitleRes = null;
@@ -60,7 +63,22 @@ class zzSpeedView extends WatchUi.DataField {
         titleValue = (subTitleRes != null) ? speedTitle + "/" + WatchUi.loadResource(subTitleRes) : speedTitle;
         dSpeedValue = 0.0f; dSpeedSubValue = 0.0f;
         vMin = 0.0f; vMax = 0.0f;
+        _readNightMode();
         _resetLap();
+    }
+
+    private function numProp(key as String, def as Number, max as Number) as Number {
+        var v = Application.Properties.getValue(key);
+        if (v == null) { return def; }
+        var n = v.toNumber();
+        if (n == null || n < 0 || n > max) { return def; }
+        return n;
+    }
+
+    private function boolProp(key as String, def as Boolean) as Boolean {
+        var v = Application.Properties.getValue(key);
+        if (v == null) { return def; }
+        return (v == true);
     }
 
     // [버그수정] 랩 상태 초기화
@@ -96,9 +114,11 @@ class zzSpeedView extends WatchUi.DataField {
                 if (info has :maxSpeed && info.maxSpeed != null) { dSpeedSubValue = metric ? info.maxSpeed * 3.6f : info.maxSpeed * 2.23694f; }
                 break;
             case _speedLap:
-                // [버그수정] 델타 방식으로 현재 랩 내 평균속도 계산
-                var curTime = (info has :elapsedTime && info.elapsedTime != null)
-                              ? info.elapsedTime / 1000.0f : 0.0f;
+                // 현재 랩 안에서만 거리/시간을 더한다.
+                // 경과시간(elapsedTime)은 멈춘 시간까지 들어가 가민 랩 평균과 달라진다.
+                // 타이머 시간(timerTime)을 쓰면 일시정지·자동정지 구간이 빠진다
+                var curTime = (info has :timerTime && info.timerTime != null)
+                              ? info.timerTime / 1000.0f : 0.0f;
                 var curDist = (info has :elapsedDistance && info.elapsedDistance != null)
                               ? info.elapsedDistance : 0.0f;
                 var dt = curTime - _prevElapsedTime;
@@ -121,16 +141,25 @@ class zzSpeedView extends WatchUi.DataField {
         vMax = dSpeedSubValue + control;
     }
 
+    // 기기 야간 모드 읽기 (없는 기기면 늘 주간으로 본다)
+    private function _readNightMode() as Void {
+        var ds = System.getDeviceSettings();
+        _nightMode = (ds has :isNightModeEnabled) ? (ds.isNightModeEnabled == true) : false;
+    }
+
     function onUpdate(dc as Dc) as Void {
-        _backgroundColor = getBackgroundColor();
-        var bgIsBlack = (_backgroundColor == Graphics.COLOR_BLACK);
-        
-        if (bgIsBlack) {
-            if (gEdgeModel == _edge1050) { _backgroundColor = 0x17181D; }
-            _textColor = Graphics.COLOR_WHITE;
-        } else {
-            _textColor = (gEdgeModel == _edge1050) ? 0x313152 : Graphics.COLOR_BLACK;
-        }
+        var sysBg = getBackgroundColor();
+        // 기기가 "투명"이라고 알려줄 때가 있다. 그때는 배경색으로 주야를 알 수 없으니
+        // 기기 야간 모드를 본다 (전에는 무조건 밤으로 봐서 낮에도 검게 칠했다)
+        var sysClear = (sysBg == Graphics.COLOR_TRANSPARENT);
+        if (sysClear) { _readNightMode(); }
+        var bgIsBlack = (sysBg == Graphics.COLOR_BLACK) || (sysClear && _nightMode);
+        // 1050 / 1060 은 기본 데이터 필드의 어두운 배경이 순검정이 아니다.
+        // 밝은 쪽은 순흰색·검정 글씨가 맞다 (1050 사용자가 회색으로 보인다고 알려옴)
+        var soft = (gEdgeModel == _edge1050);
+        _backgroundColor = bgIsBlack ? (soft ? 0x17181D : Graphics.COLOR_BLACK)
+                                     : Graphics.COLOR_WHITE;
+        _textColor = bgIsBlack ? Graphics.COLOR_WHITE : Graphics.COLOR_BLACK;
 
         var mainColor = getColor(_colorDefault, bgIsBlack);
         if (gColorHigh != _colorDefault || gColorLow != _colorDefault) {
