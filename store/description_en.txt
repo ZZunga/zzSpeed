@@ -33,6 +33,9 @@ Follows the device distance unit, shown as km/h or mph.
 Edge 530 / 540 / 830 / 840 / 1030 / 1030 Plus / 1030 Bontrager / 1040 / 1050 / 1060 / Explore 2
 
 [What's new]
+v2.0.4
+- Fixed the field being painted dark in daylight when the device reports a transparent background. It now follows the device's night mode.
+- On Edge 1050/1060 the text on a light background is now pure black.
 v2.0.3
 - Fixed lap average not matching the native Garmin data field. Stopped time is now excluded.
 - Fixed the speed unit following the elevation unit setting. It now follows the distance unit.
